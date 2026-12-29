@@ -25,10 +25,11 @@
     }
     .brand { display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--text); }
     .brand-badge {
-      width:42px; height:42px; border-radius:50%; border:2px solid var(--gold);
-      display:grid; place-items:center; font-family:'Anton',sans-serif; font-size:1rem; color:var(--gold);
-      background:#111; animation:badgeSpin 8s linear infinite;
+      width:44px; height:44px; border-radius:50%; border:2px solid var(--gold);
+      display:grid; place-items:center; background:#fff; overflow:hidden;
+      animation:badgeSpin 8s linear infinite;
     }
+    .brand-badge img { width:100%; height:100%; object-fit:contain; }
     @keyframes badgeSpin { 0%,100%{transform:rotate(0deg) scale(1);} 50%{transform:rotate(180deg) scale(1.08);} }
     .brand-text .display { font-size:1rem; letter-spacing:0.05em; }
     .brand-text small { display:block; color:var(--gold); font-size:0.65rem; letter-spacing:0.18em; }
@@ -66,21 +67,40 @@
     .director-card {
       background:var(--card); border:1px solid var(--gold); border-radius:22px;
       overflow:hidden; margin-bottom:22px;
-      display:grid; grid-template-columns:150px 1fr; gap:0;
+      display:grid; grid-template-columns:180px 1fr; gap:0;
       transition:transform 0.25s, box-shadow 0.25s;
     }
     .director-card:hover, .director-card:active { transform:translateY(-5px); box-shadow:0 16px 36px rgba(229,184,75,0.16); }
     .director-photo {
-      background:linear-gradient(180deg,#f7f7f7,#e8e8e8);
-      display:grid; place-items:center; color:#777;
+      background:#fff; display:grid; place-items:center; color:#777;
       font-family:'Anton',sans-serif; font-size:1rem; letter-spacing:0.08em;
-      min-height:170px; text-align:center; padding:10px;
+      min-height:220px; text-align:center; padding:0;
     }
     .director-photo img { width:100%; height:100%; object-fit:cover; }
-    .director-info { padding:20px 22px; background:#111; display:flex; flex-direction:column; justify-content:center; }
+    .director-info { padding:22px; background:#111; display:flex; flex-direction:column; justify-content:center; }
     .director-info .label { font-size:0.68rem; margin-bottom:6px; }
-    .director-info h3 { font-family:'Anton',sans-serif; font-size:1.5rem; color:var(--cream); margin-bottom:6px; }
+    .director-info h3 { font-family:'Anton',sans-serif; font-size:1.6rem; color:var(--cream); margin-bottom:6px; }
     .director-info p { color:var(--muted); font-size:0.88rem; }
+
+    /* AURORA EVENT CARD */
+    .aurora-card {
+      background:var(--card); border:2px solid var(--gold); border-radius:22px;
+      overflow:hidden; margin-bottom:28px; text-align:center;
+    }
+    .aurora-image {
+      background:#05021a; display:grid; place-items:center; padding:12px;
+    }
+    .aurora-image img {
+      width:100%; max-width:420px; height:auto; border-radius:14px; display:block;
+    }
+    .aurora-info { padding:20px 18px 24px; background:#0e1733; }
+    .aurora-info .pill {
+      display:inline-block; background:#2a334a; color:var(--gold);
+      padding:7px 14px; border-radius:999px; font-size:0.7rem; font-weight:700;
+      letter-spacing:0.12em; text-transform:uppercase; margin-bottom:10px;
+    }
+    .aurora-info h3 { font-family:'Anton',sans-serif; font-size:1.8rem; color:var(--cream); margin-bottom:6px; }
+    .aurora-info p { color:var(--muted); }
 
     .gallery-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin-top:18px; }
     .gallery-item {
@@ -122,7 +142,9 @@
 
   <header>
     <a class="brand" href="index.html">
-      <div class="brand-badge">OJ</div>
+      <div class="brand-badge">
+        <img src="logo.jpg" alt="Sri Ravichandra Logo" />
+      </div>
       <div class="brand-text">
         <div class="display">RAVICHANDRA EXCELLENCE</div>
         <small>PARTS 1 • 2 • 3</small>
@@ -138,7 +160,7 @@
   <section class="hero">
     <h1>SRI RAVICHANDRA</h1>
     <p>SCHOOL &amp; JR COLLEGE (CBSE) • GALIVEEDU</p>
-    <div class="address-pill">📍 GALIVEEDU, ANNAMAYYA DISTRICT, ANDHRA PRADESH</div>
+    <div class="address-pill">📍 GALIVEEDU, YSR DISTRICT, ANDHRA PRADESH</div>
   </section>
 
   <section class="block">
@@ -175,18 +197,22 @@
     <h2 class="section-title display">DIRECTORS &amp; MANAGEMENT</h2>
 
     <div class="director-card">
-      <div class="director-photo">DIRECTOR PHOTO</div>
+      <div class="director-photo">
+        <img src="director1.jpg" alt="Sinto Emmanuel" />
+      </div>
       <div class="director-info">
-        <div class="label">FOUNDER &amp; DIRECTOR</div>
+        <div class="label">DIRECTOR</div>
         <h3>Sinto Emmanuel</h3>
         <p>Leading Sri Ravichandra School with vision, discipline, and care for every student's future.</p>
       </div>
     </div>
 
     <div class="director-card">
-      <div class="director-photo">DIRECTOR PHOTO</div>
+      <div class="director-photo">
+        <img src="director2.jpg" alt="Saiju Thomas" />
+      </div>
       <div class="director-info">
-        <div class="label">DIRECTOR / ADMIN</div>
+        <div class="label">DIRECTOR</div>
         <h3>Saiju Thomas</h3>
         <p>Managing academics, campus life, and parent communication.</p>
       </div>
@@ -202,6 +228,33 @@
     </div>
   </section>
 
+  <!-- AURORA EVENT -->
+  <section class="block">
+    <div class="label">ANNUAL DAY EVENT</div>
+    <h2 class="section-title display">AURORA 2026</h2>
+
+    <div class="aurora-card">
+      <div class="aurora-image">
+        <img src="aurora.jpg" alt="Aurora 2026 — An Eve of Symphony and Talent" />
+      </div>
+      <div class="aurora-info">
+        <div class="pill">★ UPCOMING • 30 DEC 2026</div>
+        <h3>AURORA 2026 — AN EVE OF SYMPHONY AND TALENT</h3>
+        <p>“A grand celebration of music, dance, drama, and shining student talent.”</p>
+      </div>
+    </div>
+
+    <div class="countdown-panel">
+      <div class="label">LIVE COUNTDOWN • AURORA 2026</div>
+      <div class="countdown-grid">
+        <div class="cd-box"><strong id="cdDays">00</strong><span>DAYS</span></div>
+        <div class="cd-box"><strong id="cdHours">00</strong><span>HOURS</span></div>
+        <div class="cd-box"><strong id="cdMins">00</strong><span>MINS</span></div>
+        <div class="cd-box"><strong id="cdSecs">00</strong><span>SECS</span></div>
+      </div>
+    </div>
+  </section>
+
   <section class="block">
     <div class="label">CAMPUS &amp; EVENTS</div>
     <h2 class="section-title display">PHOTOS &amp; DETAILS</h2>
@@ -213,7 +266,7 @@
       </div>
       <div class="gallery-item">
         <div class="gallery-placeholder">ANNUAL DAY</div>
-        <div class="gallery-caption">Annual Day — "Arora" • 30 Dec 2026</div>
+        <div class="gallery-caption">Aurora 2026 • 30 Dec 2026</div>
       </div>
       <div class="gallery-item">
         <div class="gallery-placeholder">CLASSROOM</div>
@@ -222,16 +275,6 @@
       <div class="gallery-item">
         <div class="gallery-placeholder">SPORTS</div>
         <div class="gallery-caption">Sports &amp; Co-curricular Activities</div>
-      </div>
-    </div>
-
-    <div class="countdown-panel">
-      <div class="label">LIVE COUNTDOWN • ANNUAL DAY</div>
-      <div class="countdown-grid">
-        <div class="cd-box"><strong id="cdDays">00</strong><span>DAYS</span></div>
-        <div class="cd-box"><strong id="cdHours">00</strong><span>HOURS</span></div>
-        <div class="cd-box"><strong id="cdMins">00</strong><span>MINS</span></div>
-        <div class="cd-box"><strong id="cdSecs">00</strong><span>SECS</span></div>
       </div>
     </div>
 
