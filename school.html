@@ -18,6 +18,7 @@
     .display { font-family:'Anton',sans-serif; text-transform:uppercase; letter-spacing:0.02em; line-height:0.95; }
     .label { font-size:0.78rem; letter-spacing:0.22em; text-transform:uppercase; color:var(--gold); }
 
+    /* HEADER */
     header {
       position:sticky; top:0; z-index:100; background:rgba(10,10,10,0.94);
       backdrop-filter:blur(10px); border-bottom:1px solid var(--border);
@@ -25,11 +26,11 @@
     }
     .brand { display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--text); }
     .brand-badge {
-      width:44px; height:44px; border-radius:50%; border:2px solid var(--gold);
+      width:46px; height:46px; border-radius:50%; border:2px solid var(--gold);
       display:grid; place-items:center; background:#fff; overflow:hidden;
-      animation:badgeSpin 8s linear infinite;
+      animation:badgeSpin 8s linear infinite; flex-shrink:0;
     }
-    .brand-badge img { width:100%; height:100%; object-fit:contain; }
+    .brand-badge img { width:100%; height:100%; object-fit:contain; display:block; }
     @keyframes badgeSpin { 0%,100%{transform:rotate(0deg) scale(1);} 50%{transform:rotate(180deg) scale(1.08);} }
     .brand-text .display { font-size:1rem; letter-spacing:0.05em; }
     .brand-text small { display:block; color:var(--gold); font-size:0.65rem; letter-spacing:0.18em; }
@@ -38,7 +39,8 @@
     nav a:hover { color:var(--cream); }
     nav a.active { background:var(--gold); color:#111; font-weight:700; }
 
-    .hero { background:var(--cream); color:#111; padding:52px 22px 44px; text-align:center; }
+    /* HERO */
+    .hero { background:var(--cream); color:#111; padding:50px 22px 42px; text-align:center; }
     .hero h1 { font-family:'Anton',sans-serif; font-size:clamp(2.4rem,10vw,5rem); line-height:0.95; }
     .hero p { margin-top:10px; font-size:0.8rem; letter-spacing:0.2em; font-weight:700; }
     .hero .address-pill {
@@ -55,6 +57,7 @@
     }
     .credit { text-align:center; font-size:0.75rem; letter-spacing:0.2em; color:var(--muted); text-transform:uppercase; }
 
+    /* DETAILS */
     .details-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin:24px 0; }
     .detail-card {
       background:var(--card); border:1px solid var(--border); border-radius:18px;
@@ -64,36 +67,39 @@
     .detail-card h4 { font-family:'Anton',sans-serif; font-size:1.2rem; color:var(--cream); margin-bottom:6px; }
     .detail-card p { color:var(--muted); font-size:0.88rem; }
 
+    /* DIRECTORS WITH PHOTOS */
     .director-card {
       background:var(--card); border:1px solid var(--gold); border-radius:22px;
       overflow:hidden; margin-bottom:22px;
-      display:grid; grid-template-columns:180px 1fr; gap:0;
+      display:grid; grid-template-columns:200px 1fr; gap:0;
       transition:transform 0.25s, box-shadow 0.25s;
     }
     .director-card:hover, .director-card:active { transform:translateY(-5px); box-shadow:0 16px 36px rgba(229,184,75,0.16); }
     .director-photo {
-      background:#fff; display:grid; place-items:center; color:#777;
-      font-family:'Anton',sans-serif; font-size:1rem; letter-spacing:0.08em;
-      min-height:220px; text-align:center; padding:0;
+      background:#fff; width:100%; height:100%; min-height:240px;
+      display:flex; align-items:center; justify-content:center; overflow:hidden;
+      color:#777; font-family:'Anton',sans-serif; font-size:0.9rem;
     }
-    .director-photo img { width:100%; height:100%; object-fit:cover; }
+    .director-photo img {
+      width:100%; height:100%; object-fit:cover; object-position:top center; display:block;
+    }
     .director-info { padding:22px; background:#111; display:flex; flex-direction:column; justify-content:center; }
     .director-info .label { font-size:0.68rem; margin-bottom:6px; }
     .director-info h3 { font-family:'Anton',sans-serif; font-size:1.6rem; color:var(--cream); margin-bottom:6px; }
     .director-info p { color:var(--muted); font-size:0.88rem; }
 
-    /* AURORA EVENT CARD */
+    /* AURORA EVENT PHOTO */
     .aurora-card {
       background:var(--card); border:2px solid var(--gold); border-radius:22px;
       overflow:hidden; margin-bottom:28px; text-align:center;
     }
     .aurora-image {
-      background:#05021a; display:grid; place-items:center; padding:12px;
+      background:#05021a; display:flex; align-items:center; justify-content:center; padding:14px;
     }
     .aurora-image img {
       width:100%; max-width:420px; height:auto; border-radius:14px; display:block;
     }
-    .aurora-info { padding:20px 18px 24px; background:#0e1733; }
+    .aurora-info { padding:22px 18px 26px; background:#0e1733; }
     .aurora-info .pill {
       display:inline-block; background:#2a334a; color:var(--gold);
       padding:7px 14px; border-radius:999px; font-size:0.7rem; font-weight:700;
@@ -102,6 +108,7 @@
     .aurora-info h3 { font-family:'Anton',sans-serif; font-size:1.8rem; color:var(--cream); margin-bottom:6px; }
     .aurora-info p { color:var(--muted); }
 
+    /* GALLERY */
     .gallery-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin-top:18px; }
     .gallery-item {
       background:var(--card); border:1px solid var(--border); border-radius:16px;
@@ -117,6 +124,7 @@
     .gallery-placeholder img { width:100%; height:100%; object-fit:cover; }
     .gallery-caption { padding:12px 14px; background:#111; color:var(--cream); font-size:0.8rem; letter-spacing:0.06em; font-weight:600; }
 
+    /* COUNTDOWN */
     .countdown-panel { background:#0d152e; border:2px solid var(--gold); border-radius:22px; padding:26px 20px; margin-top:28px; text-align:center; }
     .countdown-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:16px; }
     .cd-box { background:var(--cream); color:#111; border-radius:14px; padding:14px 6px; }
@@ -134,6 +142,7 @@
 
     @media (max-width:620px) {
       .director-card { grid-template-columns:1fr; }
+      .director-photo { min-height:320px; }
       .details-grid { grid-template-columns:1fr; }
     }
   </style>
@@ -143,7 +152,7 @@
   <header>
     <a class="brand" href="index.html">
       <div class="brand-badge">
-        <img src="logo.jpg" alt="Sri Ravichandra Logo" />
+        <img src="logo.jpeg" alt="Sri Ravichandra Logo" />
       </div>
       <div class="brand-text">
         <div class="display">RAVICHANDRA EXCELLENCE</div>
@@ -160,7 +169,7 @@
   <section class="hero">
     <h1>SRI RAVICHANDRA</h1>
     <p>SCHOOL &amp; JR COLLEGE (CBSE) • GALIVEEDU</p>
-    <div class="address-pill">📍 GALIVEEDU, YSR DISTRICT, ANDHRA PRADESH</div>
+    <div class="address-pill">📍 GALIVEEDU, ANNAMAYYA DISTRICT, ANDHRA PRADESH</div>
   </section>
 
   <section class="block">
@@ -178,7 +187,7 @@
       </div>
       <div class="detail-card">
         <h4>Address</h4>
-        <p>Galiveedu, YSR District, Andhra Pradesh, India</p>
+        <p>Galiveedu, ANNAMAYYA District, Andhra Pradesh, India</p>
       </div>
       <div class="detail-card">
         <h4>Mission</h4>
@@ -209,7 +218,7 @@
 
     <div class="director-card">
       <div class="director-photo">
-        <img src="director2.jpg" alt="Saiju Thomas" />
+        <img src="director2.jpeg" alt="Saiju Thomas" />
       </div>
       <div class="director-info">
         <div class="label">DIRECTOR</div>
@@ -235,7 +244,7 @@
 
     <div class="aurora-card">
       <div class="aurora-image">
-        <img src="aurora.jpg" alt="Aurora 2026 — An Eve of Symphony and Talent" />
+        <img src="aurora.jpeg" alt="Aurora 2026 — An Eve of Symphony and Talent" />
       </div>
       <div class="aurora-info">
         <div class="pill">★ UPCOMING • 30 DEC 2026</div>
