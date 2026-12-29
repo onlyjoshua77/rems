@@ -30,7 +30,8 @@
     /* HEADER */
     header { position:sticky; top:0; z-index:100; background:rgba(10,10,10,0.94); backdrop-filter:blur(10px); border-bottom:1px solid var(--border); padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; }
     .brand { display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--text); }
-    .brand-badge { width:42px; height:42px; border-radius:50%; border:2px solid var(--gold); display:grid; place-items:center; font-family:'Anton',sans-serif; font-size:1rem; color:var(--gold); background:#111; animation:badgeSpin 8s linear infinite; }
+    .brand-badge { width:46px; height:46px; border-radius:50%; border:2px solid var(--gold); display:grid; place-items:center; background:#fff; overflow:hidden; animation:badgeSpin 8s linear infinite; flex-shrink:0; }
+    .brand-badge img { width:100%; height:100%; object-fit:contain; display:block; }
     @keyframes badgeSpin { 0%,100%{transform:rotate(0deg) scale(1);} 50%{transform:rotate(180deg) scale(1.08);} }
     .brand-text .display { font-size:1rem; letter-spacing:0.05em; }
     .brand-text small { display:block; color:var(--gold); font-size:0.65rem; letter-spacing:0.18em; }
@@ -175,7 +176,6 @@
 </head>
 <body>
 
-  <!-- PRELOADER -->
   <div class="opening-screen" id="preloader">
     <div class="opening-hello">HELLO</div>
     <div class="opening-line"></div>
@@ -185,7 +185,9 @@
 
   <header>
     <a class="brand" href="#top">
-      <div class="brand-badge">OJ</div>
+      <div class="brand-badge">
+        <img src="logo.jpeg" alt="Sri Ravichandra Logo" />
+      </div>
       <div class="brand-text">
         <div class="display">RAVICHANDRA EXCELLENCE</div>
         <small>PARTS 1 • 2 • 3</small>
@@ -194,11 +196,10 @@
     <nav>
       <a href="#profile-section">Our Profile</a>
       <a href="school.html">School</a>
-      <a href="#social-section">Social Media</a>
+      <a href="social.html">Social Media</a>
     </nav>
   </header>
 
-  <!-- 3 TOP SECTIONS -->
   <section class="top-sections" id="top">
     <div class="top-sections-inner">
       <span class="label">EXPLORE • 3 SECTIONS</span>
@@ -219,19 +220,18 @@
           </div>
           <div class="arrow">OPEN →</div>
         </a>
-        <a class="section-card" href="#social-section">
+        <a class="section-card" href="social.html">
           <div>
             <div class="num">03</div>
             <h3>SOCIAL MEDIA</h3>
-            <p>Instagram, WhatsApp and Email links.</p>
+            <p>AI Assistant &amp; direct links.</p>
           </div>
-          <div class="arrow">OPEN ↓</div>
+          <div class="arrow">OPEN →</div>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- PEACH HERO -->
   <section class="hero" id="heroSection">
     <div class="hero-inner">
       <div class="hero-top">
@@ -262,7 +262,6 @@
     </div>
   </section>
 
-  <!-- PHILOSOPHY -->
   <section class="philosophy reveal">
     <div class="label">SCHOOL PHILOSOPHY</div>
     <blockquote class="quote">
@@ -271,7 +270,6 @@
     <div class="credit">— FOUNDED &amp; DIRECTED BY ONLY JOSHUA 77 • CREATOR</div>
   </section>
 
-  <!-- PART 1: OUR PROFILE -->
   <section class="block" id="profile-section">
     <div class="label reveal">PART 1 • FOUNDER &amp; TEAM ROLES</div>
     <h2 class="section-title display reveal">ABOUT JOSHUA &amp; THE CREATORS</h2>
@@ -325,7 +323,6 @@
     </div>
   </section>
 
-  <!-- PART 2 -->
   <section class="block" id="events">
     <div class="label red-label reveal">PART 2 • UI/UX &amp; MOTION SHOWCASE</div>
 
@@ -374,16 +371,16 @@
       <div class="label reveal">SCHOOL EVENTS • UPCOMING SIDE</div>
       <h2 class="section-title display reveal">ANNUAL DAY &amp; ARCHIVE</h2>
 
-      <div class="role-card reveal" style="display:block; border-color:var(--gold); background:#0e1733;" data-title="Annual Day — Arora" data-desc="Upcoming school function on 30 Dec 2026. A grand celebration of talent, unity, and shining achievements.">
+      <div class="role-card reveal" style="display:block; border-color:var(--gold); background:#0e1733;" data-title="Annual Day — Aurora 2026" data-desc="Upcoming school function on 30 Dec 2026. Aurora — An Eve of Symphony and Talent.">
         <div class="pill" style="display:inline-block; background:#2a334a; color:var(--gold); margin-bottom:14px;">
           ★ UPCOMING SCHOOL FUNCTION • 30 DEC 2026
         </div>
-        <h3 style="font-size:1.8rem; margin-bottom:8px;">Annual Day Program — "Arora"</h3>
-        <p>“A grand celebration of talent, unity, and shining achievements.”</p>
+        <h3 style="font-size:1.8rem; margin-bottom:8px;">Annual Day Program — "Aurora 2026"</h3>
+        <p>“An eve of symphony and talent — a grand celebration of music, dance, drama, and shining achievements.”</p>
       </div>
 
       <div class="countdown-panel reveal">
-        <div class="label">LIVE COUNTDOWN • ANNUAL DAY</div>
+        <div class="label">LIVE COUNTDOWN • AURORA 2026</div>
         <div class="countdown-grid">
           <div class="cd-box"><strong id="cdDays">00</strong><span>DAYS</span></div>
           <div class="cd-box"><strong id="cdHours">00</strong><span>HOURS</span></div>
@@ -394,18 +391,16 @@
     </div>
   </section>
 
-  <!-- PART 3 + CONTACT + FEEDBACK -->
   <section class="block" id="future">
     <div class="label reveal">PART 3 • FUTURE ?</div>
     <h2 class="section-title display reveal">WHAT'S NEXT</h2>
     <p class="reveal" style="color:var(--muted); max-width:640px; margin-bottom:30px;">
       Building bigger, cleaner, and sharper digital experiences — one part at a time.
-      Tap any contact card below to open my account directly.
     </p>
 
     <div class="contact-box reveal" id="social-section">
       <div class="label" style="margin-bottom:8px;">TIE-UP • CONTACT</div>
-      <p style="color:var(--muted);">Let's build something together.</p>
+      <p style="color:var(--muted);">Tap Social Media above for AI Assistant &amp; direct links, or open below.</p>
 
       <div class="contact-links">
         <a class="contact-btn insta" href="https://instagram.com/mr_josh_vr_777.Jesus" target="_blank" rel="noopener">
