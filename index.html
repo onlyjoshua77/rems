@@ -6,7 +6,7 @@
   <title>Ravichandra Excellence — Only Joshua 77</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg:#0a0a0a; --card:#141414; --cream:#f3ead8; --gold:#e5b84b;
@@ -39,7 +39,7 @@
     @keyframes badgeSpin { 0%,100%{transform:rotate(0deg) scale(1);} 50%{transform:rotate(180deg) scale(1.08);} }
     .brand-text .display { font-size:0.95rem; letter-spacing:0.05em; color:var(--gold); }
     .brand-text small { display:block; color:var(--gold); font-size:0.62rem; letter-spacing:0.18em; }
-    nav { display:flex; gap:10px; flex-wrap:wrap; font-size:0.66rem; letter-spacing:0.14em; text-transform:uppercase; }
+    nav { display:flex; gap:10px; flex-wrap:wrap; font-size:0.7rem; letter-spacing:0.14em; text-transform:uppercase; }
     nav a { color:var(--muted); text-decoration:none; padding:4px 6px; border-radius:6px; transition:0.2s; }
     nav a:hover { color:var(--cream); }
 
@@ -55,36 +55,36 @@
     .section-card p { font-size:0.74rem; color:var(--muted); }
     .section-card .arrow { margin-top:8px; font-size:0.68rem; letter-spacing:0.14em; color:var(--gold); font-weight:700; }
 
-    /* HERO */
+    /* HERO (TEXT ENLARGED) */
     .hero { background:linear-gradient(155deg,#fbf3e4 0%,#f7e2c6 48%,#e8edf9 100%); color:var(--navy); min-height:88vh; padding:16px 16px 20px; position:relative; overflow:hidden; display:flex; flex-direction:column; justify-content:space-between; }
-    .top-banner { max-width:860px; margin:0 auto 10px; width:100%; background:linear-gradient(90deg,#d97706 0%,#e5b84b 50%,#1e3c72 100%); color:#111; border-radius:14px; padding:10px 14px; display:flex; align-items:center; justify-content:space-between; gap:10px; box-shadow:0 8px 22px rgba(0,0,0,0.18); border:1px solid rgba(255,255,255,0.6); }
+    .top-banner { max-width:860px; margin:0 auto 10px; width:100%; background:linear-gradient(90deg,#d97706 0%,#e5b84b 50%,#1e3c72 100%); color:#111; border-radius:14px; padding:12px 14px; display:flex; align-items:center; justify-content:space-between; gap:10px; box-shadow:0 8px 22px rgba(0,0,0,0.18); border:1px solid rgba(255,255,255,0.6); }
     .top-banner.hidden { display:none; }
-    .banner-left { font-size:0.72rem; line-height:1.35; }
-    .banner-left strong { display:block; font-size:0.78rem; font-weight:800; }
-    .banner-hide-btn { background:#111; color:#fff; border:1px solid var(--gold); border-radius:999px; padding:5px 12px; font-size:0.66rem; font-weight:700; cursor:pointer; flex-shrink:0; }
+    .banner-left { font-size:0.86rem; line-height:1.4; }
+    .banner-left strong { display:block; font-size:0.95rem; font-weight:800; }
+    .banner-hide-btn { background:#111; color:#fff; border:1px solid var(--gold); border-radius:999px; padding:6px 14px; font-size:0.74rem; font-weight:700; cursor:pointer; flex-shrink:0; }
 
-    .hero-inner { max-width:860px; width:100%; margin:0 auto; display:flex; flex-direction:column; justify-content:space-between; flex:1; gap:14px; }
+    .hero-inner { max-width:860px; width:100%; margin:0 auto; display:flex; flex-direction:column; justify-content:space-between; flex:1; gap:16px; }
     .hero-top-cards { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:8px; }
-    .mini-white-card { background:#fff; border:1.5px solid #111; border-radius:12px; padding:8px 10px; display:flex; align-items:center; gap:10px; text-decoration:none; color:#111; box-shadow:0 4px 12px rgba(0,0,0,0.06); transition:transform 0.2s; }
+    .mini-white-card { background:#fff; border:2px solid #111; border-radius:14px; padding:10px 12px; display:flex; align-items:center; gap:12px; text-decoration:none; color:#111; box-shadow:0 5px 14px rgba(0,0,0,0.08); transition:transform 0.2s; }
     .mini-white-card:hover { transform:translateY(-2px); }
-    .mini-avatar { width:42px; height:42px; border-radius:8px; background:#f1f5f9; overflow:hidden; flex-shrink:0; border:1px solid var(--gold); display:grid; place-items:center; }
+    .mini-avatar { width:54px; height:54px; border-radius:10px; background:#f1f5f9; overflow:hidden; flex-shrink:0; border:2px solid var(--gold); display:grid; place-items:center; }
     .mini-avatar img { width:100%; height:100%; object-fit:cover; }
-    .mini-card-text strong { display:block; font-size:0.78rem; font-weight:800; line-height:1.15; }
-    .mini-card-text span { font-size:0.66rem; color:#1d4ed8; font-weight:600; }
+    .mini-card-text strong { display:block; font-size:0.96rem; font-weight:800; line-height:1.2; }
+    .mini-card-text span { font-size:0.78rem; color:#1d4ed8; font-weight:700; display:block; margin-top:2px; }
 
-    .hero-center { text-align:center; padding:26px 0; }
-    .hero-center h1 { font-family:'Anton',sans-serif; font-size:clamp(3.2rem,15vw,6.4rem); color:var(--navy); line-height:0.9; text-shadow:0 3px 0 rgba(229,184,75,0.45); animation:titleWave 4s ease-in-out infinite; }
+    .hero-center { text-align:center; padding:28px 0; }
+    .hero-center h1 { font-family:'Anton',sans-serif; font-size:clamp(3.8rem,18vw,7.4rem); color:var(--navy); line-height:0.88; text-shadow:0 4px 0 rgba(229,184,75,0.5); animation:titleWave 4s ease-in-out infinite; }
     @keyframes titleWave { 0%,100%{transform:translateX(0) skewX(0deg);} 25%{transform:translateX(4px) skewX(-1.5deg);} 50%{transform:translateX(-4px) skewX(1deg);} 75%{transform:translateX(3px) skewX(-0.8deg);} }
-    .hero-center h2 { font-family:'Anton',sans-serif; font-size:clamp(1.3rem,5vw,2rem); color:var(--pink); letter-spacing:0.14em; margin-top:4px; }
-    .hero-meta { margin-top:14px; font-size:0.72rem; letter-spacing:0.22em; font-weight:800; color:#111; display:flex; justify-content:center; gap:12px; flex-wrap:wrap; }
+    .hero-center h2 { font-family:'Anton',sans-serif; font-size:clamp(1.7rem,6.8vw,2.7rem); color:var(--pink); letter-spacing:0.16em; margin-top:6px; }
+    .hero-meta { margin-top:18px; font-size:0.95rem; letter-spacing:0.24em; font-weight:800; color:#111; display:flex; justify-content:center; gap:14px; flex-wrap:wrap; }
 
-    .hero-bottom { display:flex; flex-direction:column; gap:10px; margin-bottom:12px; }
+    .hero-bottom { display:flex; flex-direction:column; gap:12px; margin-bottom:14px; }
     .hero-bottom-cards { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-    .gradient-bar { background:linear-gradient(90deg,#0f766e 0%,#1e3c72 50%,#b45309 100%); color:#fff; border-radius:10px; padding:9px 14px; display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; font-size:0.68rem; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; }
+    .gradient-bar { background:linear-gradient(90deg,#0f766e 0%,#1e3c72 50%,#b45309 100%); color:#fff; border-radius:12px; padding:11px 15px; display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; font-size:0.82rem; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; }
     .gradient-bar a { color:#fff; text-decoration:none; }
 
-    .hero-foot-row { border-top:1px solid rgba(0,0,0,0.14); padding-top:12px; display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; font-size:0.66rem; font-weight:800; letter-spacing:0.1em; color:#111; text-transform:uppercase; }
-    .stamp-yellow { width:72px; height:72px; border-radius:50%; background:var(--gold); border:2px solid #111; display:grid; place-items:center; text-align:center; font-size:0.52rem; font-weight:800; color:#111; animation:stampRotate 10s linear infinite; flex-shrink:0; }
+    .hero-foot-row { border-top:1.5px solid rgba(0,0,0,0.16); padding-top:14px; display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; font-size:0.78rem; font-weight:800; letter-spacing:0.1em; color:#111; text-transform:uppercase; }
+    .stamp-yellow { width:78px; height:78px; border-radius:50%; background:var(--gold); border:2px solid #111; display:grid; place-items:center; text-align:center; font-size:0.56rem; font-weight:800; color:#111; animation:stampRotate 10s linear infinite; flex-shrink:0; }
     @keyframes stampRotate { 0%{transform:rotate(0deg);} 100%{transform:rotate(360deg);} }
 
     .philosophy { padding:70px 24px; text-align:center; background:radial-gradient(circle at 50% 30%, #1c170c 0%, #0a0a0a 65%); border-bottom:1px solid var(--border); }
@@ -151,21 +151,42 @@
     .event-card-body h3 { font-family:'Anton',sans-serif; font-size:1.15rem; color:var(--cream); line-height:1.1; }
     .event-card-body p { color:var(--muted); font-size:0.78rem; }
 
-    /* AURORA CURTAIN REVEAL OVERLAY (MATCHES SCREENSHOT) */
+    /* ================= CURTAIN REVEAL WITH OPENING CURTAINS ================= */
     #confettiCanvas {
       position:fixed; inset:0; width:100%; height:100%;
-      pointer-events:none; z-index:950;
+      pointer-events:none; z-index:1150;
     }
+    .blast-flash {
+      position:fixed; inset:0; z-index:1100;
+      background:radial-gradient(circle, rgba(255,215,0,0.55) 0%, rgba(255,120,0,0.15) 45%, transparent 70%);
+      opacity:0; pointer-events:none; transition:opacity 0.15s ease;
+    }
+    .blast-flash.active { opacity:1; }
+
     .curtain-overlay {
-      position:fixed; inset:0; z-index:900;
-      background:rgba(6,4,14,0.86);
+      position:fixed; inset:0; z-index:1000;
+      background:rgba(6,4,14,0.88);
       display:grid; place-items:center; padding:18px;
       opacity:0; pointer-events:none; transition:opacity 0.3s ease;
     }
     .curtain-overlay.open { opacity:1; pointer-events:auto; }
 
+    /* THE CURTAIN CURTAINS THAT OPEN */
+    .curtain-curtain-left, .curtain-curtain-right {
+      position:fixed; top:0; bottom:0; width:52%;
+      background:repeating-linear-gradient(90deg,#6b0f1a 0px,#6b0f1a 26px,#a61b29 26px,#a61b29 52px);
+      border:3px solid var(--gold);
+      transition:transform 1.3s cubic-bezier(.22,1,.36,1);
+      z-index:1050;
+      box-shadow:0 0 40px rgba(0,0,0,0.7);
+    }
+    .curtain-curtain-left { left:0; }
+    .curtain-curtain-right { right:0; }
+    .curtain-overlay.revealed .curtain-curtain-left { transform:translateX(-105%); }
+    .curtain-overlay.revealed .curtain-curtain-right { transform:translateX(105%); }
+
     .aurora-modal-card {
-      position:relative; z-index:920;
+      position:relative; z-index:1080;
       width:min(400px, 94vw);
       background:linear-gradient(180deg, #21133f 0%, #190d33 100%);
       border:2px solid var(--gold);
@@ -173,101 +194,20 @@
       padding:24px 20px 22px;
       text-align:center;
       box-shadow:0 0 40px rgba(229,184,75,0.35), 0 20px 50px rgba(0,0,0,0.7);
-      transform:scale(0.88); transition:transform 0.3s ease;
+      transform:scale(0.86); transition:transform 0.4s ease 0.6s;
+      opacity:0;
     }
-    .curtain-overlay.open .aurora-modal-card { transform:scale(1); }
+    .curtain-overlay.revealed .aurora-modal-card { transform:scale(1); opacity:1; }
 
-    .aurora-candles {
-      font-size:1.5rem;
-      letter-spacing:0.22em;
-      margin-bottom:8px;
-    }
-    .aurora-small-label {
-      font-size:0.64rem;
-      letter-spacing:0.2em;
-      color:var(--gold);
-      font-weight:800;
-      text-transform:uppercase;
-      margin-bottom:8px;
-    }
-    .aurora-modal-card h2 {
-      font-family:'Anton',sans-serif;
-      font-size:clamp(1.7rem,6.5vw,2.3rem);
-      color:#ffffff;
-      line-height:1.05;
-      letter-spacing:0.02em;
-      margin-bottom:16px;
-      text-transform:uppercase;
-    }
-    .aurora-frame {
-      background:#120a24;
-      border:2px solid var(--gold);
-      border-radius:16px;
-      padding:6px;
-      margin:0 auto 14px;
-      max-width:290px;
-      box-shadow:0 0 24px rgba(229,184,75,0.3);
-      overflow:hidden;
-    }
-    .aurora-frame img {
-      width:100%;
-      height:auto;
-      border-radius:12px;
-      display:block;
-    }
-    .aurora-caption {
-      color:#e5d4ff;
-      font-size:0.78rem;
-      font-weight:700;
-      line-height:1.4;
-      margin-bottom:16px;
-      padding:0 6px;
-    }
-    .aurora-btn-row {
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      gap:10px;
-      flex-wrap:wrap;
-    }
-    .blast-btn {
-      background:linear-gradient(90deg,#facc15,#f59e0b);
-      color:#111;
-      border:2px solid #fff;
-      border-radius:999px;
-      padding:12px 18px;
-      font-family:'Anton',sans-serif;
-      font-size:0.82rem;
-      letter-spacing:0.05em;
-      cursor:pointer;
-      box-shadow:0 6px 18px rgba(0,0,0,0.35);
-      flex:1;
-      min-width:180px;
-    }
-    .blast-btn:active { transform:scale(0.96); }
-
-    .close-reveal-btn {
-      background:linear-gradient(90deg,#facc15,#eab308);
-      color:#111;
-      border:none;
-      border-radius:999px;
-      padding:12px 18px;
-      font-family:'Anton',sans-serif;
-      font-size:0.82rem;
-      letter-spacing:0.05em;
-      cursor:pointer;
-      flex:1;
-      min-width:120px;
-    }
-    .close-reveal-btn:active { transform:scale(0.96); }
-
-    /* SCREEN FLASH FOR BLAST */
-    .blast-flash {
-      position:fixed; inset:0; z-index:940;
-      background:radial-gradient(circle, rgba(255,215,0,0.55) 0%, rgba(255,120,0,0.15) 45%, transparent 70%);
-      opacity:0; pointer-events:none; transition:opacity 0.15s ease;
-    }
-    .blast-flash.active { opacity:1; }
+    .aurora-candles { font-size:1.5rem; letter-spacing:0.22em; margin-bottom:8px; }
+    .aurora-small-label { font-size:0.64rem; letter-spacing:0.2em; color:var(--gold); font-weight:800; text-transform:uppercase; margin-bottom:8px; }
+    .aurora-modal-card h2 { font-family:'Anton',sans-serif; font-size:clamp(1.7rem,6.5vw,2.3rem); color:#fff; line-height:1.05; margin-bottom:16px; }
+    .aurora-frame { background:#120a24; border:2px solid var(--gold); border-radius:16px; padding:6px; margin:0 auto 14px; max-width:290px; box-shadow:0 0 24px rgba(229,184,75,0.3); overflow:hidden; }
+    .aurora-frame img { width:100%; height:auto; border-radius:12px; display:block; }
+    .aurora-caption { color:#e5d4ff; font-size:0.78rem; font-weight:700; line-height:1.4; margin-bottom:16px; padding:0 6px; }
+    .aurora-btn-row { display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap; }
+    .blast-btn { background:linear-gradient(90deg,#facc15,#f59e0b); color:#111; border:2px solid #fff; border-radius:999px; padding:12px 18px; font-family:'Anton',sans-serif; font-size:0.82rem; cursor:pointer; box-shadow:0 6px 18px rgba(0,0,0,0.35); flex:1; min-width:180px; }
+    .close-reveal-btn { background:linear-gradient(90deg,#facc15,#eab308); color:#111; border:none; border-radius:999px; padding:12px 18px; font-family:'Anton',sans-serif; font-size:0.82rem; cursor:pointer; flex:1; min-width:120px; }
 
     .red-panel { background:var(--red); border-radius:24px; padding:32px 22px; margin:30px 0; }
     .red-panel h2 { font-family:'Anton',sans-serif; font-size:clamp(1.9rem,7vw,3.2rem); color:#fff; line-height:0.95; margin:10px 0; }
@@ -287,12 +227,6 @@
     .step.s2 { top:28%; right:-2%; }
     .step.s3 { bottom:8%; right:8%; background:#8f0f0b; }
     .step.s4 { bottom:20%; left:-2%; }
-
-    .countdown-panel { background:#0d152e; border:2px solid var(--gold); border-radius:22px; padding:24px 18px; margin-top:28px; text-align:center; }
-    .countdown-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:14px; }
-    .cd-box { background:var(--cream); color:#111; border-radius:12px; padding:12px 4px; }
-    .cd-box strong { font-family:'Anton',sans-serif; font-size:clamp(1.5rem,6vw,2.2rem); display:block; line-height:1; }
-    .cd-box span { font-size:0.62rem; font-weight:700; letter-spacing:0.14em; color:#333; }
 
     .contact-box { background:var(--card); border:1px solid var(--gold); border-radius:20px; padding:24px; text-align:center; margin-top:22px; }
     .contact-links { display:flex; flex-direction:column; gap:10px; margin-top:16px; }
@@ -330,9 +264,11 @@
       .section-cards, .director-grid, .event-cards-grid { grid-template-columns:1fr; }
       .simulate-box { grid-template-columns:1fr; }
       .hero-top-cards, .hero-bottom-cards { grid-template-columns:1fr 1fr; gap:8px; }
-      .mini-card-text strong { font-size:0.68rem; }
-      .mini-card-text span { font-size:0.56rem; }
+      .mini-card-text strong { font-size:0.78rem; }
+      .mini-card-text span { font-size:0.64rem; }
       .name-info h3 { font-size:1.2rem; }
+      .hero-center h1 { font-size:clamp(3rem,16vw,5.2rem); }
+      .hero-meta { font-size:0.8rem; }
     }
   </style>
 </head>
@@ -380,7 +316,7 @@
     </div>
   </section>
 
-  <!-- HERO -->
+  <!-- HERO (TEXT ENLARGED) -->
   <section class="hero" id="heroSection">
     <div class="top-banner" id="topBanner">
       <div class="banner-left">
@@ -495,7 +431,7 @@
     </div>
   </section>
 
-  <!-- DIRECTORS WITH QUOTES -->
+  <!-- DIRECTORS -->
   <section class="block" id="directors-section">
     <div class="label reveal">LEADERSHIP • ADVOCATES</div>
     <h2 class="section-title display reveal">DIRECTORS &amp; MANAGEMENT</h2>
@@ -547,7 +483,7 @@
 
     <div class="curtain-ready-box reveal">
       <h2>ANNUAL DAY TIME COMPLETED • AURORA 2026</h2>
-      <p>Press the golden Aurora button below to reveal the Aurora 2026 celebration popup with party sprays &amp; golden flames!</p>
+      <p>Press the golden Aurora button below to open the curtains and reveal Aurora 2026 with party sprays &amp; golden flames!</p>
       <button class="open-curtain-btn" onclick="openCurtainWithBlast()">AURORA 2026 — OPEN CURTAIN</button>
     </div>
 
@@ -560,7 +496,6 @@
           <p>“An eve of symphony and talent—celebrating stage artistry, music, and student excellence.”</p>
         </div>
       </div>
-
       <div class="event-card reveal">
         <div class="event-card-img placeholder">WORLD OZONE DAY<br>16 SEPTEMBER</div>
         <div class="event-card-body">
@@ -569,7 +504,6 @@
           <p>“Save Ozone Layer, Save Life — a healthier ozone layer means a safer planet.”</p>
         </div>
       </div>
-
       <div class="event-card reveal">
         <div class="event-card-img placeholder">PARENT-TEACHER<br>MEETING</div>
         <div class="event-card-body">
@@ -578,7 +512,6 @@
           <p>“Together for a brighter future — discussing progress, sharing concerns, and planning learning.”</p>
         </div>
       </div>
-
       <div class="event-card reveal">
         <div class="event-card-img placeholder">FARMERS DAY<br>GALIVEEDU</div>
         <div class="event-card-body">
@@ -587,7 +520,6 @@
           <p>“If you ate today, thank a farmer.”</p>
         </div>
       </div>
-
       <div class="event-card reveal">
         <div class="event-card-img placeholder">WORLD AIDS DAY<br>DECEMBER 1</div>
         <div class="event-card-body">
@@ -596,7 +528,6 @@
           <p>“Awareness saves lives; compassion builds a stronger tomorrow.”</p>
         </div>
       </div>
-
       <div class="event-card reveal">
         <div class="event-card-img placeholder">NATIONAL<br>MATHEMATICS DAY</div>
         <div class="event-card-body">
@@ -666,25 +597,24 @@
 
   <footer>© 2026 RAVICHANDRA EXCELLENCE • JPX STUDIO • GALIVEEDU</footer>
 
-  <!-- CONFETTI / SPRAY CANVAS -->
+  <!-- CONFETTI CANVAS -->
   <canvas id="confettiCanvas"></canvas>
   <div class="blast-flash" id="blastFlash"></div>
 
-  <!-- AURORA 2026 CURTAIN REVEAL MODAL (MATCHES SCREENSHOT) -->
+  <!-- CURTAIN REVEAL OVERLAY WITH REAL OPENING CURTAINS -->
   <div class="curtain-overlay" id="curtainOverlay">
+    <div class="curtain-curtain-left"></div>
+    <div class="curtain-curtain-right"></div>
     <div class="aurora-modal-card">
       <div class="aurora-candles">🕯️ ✨ 🔥 ✨ 🕯️</div>
       <div class="aurora-small-label">ANNUAL DAY COMPLETED • CURTAIN REVEAL</div>
       <h2>AURORA 2026 ANNUAL DAY</h2>
-
       <div class="aurora-frame">
         <img src="aurora.jpeg" alt="Aurora 2026" />
       </div>
-
       <div class="aurora-caption">
         🎊 Party spray &amp; golden flame burst activated — celebrating Sri Ravichandra CBSE School!
       </div>
-
       <div class="aurora-btn-row">
         <button class="blast-btn" onclick="blastGoldenSprays()">🎆 BLAST GOLDEN SPRAYS AGAIN</button>
         <button class="close-reveal-btn" onclick="closeCurtain()">✕ CLOSE REVEAL</button>
@@ -706,17 +636,14 @@
   </div>
 
   <script>
-    // PRELOADER
     window.addEventListener('load', () => setTimeout(() => document.getElementById('preloader').classList.add('hide'), 2200));
     setTimeout(() => { const p = document.getElementById('preloader'); if (p && !p.classList.contains('hide')) p.classList.add('hide'); }, 2600);
 
-    // SCROLL REVEAL
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
     }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-    // SINGLE PHOTO MODAL
     function openSinglePhoto(src, name, role) {
       const wrap = document.getElementById('modalPhotoWrap');
       wrap.innerHTML = '';
@@ -735,7 +662,6 @@
     document.getElementById('modalCloseBtn').addEventListener('click', closeSinglePhoto);
     document.getElementById('photoModal').addEventListener('click', e => { if (e.target.id === 'photoModal') closeSinglePhoto(); });
 
-    // COUNTDOWN TO 4:00 PM
     const targetDate = new Date("2026-12-30T16:00:00+05:30").getTime();
     const cdDays = document.getElementById("cdDays");
     const cdHours = document.getElementById("cdHours");
@@ -752,7 +678,7 @@
     updateCountdown();
     setInterval(updateCountdown, 1000);
 
-    // ================= CONFETTI / PARTY SPRAY / GOLDEN FLAME CANVAS =================
+    // CONFETTI / SPRAYS / GOLDEN FLAMES
     const canvas = document.getElementById('confettiCanvas');
     const ctx = canvas.getContext('2d');
     let particles = [];
@@ -814,10 +740,7 @@
         p.rot += p.rotSpeed;
         p.alpha -= p.decay;
 
-        if (p.alpha <= 0) {
-          particles.splice(i, 1);
-          continue;
-        }
+        if (p.alpha <= 0) { particles.splice(i, 1); continue; }
 
         ctx.save();
         ctx.globalAlpha = Math.max(p.alpha, 0);
@@ -841,16 +764,11 @@
         ctx.restore();
       }
 
-      if (particles.length > 0) {
-        animId = requestAnimationFrame(animateParticles);
-      } else {
-        animId = null;
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-      }
+      if (particles.length > 0) animId = requestAnimationFrame(animateParticles);
+      else { animId = null; ctx.clearRect(0, 0, canvas.width, canvas.height); }
     }
 
     function blastGoldenSprays() {
-      // Flash effect
       const flash = document.getElementById('blastFlash');
       flash.classList.add('active');
       setTimeout(() => flash.classList.remove('active'), 220);
@@ -858,17 +776,22 @@
       setTimeout(spawnBlast, 250);
     }
 
-    // CURTAIN MODAL OPEN / CLOSE
+    // CURTAIN OPEN WITH ANIMATION
     const curtainOverlay = document.getElementById('curtainOverlay');
     function openCurtainWithBlast() {
+      curtainOverlay.classList.remove('revealed');
       curtainOverlay.classList.add('open');
-      blastGoldenSprays();
+      // Open curtains after a short moment, then blast sprays
+      setTimeout(() => {
+        curtainOverlay.classList.add('revealed');
+        blastGoldenSprays();
+      }, 350);
     }
     function closeCurtain() {
-      curtainOverlay.classList.remove('open');
+      curtainOverlay.classList.remove('revealed');
+      setTimeout(() => curtainOverlay.classList.remove('open'), 400);
     }
 
-    // FEEDBACK FORM
     document.getElementById('feedbackForm').addEventListener('submit', function (e) {
       e.preventDefault();
       const name = document.getElementById('fbName').value.trim();
