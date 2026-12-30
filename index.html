@@ -76,7 +76,7 @@
     section.block { padding:64px 20px; max-width:980px; margin:0 auto; }
     .section-title { font-size:clamp(2.2rem,7vw,4.2rem); color:var(--cream); margin:10px 0 22px; }
 
-    /* LEFT TEXT / RIGHT PHOTO CARD */
+    /* LEFT TEXT / RIGHT PHOTO CARD (REDUCED PHOTO HEIGHT) */
     .person-row {
       background:var(--card);
       border:1px solid var(--border);
@@ -96,38 +96,44 @@
       box-shadow:0 18px 36px rgba(229,184,75,0.18);
     }
     .person-text {
-      padding:24px 20px;
+      padding:20px 18px;
       background:#111;
       display:flex;
       flex-direction:column;
       justify-content:center;
     }
-    .person-text .num { font-family:'Anton',sans-serif; font-size:1.5rem; color:var(--gold); margin-bottom:6px; }
-    .person-text h3 { font-family:'Anton',sans-serif; font-size:1.6rem; color:var(--cream); line-height:1; margin-bottom:8px; }
-    .person-text p { color:var(--muted); font-size:0.85rem; }
-    .person-pill-row { margin-top:14px; }
-    .pill { display:inline-block; background:var(--cream); color:#111; font-weight:700; font-size:0.72rem; letter-spacing:0.1em; padding:7px 14px; border-radius:999px; text-transform:uppercase; }
+    .person-text .num { font-family:'Anton',sans-serif; font-size:1.4rem; color:var(--gold); margin-bottom:6px; }
+    .person-text h3 { font-family:'Anton',sans-serif; font-size:1.45rem; color:var(--cream); line-height:1.05; margin-bottom:6px; }
+    .person-text p { color:var(--muted); font-size:0.82rem; }
+    .person-pill-row { margin-top:12px; }
+    .pill { display:inline-block; background:var(--cream); color:#111; font-weight:700; font-size:0.7rem; letter-spacing:0.1em; padding:6px 13px; border-radius:999px; text-transform:uppercase; }
 
     .person-photo {
       background:#fff;
-      min-height:260px;
+      height:190px;           /* REDUCED HEIGHT */
+      max-height:190px;
       display:flex;
       align-items:center;
       justify-content:center;
       overflow:hidden;
       border-left:1px solid var(--border);
     }
-    .person-photo img { width:100%; height:100%; object-fit:cover; object-position:top center; display:block; }
+    .person-photo img {
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      object-position:top center;
+      display:block;
+    }
     .photo-placeholder {
-      width:100%; height:100%; min-height:260px;
+      width:100%; height:190px;
       background:linear-gradient(180deg,#f5f5f5,#e2e2e2);
       display:grid; place-items:center; color:#666;
-      font-family:'Anton',sans-serif; font-size:1.1rem;
-      letter-spacing:0.1em; text-align:center; padding:14px;
+      font-family:'Anton',sans-serif; font-size:1rem;
+      letter-spacing:0.1em; text-align:center; padding:12px;
     }
 
-    /* EXTRA SPACE BETWEEN REMAINING NAMES */
-    .spaced-members { display:flex; flex-direction:column; gap:34px; margin-top:34px; }
+    .spaced-members { display:flex; flex-direction:column; gap:28px; margin-top:30px; }
 
     .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:28px 0 36px; }
     .stat { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px 14px; }
@@ -138,7 +144,7 @@
     .red-panel h2 { font-family:'Anton',sans-serif; font-size:clamp(2rem,7vw,3.4rem); color:#fff; line-height:0.95; margin:12px 0; }
     .red-panel p { color:#ffe3e0; margin-bottom:22px; }
     .tile-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-    .tile { background:#260707; color:#fff; border-radius:14px; padding:20px 16px; min-height:130px; display:flex; flex-direction:column; justify-content:center; }
+    .tile { background:#260707; color:#fff; border-radius:14px; padding:20px 16px; min-height:120px; display:flex; flex-direction:column; justify-content:center; }
     .tile h4 { font-family:'Anton',sans-serif; font-size:1.35rem; margin-bottom:4px; }
     .tile small { color:#e5b8b5; }
 
@@ -195,9 +201,10 @@
 
     @media (max-width:640px) {
       .section-cards { grid-template-columns:1fr; }
-      .person-text { padding:16px 14px; }
-      .person-text h3 { font-size:1.25rem; }
-      .person-photo, .photo-placeholder { min-height:210px; }
+      .person-text { padding:14px 12px; }
+      .person-text h3 { font-size:1.2rem; }
+      .person-photo { height:170px; max-height:170px; }
+      .photo-placeholder { height:170px; }
     }
   </style>
 </head>
@@ -290,7 +297,7 @@
       <div class="person-text">
         <div class="num">01</div>
         <h3>ONLY JOSHUA 77</h3>
-        <p>Founder • Creative Development &amp; Web. Responsive structure, semantic code, and interactive builds.</p>
+        <p>Founder • Creative Development &amp; Web.</p>
         <div class="person-pill-row"><span class="pill">Joshua</span></div>
       </div>
       <div class="person-photo">
@@ -303,7 +310,7 @@
       <div class="person-text">
         <div class="num">02</div>
         <h3>NIKHIL</h3>
-        <p>UI/UX Design &amp; Brand Direction — visual hierarchy, layout systems, and brand storytelling.</p>
+        <p>UI/UX Design &amp; Brand Direction.</p>
         <div class="person-pill-row"><span class="pill">Nikhil</span></div>
       </div>
       <div class="person-photo">
@@ -320,9 +327,8 @@
       <div class="stat"><strong>3D</strong><span>Annual Day Dec 30</span></div>
     </div>
 
-    <!-- REMAINING MEMBERS WITH SPACE: MADHU, FAZIL, JUNAID, YOGESWAR -->
+    <!-- 03–06 WITH SPACE & REDUCED PHOTO HEIGHT -->
     <div class="spaced-members">
-      <!-- 03 MADHU -->
       <div class="person-row reveal" onclick="openPhoto('madhu.jpeg', '03. MADHU', 'Motion & Interaction')">
         <div class="person-text">
           <div class="num">03</div>
@@ -335,7 +341,6 @@
         </div>
       </div>
 
-      <!-- 04 FAZIL -->
       <div class="person-row reveal" onclick="openPhoto('fazil.jpeg', '04. FAZIL', 'Modern Web Apps')">
         <div class="person-text">
           <div class="num">04</div>
@@ -348,7 +353,6 @@
         </div>
       </div>
 
-      <!-- 05 JUNAID -->
       <div class="person-row reveal" onclick="openPhoto('junaid.jpeg', '05. JUNAID', 'Performance & QA')">
         <div class="person-text">
           <div class="num">05</div>
@@ -361,7 +365,7 @@
         </div>
       </div>
 
-      <!-- 06 YOGESWAR -->
+      <!-- 06 YOGESWAR WITH NEW PHOTO -->
       <div class="person-row reveal" onclick="openPhoto('yogeswar.jpeg', '06. YOGESWAR', 'Copywriting & Research')">
         <div class="person-text">
           <div class="num">06</div>
@@ -370,7 +374,7 @@
           <div class="person-pill-row"><span class="pill">Yogeswar</span></div>
         </div>
         <div class="person-photo">
-          <img src="yogeswar.jpeg" alt="Yogeswar" onerror="this.parentElement.innerHTML='<div class=&quot;photo-placeholder&quot;>YOGESWAR<br>PHOTO</div>'" />
+          <img src="yogeswar.jpeg" alt="Yogeswar" />
         </div>
       </div>
     </div>
@@ -409,7 +413,7 @@
       <div class="person-row gold-border reveal" style="display:block; background:#0e1733;">
         <div class="person-text" style="background:#0e1733;">
           <span class="pill" style="background:#2a334a; color:var(--gold); margin-bottom:10px;">★ UPCOMING SCHOOL FUNCTION • 30 DEC 2026 • 4:00 PM</span>
-          <h3 style="margin-top:8px; font-size:1.7rem;">Annual Day Program — "Aurora 2026"</h3>
+          <h3 style="margin-top:8px; font-size:1.6rem;">Annual Day Program — "Aurora 2026"</h3>
           <p>“An eve of symphony and talent — a grand celebration of music, dance, drama, and shining achievements.”</p>
         </div>
       </div>
