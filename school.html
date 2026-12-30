@@ -18,7 +18,6 @@
     .display { font-family:'Anton',sans-serif; text-transform:uppercase; letter-spacing:0.02em; line-height:0.95; }
     .label { font-size:0.78rem; letter-spacing:0.22em; text-transform:uppercase; color:var(--gold); }
 
-    /* HEADER */
     header {
       position:sticky; top:0; z-index:100; background:rgba(10,10,10,0.94);
       backdrop-filter:blur(10px); border-bottom:1px solid var(--border);
@@ -39,7 +38,6 @@
     nav a:hover { color:var(--cream); }
     nav a.active { background:var(--gold); color:#111; font-weight:700; }
 
-    /* HERO */
     .hero { background:var(--cream); color:#111; padding:50px 22px 42px; text-align:center; }
     .hero h1 { font-family:'Anton',sans-serif; font-size:clamp(2.4rem,10vw,5rem); line-height:0.95; }
     .hero p { margin-top:10px; font-size:0.8rem; letter-spacing:0.2em; font-weight:700; }
@@ -57,7 +55,6 @@
     }
     .credit { text-align:center; font-size:0.75rem; letter-spacing:0.2em; color:var(--muted); text-transform:uppercase; }
 
-    /* DETAILS */
     .details-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin:24px 0; }
     .detail-card {
       background:var(--card); border:1px solid var(--border); border-radius:18px;
@@ -67,7 +64,6 @@
     .detail-card h4 { font-family:'Anton',sans-serif; font-size:1.2rem; color:var(--cream); margin-bottom:6px; }
     .detail-card p { color:var(--muted); font-size:0.88rem; }
 
-    /* DIRECTORS WITH PHOTOS */
     .director-card {
       background:var(--card); border:1px solid var(--gold); border-radius:22px;
       overflow:hidden; margin-bottom:22px;
@@ -88,7 +84,6 @@
     .director-info h3 { font-family:'Anton',sans-serif; font-size:1.6rem; color:var(--cream); margin-bottom:6px; }
     .director-info p { color:var(--muted); font-size:0.88rem; }
 
-    /* AURORA EVENT PHOTO */
     .aurora-card {
       background:var(--card); border:2px solid var(--gold); border-radius:22px;
       overflow:hidden; margin-bottom:28px; text-align:center;
@@ -108,7 +103,6 @@
     .aurora-info h3 { font-family:'Anton',sans-serif; font-size:1.8rem; color:var(--cream); margin-bottom:6px; }
     .aurora-info p { color:var(--muted); }
 
-    /* GALLERY */
     .gallery-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin-top:18px; }
     .gallery-item {
       background:var(--card); border:1px solid var(--border); border-radius:16px;
@@ -124,7 +118,6 @@
     .gallery-placeholder img { width:100%; height:100%; object-fit:cover; }
     .gallery-caption { padding:12px 14px; background:#111; color:var(--cream); font-size:0.8rem; letter-spacing:0.06em; font-weight:600; }
 
-    /* COUNTDOWN */
     .countdown-panel { background:#0d152e; border:2px solid var(--gold); border-radius:22px; padding:26px 20px; margin-top:28px; text-align:center; }
     .countdown-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:16px; }
     .cd-box { background:var(--cream); color:#111; border-radius:14px; padding:14px 6px; }
@@ -162,7 +155,7 @@
     <nav>
       <a href="index.html">Home</a>
       <a class="active" href="school.html">School</a>
-      <a href="index.html#social-section">Social Media</a>
+      <a href="social.html">Social Media</a>
     </nav>
   </header>
 
@@ -187,7 +180,7 @@
       </div>
       <div class="detail-card">
         <h4>Address</h4>
-        <p>Galiveedu, ANNAMAYYA District, Andhra Pradesh, India</p>
+        <p>Galiveedu, Annamayya District, Andhra Pradesh, India</p>
       </div>
       <div class="detail-card">
         <h4>Mission</h4>
@@ -237,7 +230,6 @@
     </div>
   </section>
 
-  <!-- AURORA EVENT -->
   <section class="block">
     <div class="label">ANNUAL DAY EVENT</div>
     <h2 class="section-title display">AURORA 2026</h2>
@@ -247,14 +239,14 @@
         <img src="aurora.jpeg" alt="Aurora 2026 — An Eve of Symphony and Talent" />
       </div>
       <div class="aurora-info">
-        <div class="pill">★ UPCOMING • 30 DEC 2026</div>
+        <div class="pill">★ UPCOMING • 30 DEC 2026 • 4:00 PM</div>
         <h3>AURORA 2026 — AN EVE OF SYMPHONY AND TALENT</h3>
         <p>“A grand celebration of music, dance, drama, and shining student talent.”</p>
       </div>
     </div>
 
     <div class="countdown-panel">
-      <div class="label">LIVE COUNTDOWN • AURORA 2026</div>
+      <div class="label">LIVE COUNTDOWN • AURORA 2026 (4:00 PM)</div>
       <div class="countdown-grid">
         <div class="cd-box"><strong id="cdDays">00</strong><span>DAYS</span></div>
         <div class="cd-box"><strong id="cdHours">00</strong><span>HOURS</span></div>
@@ -293,7 +285,8 @@
   <footer>© 2026 RAVICHANDRA EXCELLENCE • JPX STUDIO • GALIVEEDU</footer>
 
   <script>
-    const targetDate = new Date("2026-12-30T09:00:00+05:30").getTime();
+    // Updated to 4:00 PM on 30 Dec 2026
+    const targetDate = new Date("2026-12-30T16:00:00+05:30").getTime();
     const cdDays = document.getElementById("cdDays");
     const cdHours = document.getElementById("cdHours");
     const cdMins = document.getElementById("cdMins");
