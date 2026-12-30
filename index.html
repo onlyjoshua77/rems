@@ -44,7 +44,7 @@
     .top-sections-inner { max-width:980px; margin:0 auto; }
     .top-sections .label { text-align:center; margin-bottom:18px; display:block; }
     .section-cards { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
-    .section-card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:22px 16px; text-decoration:none; color:var(--text); display:flex; flex-direction:column; justify-content:space-between; min-height:140px; transition:transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease; will-change:transform; cursor:pointer; }
+    .section-card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:22px 16px; text-decoration:none; color:var(--text); display:flex; flex-direction:column; justify-content:space-between; min-height:140px; transition:transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease; cursor:pointer; }
     .section-card:hover, .section-card:active { border-color:var(--gold); box-shadow:0 14px 32px rgba(229,184,75,0.18); transform:translateY(-5px); }
     .section-card .num { font-family:'Anton',sans-serif; font-size:1.6rem; color:var(--gold); margin-bottom:10px; }
     .section-card h3 { font-family:'Anton',sans-serif; font-size:1.3rem; color:var(--cream); line-height:1.05; margin-bottom:8px; }
@@ -56,19 +56,17 @@
     .hero-inner { max-width:980px; width:100%; margin:0 auto; display:flex; flex-direction:column; justify-content:space-between; min-height:64vh; }
     .hero-top { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; font-size:0.72rem; letter-spacing:0.18em; font-weight:700; }
     .hero-center { text-align:center; padding:40px 0; }
-    .hero h1 { font-family:'Anton',sans-serif; font-size:clamp(3.2rem,15vw,7rem); font-weight:900; letter-spacing:0.01em; line-height:0.9; margin-bottom:10px; text-transform:uppercase; display:inline-block; will-change:transform; animation:titleWave 4s ease-in-out infinite; }
+    .hero h1 { font-family:'Anton',sans-serif; font-size:clamp(3.2rem,15vw,7rem); font-weight:900; letter-spacing:0.01em; line-height:0.9; margin-bottom:10px; text-transform:uppercase; display:inline-block; animation:titleWave 4s ease-in-out infinite; }
     @keyframes titleWave { 0%,100%{transform:translateX(0) skewX(0deg) scale(1);} 25%{transform:translateX(6px) skewX(-2deg) scale(1.015);} 50%{transform:translateX(-4px) skewX(1.5deg) scale(1);} 75%{transform:translateX(4px) skewX(-1deg) scale(1.01);} }
-    .hero h2 { font-family:'Anton',sans-serif; font-size:clamp(1.2rem,4.2vw,2rem); letter-spacing:0.16em; margin-bottom:20px; will-change:transform; animation:subFloat 3.2s ease-in-out infinite; }
+    .hero h2 { font-family:'Anton',sans-serif; font-size:clamp(1.2rem,4.2vw,2rem); letter-spacing:0.16em; margin-bottom:20px; animation:subFloat 3.2s ease-in-out infinite; }
     @keyframes subFloat { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-4px);} }
-    .hero-meta { font-size:0.78rem; letter-spacing:0.2em; font-weight:700; display:flex; justify-content:center; gap:14px; flex-wrap:wrap; will-change:transform; animation:metaPulse 3.6s ease-in-out infinite; }
-    @keyframes metaPulse { 0%,100%{transform:scale(1) translateY(0); opacity:1;} 50%{transform:scale(1.04) translateY(-2px); opacity:0.88;} }
+    .hero-meta { font-size:0.78rem; letter-spacing:0.2em; font-weight:700; display:flex; justify-content:center; gap:14px; flex-wrap:wrap; animation:metaPulse 3.6s ease-in-out infinite; }
+    @keyframes metaPulse { 0%,100%{transform:scale(1); opacity:1;} 50%{transform:scale(1.04); opacity:0.88;} }
     .hero hr { border:none; border-top:1px solid #cbbda0; margin:12px 0 18px; }
     .hero-foot { display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap; }
-    .hero-foot p { font-weight:700; letter-spacing:0.08em; font-size:0.72rem; text-transform:uppercase; animation:footDrift 5s ease-in-out infinite; }
-    @keyframes footDrift { 0%,100%{transform:translateX(0);} 50%{transform:translateX(4px);} }
+    .hero-foot p { font-weight:700; letter-spacing:0.08em; font-size:0.72rem; text-transform:uppercase; }
     .stamp { width:86px; height:86px; border:2px solid #111; border-radius:50%; display:grid; place-items:center; text-align:center; font-size:0.56rem; font-weight:700; letter-spacing:0.1em; cursor:pointer; animation:stampRotate 9s linear infinite; }
     @keyframes stampRotate { 0%{transform:rotate(-12deg);} 100%{transform:rotate(348deg);} }
-    .stamp:hover { animation-duration:2s; }
     .hero-foot a { color:#111; font-weight:700; text-decoration:underline; }
 
     .philosophy { padding:80px 24px; text-align:center; background:radial-gradient(circle at 50% 30%, #1c170c 0%, #0a0a0a 65%); border-bottom:1px solid var(--border); }
@@ -78,48 +76,77 @@
     section.block { padding:64px 20px; max-width:980px; margin:0 auto; }
     .section-title { font-size:clamp(2.2rem,7vw,4.2rem); color:var(--cream); margin:10px 0 22px; }
 
-    .profile-card { background:var(--card); border:1px solid var(--gold); border-radius:22px; overflow:hidden; max-width:440px; margin-bottom:34px; transition:transform 0.25s ease, box-shadow 0.25s ease; cursor:pointer; }
-    .profile-card:hover, .profile-card:active { transform:translateY(-6px) scale(1.015); box-shadow:0 20px 40px rgba(229,184,75,0.15); }
-    .profile-photo { background:#fff; aspect-ratio:4/5; display:flex; align-items:flex-end; justify-content:center; overflow:hidden; }
-    .profile-photo img { width:100%; height:100%; object-fit:cover; object-position:top center; display:block; }
-    .profile-placeholder { width:100%; height:100%; background:linear-gradient(180deg,#f7f7f7,#e8e8e8); display:grid; place-items:center; color:#777; font-family:'Anton',sans-serif; font-size:1.4rem; letter-spacing:0.1em; }
-    .profile-info { padding:20px 22px; background:#111; }
-    .profile-info h3 { font-family:'Anton',sans-serif; font-size:1.6rem; color:var(--cream); }
-    .profile-info p { color:var(--gold); font-size:0.8rem; letter-spacing:0.16em; text-transform:uppercase; margin-top:6px; }
+    /* LEFT TEXT / RIGHT PHOTO CARD */
+    .person-row {
+      background:var(--card);
+      border:1px solid var(--border);
+      border-radius:22px;
+      overflow:hidden;
+      margin-bottom:22px;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      align-items:stretch;
+      transition:transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      cursor:pointer;
+    }
+    .person-row.gold-border { border-color:var(--gold); }
+    .person-row:hover, .person-row:active {
+      border-color:var(--gold);
+      transform:translateY(-5px);
+      box-shadow:0 18px 36px rgba(229,184,75,0.18);
+    }
+    .person-text {
+      padding:24px 20px;
+      background:#111;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+    }
+    .person-text .num { font-family:'Anton',sans-serif; font-size:1.5rem; color:var(--gold); margin-bottom:6px; }
+    .person-text h3 { font-family:'Anton',sans-serif; font-size:1.6rem; color:var(--cream); line-height:1; margin-bottom:8px; }
+    .person-text p { color:var(--muted); font-size:0.85rem; }
+    .person-pill-row { margin-top:14px; }
+    .pill { display:inline-block; background:var(--cream); color:#111; font-weight:700; font-size:0.72rem; letter-spacing:0.1em; padding:7px 14px; border-radius:999px; text-transform:uppercase; }
 
-    .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:28px 0 42px; }
-    .stat { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px 14px; transition:transform 0.25s, border-color 0.25s; cursor:pointer; }
-    .stat:hover, .stat:active { transform:translateY(-5px); border-color:var(--gold); }
+    .person-photo {
+      background:#fff;
+      min-height:260px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      overflow:hidden;
+      border-left:1px solid var(--border);
+    }
+    .person-photo img { width:100%; height:100%; object-fit:cover; object-position:top center; display:block; }
+    .photo-placeholder {
+      width:100%; height:100%; min-height:260px;
+      background:linear-gradient(180deg,#f5f5f5,#e2e2e2);
+      display:grid; place-items:center; color:#666;
+      font-family:'Anton',sans-serif; font-size:1.1rem;
+      letter-spacing:0.1em; text-align:center; padding:14px;
+    }
+
+    /* EXTRA SPACE BETWEEN REMAINING NAMES */
+    .spaced-members { display:flex; flex-direction:column; gap:34px; margin-top:34px; }
+
+    .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:28px 0 36px; }
+    .stat { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px 14px; }
     .stat strong { font-family:'Anton',sans-serif; font-size:2.3rem; color:var(--gold); display:block; }
     .stat span { font-size:0.72rem; letter-spacing:0.16em; color:var(--muted); text-transform:uppercase; }
-
-    .role-card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:22px; margin-bottom:14px; display:grid; grid-template-columns:54px 1fr auto; gap:14px; align-items:center; transition:transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease; will-change:transform; cursor:pointer; }
-    .role-card.active { border-color:var(--gold); }
-    .role-card:hover, .role-card:active { border-color:var(--gold); box-shadow:0 12px 30px rgba(229,184,75,0.12); }
-    .role-num { font-family:'Anton',sans-serif; font-size:1.6rem; color:var(--gold); }
-    .role-card h3 { font-family:'Anton',sans-serif; font-size:1.45rem; color:var(--cream); line-height:1; margin-bottom:6px; }
-    .role-card p { color:var(--muted); font-size:0.9rem; }
-    .pill { background:var(--cream); color:#111; font-weight:700; font-size:0.72rem; letter-spacing:0.1em; padding:8px 14px; border-radius:999px; text-transform:uppercase; white-space:nowrap; transition:transform 0.18s ease, background 0.2s; }
-    .role-card:hover .pill, .role-card:active .pill { transform:scale(1.08); background:var(--gold); }
 
     .red-panel { background:var(--red); border-radius:24px; padding:36px 24px; margin:34px 0; }
     .red-panel h2 { font-family:'Anton',sans-serif; font-size:clamp(2rem,7vw,3.4rem); color:#fff; line-height:0.95; margin:12px 0; }
     .red-panel p { color:#ffe3e0; margin-bottom:22px; }
     .tile-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-    .tile { background:#260707; color:#fff; border-radius:14px; padding:20px 16px; min-height:130px; display:flex; flex-direction:column; justify-content:center; transform:rotate(-2deg); transition:transform 0.25s ease, background 0.25s; will-change:transform; cursor:pointer; }
-    .tile:nth-child(even) { transform:rotate(2deg); }
-    .tile:hover, .tile:active { background:#3a0b0b; }
+    .tile { background:#260707; color:#fff; border-radius:14px; padding:20px 16px; min-height:130px; display:flex; flex-direction:column; justify-content:center; }
     .tile h4 { font-family:'Anton',sans-serif; font-size:1.35rem; margin-bottom:4px; }
     .tile small { color:#e5b8b5; }
 
     .process-wrap { background:var(--cream); color:#111; border-radius:24px; padding:36px 20px; margin-top:30px; text-align:center; }
-    .process-circle { position:relative; width:min(360px,90vw); height:min(360px,90vw); margin:26px auto 0; border:2px dashed #b9ad96; border-radius:50%; display:grid; place-items:center; animation:spinSlow 40s linear infinite; transition:animation-play-state 0.3s; }
-    .process-circle:hover, .process-circle:active { animation-play-state:paused; }
+    .process-circle { position:relative; width:min(360px,90vw); height:min(360px,90vw); margin:26px auto 0; border:2px dashed #b9ad96; border-radius:50%; display:grid; place-items:center; animation:spinSlow 40s linear infinite; }
     @keyframes spinSlow { to{transform:rotate(360deg);} }
-    .process-center { font-family:'Anton',sans-serif; font-size:2rem; line-height:0.95; animation:spinSlowReverse 40s linear infinite; }
-    @keyframes spinSlowReverse { to{transform:rotate(-360deg);} }
-    .step { position:absolute; background:#111; color:#fff; font-family:'Anton',sans-serif; font-size:0.85rem; padding:10px 14px; border-radius:12px; white-space:nowrap; transition:transform 0.2s; cursor:pointer; }
-    .step:hover, .step:active { transform:scale(1.15); }
+    .process-center { font-family:'Anton',sans-serif; font-size:2rem; line-height:0.95; }
+    .step { position:absolute; background:#111; color:#fff; font-family:'Anton',sans-serif; font-size:0.85rem; padding:10px 14px; border-radius:12px; white-space:nowrap; }
     .step.red { background:var(--red); }
     .step.s1 { top:10%; left:2%; }
     .step.s2 { top:28%; right:-2%; }
@@ -128,50 +155,50 @@
 
     .countdown-panel { background:#0d152e; border:2px solid var(--gold); border-radius:22px; padding:26px 20px; margin-top:32px; text-align:center; }
     .countdown-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:16px; }
-    .cd-box { background:var(--cream); color:#111; border-radius:14px; padding:14px 6px; transition:transform 0.2s; }
-    .cd-box:hover { transform:scale(1.06); }
+    .cd-box { background:var(--cream); color:#111; border-radius:14px; padding:14px 6px; }
     .cd-box strong { font-family:'Anton',sans-serif; font-size:clamp(1.6rem,6vw,2.4rem); display:block; line-height:1; }
     .cd-box span { font-size:0.65rem; font-weight:700; letter-spacing:0.16em; color:#333; }
 
-    .contact-box { background:var(--card); border:1px solid var(--gold); border-radius:20px; padding:28px; text-align:center; margin-top:24px; transition:transform 0.25s, box-shadow 0.25s; }
-    .contact-box:hover, .contact-box:active { transform:translateY(-4px); box-shadow:0 16px 36px rgba(229,184,75,0.15); }
+    .contact-box { background:var(--card); border:1px solid var(--gold); border-radius:20px; padding:28px; text-align:center; margin-top:24px; }
     .contact-links { display:flex; flex-direction:column; gap:12px; margin-top:18px; }
-    .contact-btn { display:flex; align-items:center; justify-content:center; gap:10px; text-decoration:none; font-family:'Anton',sans-serif; font-size:1.05rem; letter-spacing:0.06em; padding:14px 18px; border-radius:14px; transition:transform 0.2s, filter 0.2s; }
-    .contact-btn:active { transform:scale(0.96); }
+    .contact-btn { display:flex; align-items:center; justify-content:center; gap:10px; text-decoration:none; font-family:'Anton',sans-serif; font-size:1.05rem; letter-spacing:0.06em; padding:14px 18px; border-radius:14px; }
     .contact-btn.insta { background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); color:#fff; }
     .contact-btn.school { background:linear-gradient(45deg,#1e3c72,#2a5298); color:#fff; border:1px solid var(--gold); }
     .contact-btn.whatsapp { background:#25D366; color:#062b14; }
     .contact-btn.email { background:var(--cream); color:#111; }
-    .contact-btn:hover { filter:brightness(1.1); }
 
     .feedback-box { background:var(--card); border:1px solid var(--border); border-radius:22px; padding:28px 22px; margin-top:34px; }
     .feedback-box h2 { font-family:'Anton',sans-serif; font-size:clamp(1.8rem,6vw,2.6rem); color:var(--cream); margin:8px 0 18px; }
     .feedback-form { display:flex; flex-direction:column; gap:14px; }
     .feedback-form label { font-size:0.72rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold); font-weight:700; }
-    .feedback-form input, .feedback-form textarea { width:100%; background:#0b0b0b; border:1px solid var(--border); border-radius:12px; padding:14px; color:var(--text); font-family:'Inter',sans-serif; font-size:0.95rem; outline:none; transition:border-color 0.2s, box-shadow 0.2s; }
-    .feedback-form input:focus, .feedback-form textarea:focus { border-color:var(--gold); box-shadow:0 0 0 3px rgba(229,184,75,0.15); }
+    .feedback-form input, .feedback-form textarea { width:100%; background:#0b0b0b; border:1px solid var(--border); border-radius:12px; padding:14px; color:var(--text); font-family:'Inter',sans-serif; font-size:0.95rem; outline:none; }
     .feedback-form textarea { min-height:120px; resize:vertical; }
-    .feedback-submit { margin-top:6px; background:var(--gold); color:#111; border:none; border-radius:999px; padding:14px 22px; font-family:'Anton',sans-serif; font-size:1.05rem; letter-spacing:0.08em; text-transform:uppercase; cursor:pointer; transition:transform 0.18s ease, background 0.2s; }
-    .feedback-submit:hover { background:#f3c860; }
-    .feedback-submit:active { transform:scale(0.95); }
-    .feedback-note { margin-top:12px; color:var(--muted); font-size:0.8rem; }
+    .feedback-submit { margin-top:6px; background:var(--gold); color:#111; border:none; border-radius:999px; padding:14px 22px; font-family:'Anton',sans-serif; font-size:1.05rem; letter-spacing:0.08em; text-transform:uppercase; cursor:pointer; }
 
-    .modal-overlay { position:fixed; inset:0; z-index:200; background:rgba(0,0,0,0.78); display:grid; place-items:center; padding:22px; opacity:0; pointer-events:none; transition:opacity 0.25s ease; }
+    /* PHOTO MODAL */
+    .modal-overlay { position:fixed; inset:0; z-index:300; background:rgba(0,0,0,0.86); display:grid; place-items:center; padding:20px; opacity:0; pointer-events:none; transition:opacity 0.25s ease; }
     .modal-overlay.open { opacity:1; pointer-events:auto; }
-    .modal { background:var(--card); border:1px solid var(--gold); border-radius:20px; max-width:440px; width:100%; padding:28px 24px; transform:scale(0.9) translateY(16px); transition:transform 0.25s ease; }
+    .modal { background:var(--card); border:1px solid var(--gold); border-radius:22px; max-width:420px; width:100%; overflow:hidden; transform:scale(0.9) translateY(16px); transition:transform 0.25s ease; }
     .modal-overlay.open .modal { transform:scale(1) translateY(0); }
-    .modal .label { margin-bottom:10px; }
-    .modal h3 { font-family:'Anton',sans-serif; font-size:1.8rem; color:var(--cream); margin-bottom:10px; }
-    .modal p { color:var(--muted); margin-bottom:20px; }
-    .modal button { background:var(--gold); color:#111; border:none; border-radius:999px; padding:10px 20px; font-weight:700; cursor:pointer; font-family:'Inter',sans-serif; transition:transform 0.15s; }
-    .modal button:active { transform:scale(0.94); }
+    .modal-photo-wrap { background:#fff; width:100%; aspect-ratio:4/5; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+    .modal-photo-wrap img { width:100%; height:100%; object-fit:cover; object-position:top center; display:block; }
+    .modal-info { padding:18px 20px 22px; background:#111; text-align:center; }
+    .modal-info .label { margin-bottom:6px; }
+    .modal-info h3 { font-family:'Anton',sans-serif; font-size:1.6rem; color:var(--cream); margin-bottom:6px; }
+    .modal-info p { color:var(--muted); font-size:0.85rem; margin-bottom:14px; }
+    .modal-close-btn { background:var(--gold); color:#111; border:none; border-radius:999px; padding:10px 22px; font-family:'Anton',sans-serif; cursor:pointer; }
 
     .reveal { opacity:0; transform:translateY(24px); transition:opacity 0.6s ease, transform 0.6s ease; }
     .reveal.visible { opacity:1; transform:translateY(0); }
 
     footer { text-align:center; padding:36px 20px; color:var(--muted); font-size:0.78rem; letter-spacing:0.14em; text-transform:uppercase; border-top:1px solid var(--border); }
 
-    @media (max-width:600px) { .section-cards { grid-template-columns:1fr; } }
+    @media (max-width:640px) {
+      .section-cards { grid-template-columns:1fr; }
+      .person-text { padding:16px 14px; }
+      .person-text h3 { font-size:1.25rem; }
+      .person-photo, .photo-placeholder { min-height:210px; }
+    }
   </style>
 </head>
 <body>
@@ -185,9 +212,7 @@
 
   <header>
     <a class="brand" href="#top">
-      <div class="brand-badge">
-        <img src="logo.jpeg" alt="Sri Ravichandra Logo" />
-      </div>
+      <div class="brand-badge"><img src="logo.jpeg" alt="Sri Ravichandra Logo" /></div>
       <div class="brand-text">
         <div class="display">RAVICHANDRA EXCELLENCE</div>
         <small>PARTS 1 • 2 • 3</small>
@@ -205,27 +230,15 @@
       <span class="label">EXPLORE • 3 SECTIONS</span>
       <div class="section-cards">
         <a class="section-card" href="#profile-section">
-          <div>
-            <div class="num">01</div>
-            <h3>OUR PROFILE</h3>
-            <p>Founder, team roles and creators.</p>
-          </div>
+          <div><div class="num">01</div><h3>OUR PROFILE</h3><p>Founder, team roles and creators.</p></div>
           <div class="arrow">OPEN ↓</div>
         </a>
         <a class="section-card" href="school.html">
-          <div>
-            <div class="num">02</div>
-            <h3>SCHOOL</h3>
-            <p>Details, address, directors &amp; photos.</p>
-          </div>
+          <div><div class="num">02</div><h3>SCHOOL</h3><p>Details, address, directors &amp; photos.</p></div>
           <div class="arrow">OPEN →</div>
         </a>
         <a class="section-card" href="social.html">
-          <div>
-            <div class="num">03</div>
-            <h3>SOCIAL MEDIA</h3>
-            <p>AI Assistant &amp; direct links.</p>
-          </div>
+          <div><div class="num">03</div><h3>SOCIAL MEDIA</h3><p>AI Assistant, Chat &amp; CareNest.</p></div>
           <div class="arrow">OPEN →</div>
         </a>
       </div>
@@ -238,7 +251,6 @@
         <span>PART 1 • PORTFOLIO × DEVELOPER FLEX</span>
         <span>FOUNDER: ONLY JOSHUA 77</span>
       </div>
-
       <div class="hero-center">
         <h1 id="heroTitle">RAVICHANDRA</h1>
         <h2 id="heroSub">EXCELLENCE</h2>
@@ -246,12 +258,11 @@
           <span>1 PERSON</span><span>•</span><span>1 CRAFT</span><span>•</span><span>6 MINDS</span>
         </div>
       </div>
-
       <div>
         <hr />
         <div class="hero-foot">
           <p>SRI RAVICHANDRA SQUAD • GALIVEEDU</p>
-          <div class="stamp" id="stamp">JPX<br />STUDIO<br />2026</div>
+          <div class="stamp">JPX<br />STUDIO<br />2026</div>
           <p>
             <a href="https://instagram.com/mr_josh_vr_777.Jesus" target="_blank">@MR_JOSH_VR_777.JESUS</a>
             &nbsp;•&nbsp;
@@ -274,17 +285,33 @@
     <div class="label reveal">PART 1 • FOUNDER &amp; TEAM ROLES</div>
     <h2 class="section-title display reveal">ABOUT JOSHUA &amp; THE CREATORS</h2>
 
-    <div class="profile-card reveal" data-title="ONLY JOSHUA 77" data-desc="Founder • Creative Development & Web. Building responsive, semantic, and interactive experiences for the Ravichandra Excellence collective.">
-      <div class="profile-photo">
-        <img src="joshua.jpeg" alt="Only Joshua 77" />
-      </div>
-      <div class="profile-info">
+    <!-- 01 ONLY JOSHUA 77 -->
+    <div class="person-row gold-border reveal" onclick="openPhoto('joshua.jpeg', '01. ONLY JOSHUA 77', 'Founder • Creative Development & Web')">
+      <div class="person-text">
+        <div class="num">01</div>
         <h3>ONLY JOSHUA 77</h3>
-        <p>FOUNDER • CREATIVE DEVELOPMENT &amp; WEB</p>
+        <p>Founder • Creative Development &amp; Web. Responsive structure, semantic code, and interactive builds.</p>
+        <div class="person-pill-row"><span class="pill">Joshua</span></div>
+      </div>
+      <div class="person-photo">
+        <img src="joshua.jpeg" alt="Only Joshua 77" />
       </div>
     </div>
 
-    <h3 class="display reveal" style="font-size:clamp(2rem,6vw,3rem); color:var(--cream); margin-bottom:14px;">REPRESENTING US AS ONE COLLECTIVE.</h3>
+    <!-- 02 NIKHIL -->
+    <div class="person-row gold-border reveal" onclick="openPhoto('nikhil.jpeg', '02. NIKHIL', 'UI/UX Design & Brand Direction')">
+      <div class="person-text">
+        <div class="num">02</div>
+        <h3>NIKHIL</h3>
+        <p>UI/UX Design &amp; Brand Direction — visual hierarchy, layout systems, and brand storytelling.</p>
+        <div class="person-pill-row"><span class="pill">Nikhil</span></div>
+      </div>
+      <div class="person-photo">
+        <img src="nikhil.jpeg" alt="Nikhil" />
+      </div>
+    </div>
+
+    <h3 class="display reveal" style="font-size:clamp(2rem,6vw,3rem); color:var(--cream); margin:28px 0 12px;">REPRESENTING US AS ONE COLLECTIVE.</h3>
     <p class="reveal" style="color:var(--muted); margin-bottom:22px;">Every student owns one dedicated craft so the team ships as one unified studio.</p>
 
     <div class="stats reveal">
@@ -293,35 +320,59 @@
       <div class="stat"><strong>3D</strong><span>Annual Day Dec 30</span></div>
     </div>
 
-    <div class="role-card reveal" data-title="01 — UI/UX Design & Brand" data-desc="Owned by Nikhil. Visual hierarchy, layout systems, and brand storytelling.">
-      <div class="role-num">01</div>
-      <div><h3>UI/UX Design &amp; Brand Direction</h3><p>Visual hierarchy, layout systems, and brand storytelling.</p></div>
-      <div class="pill">Nikhil</div>
-    </div>
-    <div class="role-card active reveal" data-title="02 — Creative Development (YOU)" data-desc="Owned by Joshua. Responsive structure, semantic code, and interactive builds.">
-      <div class="role-num">02</div>
-      <div><h3>Creative Development</h3><p>Responsive structure, semantic code, and interactive builds.</p></div>
-      <div class="pill">Joshua</div>
-    </div>
-    <div class="role-card reveal" data-title="03 — Motion & Interaction" data-desc="Owned by Madhu. Preloader pacing, hover transitions, and kinetic rhythm.">
-      <div class="role-num">03</div>
-      <div><h3>Motion &amp; Interaction</h3><p>Preloader pacing, hover transitions, and kinetic rhythm.</p></div>
-      <div class="pill">Madhu</div>
-    </div>
-    <div class="role-card reveal" data-title="04 — Modern Web Apps" data-desc="Owned by Fazil. Modular components, state logic, and scalable builds.">
-      <div class="role-num">04</div>
-      <div><h3>Modern Web Apps</h3><p>Modular components, state logic, and scalable builds.</p></div>
-      <div class="pill">Fazil</div>
-    </div>
-    <div class="role-card reveal" data-title="05 — Performance & QA" data-desc="Owned by Junaid. Mobile polish, asset checks, and release stability.">
-      <div class="role-num">05</div>
-      <div><h3>Performance &amp; QA</h3><p>Mobile polish, asset checks, and release stability.</p></div>
-      <div class="pill">Junaid</div>
-    </div>
-    <div class="role-card reveal" data-title="06 — Copywriting & Research" data-desc="Owned by Yogeswar. Quotes, narratives, event notes, and clarity.">
-      <div class="role-num">06</div>
-      <div><h3>Copywriting &amp; Research</h3><p>Quotes, narratives, event notes, and clarity.</p></div>
-      <div class="pill">Yogeswar</div>
+    <!-- REMAINING MEMBERS WITH SPACE: MADHU, FAZIL, JUNAID, YOGESWAR -->
+    <div class="spaced-members">
+      <!-- 03 MADHU -->
+      <div class="person-row reveal" onclick="openPhoto('madhu.jpeg', '03. MADHU', 'Motion & Interaction')">
+        <div class="person-text">
+          <div class="num">03</div>
+          <h3>MOTION &amp; INTERACTION</h3>
+          <p>Preloader pacing, hover transitions, and kinetic rhythm.</p>
+          <div class="person-pill-row"><span class="pill">Madhu</span></div>
+        </div>
+        <div class="person-photo">
+          <img src="madhu.jpeg" alt="Madhu" />
+        </div>
+      </div>
+
+      <!-- 04 FAZIL -->
+      <div class="person-row reveal" onclick="openPhoto('fazil.jpeg', '04. FAZIL', 'Modern Web Apps')">
+        <div class="person-text">
+          <div class="num">04</div>
+          <h3>MODERN WEB APPS</h3>
+          <p>Modular components, state logic, and scalable builds.</p>
+          <div class="person-pill-row"><span class="pill">Fazil</span></div>
+        </div>
+        <div class="person-photo">
+          <img src="fazil.jpeg" alt="Fazil" />
+        </div>
+      </div>
+
+      <!-- 05 JUNAID -->
+      <div class="person-row reveal" onclick="openPhoto('junaid.jpeg', '05. JUNAID', 'Performance & QA')">
+        <div class="person-text">
+          <div class="num">05</div>
+          <h3>PERFORMANCE &amp; QA</h3>
+          <p>Mobile polish, asset checks, and release stability.</p>
+          <div class="person-pill-row"><span class="pill">Junaid</span></div>
+        </div>
+        <div class="person-photo">
+          <img src="junaid.jpeg" alt="Junaid" />
+        </div>
+      </div>
+
+      <!-- 06 YOGESWAR -->
+      <div class="person-row reveal" onclick="openPhoto('yogeswar.jpeg', '06. YOGESWAR', 'Copywriting & Research')">
+        <div class="person-text">
+          <div class="num">06</div>
+          <h3>COPYWRITING &amp; RESEARCH</h3>
+          <p>Quotes, narratives, event notes, and clarity.</p>
+          <div class="person-pill-row"><span class="pill">Yogeswar</span></div>
+        </div>
+        <div class="person-photo">
+          <img src="yogeswar.jpeg" alt="Yogeswar" onerror="this.parentElement.innerHTML='<div class=&quot;photo-placeholder&quot;>YOGESWAR<br>PHOTO</div>'" />
+        </div>
+      </div>
     </div>
   </section>
 
@@ -331,40 +382,22 @@
     <div class="red-panel reveal">
       <div class="label" style="color:#fff;">FIGMA × AI DESIGN SYSTEM</div>
       <h2>SELECTED PROJECTS (06)</h2>
-      <p>Tap any tile, service, orbiting step, or event card to inspect related thoughts and ideas.</p>
-
+      <p>Tap any tile to inspect related thoughts and ideas.</p>
       <div class="tile-grid">
-        <div class="tile" data-title="UI Research" data-desc="User flows, usability audits, and journey mapping for cleaner screens."><h4>UI Research</h4><small>Flows &amp; audits</small></div>
-        <div class="tile" data-title="Design Systems" data-desc="Reusable tokens, cards, and components that keep every page consistent."><h4>Design Systems</h4><small>Tokens &amp; cards</small></div>
-        <div class="tile" data-title="Prototyping" data-desc="Interactive transitions and motion previews that feel alive on touch."><h4>Prototyping</h4><small>Transitions</small></div>
-        <div class="tile" data-title="Mobile Apps" data-desc="Responsive interfaces tuned for small screens and fast thumbs."><h4>Mobile Apps</h4><small>Responsive UI</small></div>
+        <div class="tile"><h4>UI Research</h4><small>Flows &amp; audits</small></div>
+        <div class="tile"><h4>Design Systems</h4><small>Tokens &amp; cards</small></div>
+        <div class="tile"><h4>Prototyping</h4><small>Transitions</small></div>
+        <div class="tile"><h4>Mobile Apps</h4><small>Responsive UI</small></div>
       </div>
-    </div>
-
-    <div class="role-card reveal" style="border-left:4px solid var(--red);" data-title="01. UX Research" data-desc="Audits, journeys, and structured flows.">
-      <div class="role-num" style="font-size:1.4rem;">01.</div>
-      <div><h3>UX Research</h3><p>Audits, journeys, and structured flows.</p></div>
-    </div>
-    <div class="role-card reveal" style="border-left:4px solid var(--red);" data-title="02. UI Design" data-desc="Editorial typography and high-contrast grids.">
-      <div class="role-num" style="font-size:1.4rem;">02.</div>
-      <div><h3>UI Design</h3><p>Editorial typography and high-contrast grids.</p></div>
-    </div>
-    <div class="role-card reveal" style="border-left:4px solid var(--red);" data-title="03. Design Systems" data-desc="Reusable components and tokens.">
-      <div class="role-num" style="font-size:1.4rem;">03.</div>
-      <div><h3>Design Systems</h3><p>Reusable components and tokens.</p></div>
-    </div>
-    <div class="role-card reveal" style="border-left:4px solid var(--red);" data-title="04. Prototyping" data-desc="Interactive motion and previews.">
-      <div class="role-num" style="font-size:1.4rem;">04.</div>
-      <div><h3>Prototyping</h3><p>Interactive motion and previews.</p></div>
     </div>
 
     <div class="process-wrap reveal">
       <div class="label red-label" style="font-weight:700;">DESIGNER &amp; PROBLEM SOLVER</div>
       <div class="process-circle">
-        <div class="step s1 red" data-title="01 Discover" data-desc="Understand the goal, gather references, and map the audience.">01 DISCOVER</div>
-        <div class="step s2" data-title="02 Wireframe" data-desc="Sketch structure, hierarchy, and page flow before styling.">02 WIREFRAME</div>
-        <div class="step s3" data-title="03 Systemize" data-desc="Turn repeated ideas into tokens, cards, and reusable components.">03 SYSTEMIZE</div>
-        <div class="step s4" data-title="04 Launch" data-desc="Test on mobile, polish motion, and ship live.">04 LAUNCH</div>
+        <div class="step s1 red">01 DISCOVER</div>
+        <div class="step s2">02 WIREFRAME</div>
+        <div class="step s3">03 SYSTEMIZE</div>
+        <div class="step s4">04 LAUNCH</div>
         <div class="process-center">MY<br />PROCESS</div>
       </div>
     </div>
@@ -373,12 +406,12 @@
       <div class="label reveal">SCHOOL EVENTS • UPCOMING SIDE</div>
       <h2 class="section-title display reveal">ANNUAL DAY &amp; ARCHIVE</h2>
 
-      <div class="role-card reveal" style="display:block; border-color:var(--gold); background:#0e1733;" data-title="Annual Day — Aurora 2026" data-desc="Upcoming school function on 30 Dec 2026 at 4:00 PM. Aurora — An Eve of Symphony and Talent.">
-        <div class="pill" style="display:inline-block; background:#2a334a; color:var(--gold); margin-bottom:14px;">
-          ★ UPCOMING SCHOOL FUNCTION • 30 DEC 2026 • 4:00 PM
+      <div class="person-row gold-border reveal" style="display:block; background:#0e1733;">
+        <div class="person-text" style="background:#0e1733;">
+          <span class="pill" style="background:#2a334a; color:var(--gold); margin-bottom:10px;">★ UPCOMING SCHOOL FUNCTION • 30 DEC 2026 • 4:00 PM</span>
+          <h3 style="margin-top:8px; font-size:1.7rem;">Annual Day Program — "Aurora 2026"</h3>
+          <p>“An eve of symphony and talent — a grand celebration of music, dance, drama, and shining achievements.”</p>
         </div>
-        <h3 style="font-size:1.8rem; margin-bottom:8px;">Annual Day Program — "Aurora 2026"</h3>
-        <p>“An eve of symphony and talent — a grand celebration of music, dance, drama, and shining achievements.”</p>
       </div>
 
       <div class="countdown-panel reveal">
@@ -402,21 +435,11 @@
 
     <div class="contact-box reveal" id="social-section">
       <div class="label" style="margin-bottom:8px;">TIE-UP • CONTACT</div>
-      <p style="color:var(--muted);">Tap Social Media above for AI Assistant &amp; direct links, or open below.</p>
-
       <div class="contact-links">
-        <a class="contact-btn insta" href="https://instagram.com/mr_josh_vr_777.Jesus" target="_blank" rel="noopener">
-          📷 INSTAGRAM • @mr_josh_vr_777.Jesus
-        </a>
-        <a class="contact-btn school" href="https://instagram.com/ravichandra_school_galiveedu" target="_blank" rel="noopener">
-          🏫 SCHOOL INSTAGRAM • @ravichandra_school_galiveedu
-        </a>
-        <a class="contact-btn whatsapp" href="https://wa.me/917416951289" target="_blank" rel="noopener">
-          💬 WHATSAPP • +91 74169 51289
-        </a>
-        <a class="contact-btn email" href="mailto:jesusthekingjoshua77@gmail.com">
-          ✉️ EMAIL • JESUSTHEKINGJOSHUA77@GMAIL.COM
-        </a>
+        <a class="contact-btn insta" href="https://instagram.com/mr_josh_vr_777.Jesus" target="_blank" rel="noopener">📷 INSTAGRAM • @mr_josh_vr_777.Jesus</a>
+        <a class="contact-btn school" href="https://instagram.com/ravichandra_school_galiveedu" target="_blank" rel="noopener">🏫 SCHOOL INSTAGRAM • @ravichandra_school_galiveedu</a>
+        <a class="contact-btn whatsapp" href="https://wa.me/917416951289" target="_blank" rel="noopener">💬 WHATSAPP • +91 74169 51289</a>
+        <a class="contact-btn email" href="mailto:jesusthekingjoshua77@gmail.com">✉️ EMAIL • JESUSTHEKINGJOSHUA77@GMAIL.COM</a>
       </div>
     </div>
 
@@ -424,32 +447,26 @@
       <div class="label">FEEDBACK • YOUR VOICE MATTERS</div>
       <h2>DROP YOUR FEEDBACK</h2>
       <form class="feedback-form" id="feedbackForm">
-        <div>
-          <label for="fbName">Your Name</label>
-          <input type="text" id="fbName" name="name" placeholder="Enter your name" required />
-        </div>
-        <div>
-          <label for="fbEmail">Your Email</label>
-          <input type="email" id="fbEmail" name="email" placeholder="you@example.com" required />
-        </div>
-        <div>
-          <label for="fbMessage">Your Feedback</label>
-          <textarea id="fbMessage" name="message" placeholder="Write your thoughts, ideas, or suggestions..." required></textarea>
-        </div>
+        <div><label for="fbName">Your Name</label><input type="text" id="fbName" placeholder="Enter your name" required /></div>
+        <div><label for="fbEmail">Your Email</label><input type="email" id="fbEmail" placeholder="you@example.com" required /></div>
+        <div><label for="fbMessage">Your Feedback</label><textarea id="fbMessage" placeholder="Write your thoughts..." required></textarea></div>
         <button type="submit" class="feedback-submit">Send Feedback</button>
-        <p class="feedback-note">Tapping send will open your email app with the feedback pre-filled to <strong>jesusthekingjoshua77@gmail.com</strong>.</p>
       </form>
     </div>
   </section>
 
   <footer>© 2026 RAVICHANDRA EXCELLENCE • JPX STUDIO • GALIVEEDU</footer>
 
-  <div class="modal-overlay" id="modalOverlay">
+  <!-- PHOTO MODAL -->
+  <div class="modal-overlay" id="photoModal">
     <div class="modal">
-      <div class="label">INSPECT</div>
-      <h3 id="modalTitle">Title</h3>
-      <p id="modalDesc">Description</p>
-      <button id="modalClose">CLOSE</button>
+      <div class="modal-photo-wrap" id="modalPhotoWrap"></div>
+      <div class="modal-info">
+        <div class="label" id="modalRoleLabel">TEAM MEMBER</div>
+        <h3 id="modalName">Name</h3>
+        <p id="modalRoleDesc">Role description</p>
+        <button class="modal-close-btn" id="modalCloseBtn">CLOSE</button>
+      </div>
     </div>
   </div>
 
@@ -462,57 +479,22 @@
     }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-    function addTilt(el) {
-      const max = 10;
-      function move(clientX, clientY) {
-        const r = el.getBoundingClientRect();
-        const x = clientX - r.left, y = clientY - r.top;
-        const rx = ((y / r.height) - 0.5) * -max * 2;
-        const ry = ((x / r.width) - 0.5) * max * 2;
-        el.style.transform = `perspective(700px) rotateX(${rx}deg) rotateY(${ry}deg) scale(1.02)`;
-      }
-      function reset() { el.style.transform = ''; }
-      el.addEventListener('mousemove', e => move(e.clientX, e.clientY));
-      el.addEventListener('mouseleave', reset);
-      el.addEventListener('touchmove', e => { const t = e.touches[0]; move(t.clientX, t.clientY); }, { passive: true });
-      el.addEventListener('touchend', reset);
-      el.addEventListener('touchcancel', reset);
+    function openPhoto(src, name, role) {
+      const wrap = document.getElementById('modalPhotoWrap');
+      wrap.innerHTML = `<img src="${src}" alt="${name}" />`;
+      document.getElementById('modalRoleLabel').textContent = 'TEAM MEMBER';
+      document.getElementById('modalName').textContent = name;
+      document.getElementById('modalRoleDesc').textContent = role;
+      document.getElementById('photoModal').classList.add('open');
     }
-    document.querySelectorAll('.role-card, .tile, .stat, .profile-card, .section-card').forEach(addTilt);
 
-    const overlay = document.getElementById('modalOverlay');
-    const mTitle = document.getElementById('modalTitle');
-    const mDesc = document.getElementById('modalDesc');
-    document.querySelectorAll('[data-title]').forEach(el => {
-      el.addEventListener('click', () => {
-        mTitle.textContent = el.dataset.title;
-        mDesc.textContent = el.dataset.desc;
-        overlay.classList.add('open');
-      });
+    document.getElementById('modalCloseBtn').addEventListener('click', () => {
+      document.getElementById('photoModal').classList.remove('open');
     });
-    document.getElementById('modalClose').addEventListener('click', () => overlay.classList.remove('open'));
-    overlay.addEventListener('click', e => { if (e.target === overlay) overlay.classList.remove('open'); });
+    document.getElementById('photoModal').addEventListener('click', e => {
+      if (e.target.id === 'photoModal') e.target.classList.remove('open');
+    });
 
-    const heroSection = document.getElementById('heroSection');
-    const heroTitle = document.getElementById('heroTitle');
-    const heroSub = document.getElementById('heroSub');
-    const heroMeta = document.getElementById('heroMeta');
-    function moveHero(clientX, clientY) {
-      const r = heroSection.getBoundingClientRect();
-      const x = (clientX - r.left) / r.width - 0.5;
-      const y = (clientY - r.top) / r.height - 0.5;
-      heroTitle.style.transform = `translate(${x * 16}px, ${y * 8}px) skewX(${-x * 5}deg) scale(1.02)`;
-      heroSub.style.transform = `translate(${x * -10}px, ${y * -5}px)`;
-      heroMeta.style.transform = `translate(${x * 7}px, ${y * 4}px)`;
-    }
-    function resetHero() { heroTitle.style.transform = ''; heroSub.style.transform = ''; heroMeta.style.transform = ''; }
-    heroSection.addEventListener('mousemove', e => moveHero(e.clientX, e.clientY));
-    heroSection.addEventListener('mouseleave', resetHero);
-    heroSection.addEventListener('touchmove', e => { const t = e.touches[0]; moveHero(t.clientX, t.clientY); }, { passive: true });
-    heroSection.addEventListener('touchend', resetHero);
-    heroSection.addEventListener('touchcancel', resetHero);
-
-    // UPDATED TO 4:00 PM (16:00:00)
     const targetDate = new Date("2026-12-30T16:00:00+05:30").getTime();
     const cdDays = document.getElementById("cdDays");
     const cdHours = document.getElementById("cdHours");
