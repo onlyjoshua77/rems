@@ -94,17 +94,9 @@
     section.block { padding:54px 18px; max-width:980px; margin:0 auto; }
     .section-title { font-size:clamp(2rem,7vw,3.8rem); color:var(--cream); margin:8px 0 20px; }
 
-    /* ================= NEW SPLIT PROFILE LAYOUT (MATCHING SCREENSHOT) ================= */
-    .origin-grid-top {
-      display: grid;
-      grid-template-columns: 210px 1fr;
-      gap: 18px;
-      align-items: start;
-      margin: 20px 0 26px;
-    }
-    .featured-mini-card {
-      background:#0c1a20; border:2px solid var(--gold); border-radius:18px; overflow:hidden;
-    }
+    /* ORIGIN TOP + SPLIT ROLE LAYOUT */
+    .origin-grid-top { display:grid; grid-template-columns:210px 1fr; gap:18px; align-items:start; margin:20px 0 26px; }
+    .featured-mini-card { background:#0c1a20; border:2px solid var(--gold); border-radius:18px; overflow:hidden; }
     .featured-mini-photo { background:#f4f4f4; height:210px; display:flex; align-items:center; justify-content:center; overflow:hidden; }
     .featured-mini-photo img { width:100%; height:100%; object-fit:cover; object-position:top center; }
     .featured-mini-info { padding:10px 12px; background:#0c1a20; display:flex; justify-content:space-between; align-items:center; }
@@ -112,97 +104,53 @@
     .featured-mini-info small { display:block; color:var(--gold); font-size:0.58rem; letter-spacing:0.08em; margin-top:3px; }
     .hash-pill { background:var(--gold); color:#111; font-weight:800; font-size:0.65rem; padding:4px 9px; border-radius:999px; }
 
-    .origin-right-info h2 {
-      font-family:'Anton',sans-serif;
-      font-size: clamp(1.7rem, 5.2vw, 2.5rem);
-      color: var(--cyan);
-      line-height: 0.98;
-      margin-bottom: 8px;
-    }
-    .origin-right-info p { color: var(--muted); font-size: 0.84rem; margin-bottom: 12px; }
-    .know-more-btn {
-      display:inline-block; background: linear-gradient(90deg, #f59e0b, #f5c542);
-      color:#111; font-weight:800; font-size:0.76rem; padding:9px 16px;
-      border-radius:999px; text-decoration:none; margin-bottom:14px;
-    }
-    .origin-stats-row {
-      display:grid; grid-template-columns:repeat(3,1fr); gap:10px;
-    }
-    .origin-stat-box {
-      background:#0c1a22; border:1px solid var(--border); border-radius:12px; padding:12px 10px;
-    }
+    .origin-right-info h2 { font-family:'Anton',sans-serif; font-size:clamp(1.7rem,5.2vw,2.5rem); color:var(--cyan); line-height:0.98; margin-bottom:8px; }
+    .origin-right-info p { color:var(--muted); font-size:0.84rem; margin-bottom:12px; }
+    .know-more-btn { display:inline-block; background:linear-gradient(90deg,#f59e0b,#f5c542); color:#111; font-weight:800; font-size:0.76rem; padding:9px 16px; border-radius:999px; text-decoration:none; margin-bottom:14px; }
+    .origin-stats-row { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+    .origin-stat-box { background:#0c1a22; border:1px solid var(--border); border-radius:12px; padding:12px 10px; }
     .origin-stat-box strong { font-family:'Anton',sans-serif; font-size:1.6rem; color:var(--gold); display:block; line-height:1; }
     .origin-stat-box span { font-size:0.6rem; letter-spacing:0.12em; color:var(--muted); text-transform:uppercase; display:block; margin-top:4px; }
 
-    /* SPLIT: LEFT 9 ROLE CARDS + RIGHT PREVIEW PHOTO CARD */
-    .roles-split-wrap {
-      display:grid;
-      grid-template-columns: 1.25fr 0.95fr;
-      gap: 18px;
-      align-items: start;
-    }
+    .roles-split-wrap { display:grid; grid-template-columns:1.25fr 0.95fr; gap:18px; align-items:start; }
     .role-list-col { display:flex; flex-direction:column; gap:10px; }
-
-    .role-item-card {
-      background:#0b1c26;
-      border:1px solid var(--border);
-      border-radius:14px;
-      padding:14px 16px;
-      display:grid;
-      grid-template-columns:34px 1fr auto;
-      gap:12px;
-      align-items:center;
-      cursor:pointer;
-      transition:0.2s;
-    }
-    .role-item-card:hover, .role-item-card.active-role {
-      border-color:var(--gold);
-      background:#0f2532;
-    }
+    .role-item-card { background:#0b1c26; border:1px solid var(--border); border-radius:14px; padding:14px 16px; display:grid; grid-template-columns:34px 1fr auto; gap:12px; align-items:center; cursor:pointer; transition:0.2s; }
+    .role-item-card:hover, .role-item-card.active-role { border-color:var(--gold); background:#0f2532; }
     .role-item-num { font-family:'Anton',sans-serif; font-size:1.35rem; color:var(--gold); }
     .role-item-card h3 { font-family:'Anton',sans-serif; font-size:1.08rem; color:#fff; line-height:1.1; }
     .role-item-card p { color:var(--muted); font-size:0.72rem; margin-top:3px; line-height:1.25; }
-    .role-item-pill {
-      background:var(--gold); color:#111; font-weight:800; font-size:0.64rem;
-      letter-spacing:0.06em; padding:5px 10px; border-radius:999px;
-      text-transform:uppercase; white-space:nowrap;
-    }
+    .role-item-pill { background:var(--gold); color:#111; font-weight:800; font-size:0.64rem; letter-spacing:0.06em; padding:5px 10px; border-radius:999px; text-transform:uppercase; white-space:nowrap; }
 
-    /* RIGHT FLOATING PREVIEW PHOTO CARD */
-    .preview-photo-col {
-      position: sticky;
-      top: 84px;
-      background:#0b1c26;
-      border:2px solid var(--gold);
-      border-radius:20px;
-      overflow:hidden;
-      box-shadow:0 12px 30px rgba(0,0,0,0.45);
+    .preview-photo-col { position:sticky; top:84px; background:#0b1c26; border:2px solid var(--gold); border-radius:20px; overflow:hidden; box-shadow:0 12px 30px rgba(0,0,0,0.45); }
+    .preview-photo-box { height:310px; background:#f4f4f4; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+    .preview-photo-box img { width:100%; height:100%; object-fit:cover; object-position:top center; display:block; }
+    .preview-photo-caption { padding:16px; background:#0a1820; }
+    .preview-photo-caption h3 { font-family:'Anton',sans-serif; font-size:1.4rem; color:var(--gold); line-height:1.05; }
+    .preview-photo-caption p { color:var(--cyan); font-size:0.74rem; letter-spacing:0.1em; text-transform:uppercase; margin-top:6px; font-weight:700; }
+
+    /* NEW TEXT STRIP BETWEEN TEAM AND DIRECTORS */
+    .jpx-bridge-strip {
+      background:linear-gradient(90deg,#111f26 0%,#162b35 50%,#111f26 100%);
+      border-top:2px solid var(--gold);
+      border-bottom:2px solid var(--gold);
+      padding:18px 20px;
+      text-align:center;
+      margin:26px 0 10px;
     }
-    .preview-photo-box {
-      height: 310px;
-      background:#f4f4f4;
-      display:flex; align-items:center; justify-content:center; overflow:hidden;
-    }
-    .preview-photo-box img {
-      width:100%; height:100%; object-fit:cover; object-position:top center; display:block;
-    }
-    .preview-photo-caption {
-      padding:16px;
-      background:#0a1820;
-    }
-    .preview-photo-caption h3 {
+    .jpx-bridge-strip .strip-top {
       font-family:'Anton',sans-serif;
-      font-size:1.4rem;
+      font-size:clamp(1.15rem,4.2vw,1.65rem);
       color:var(--gold);
-      line-height:1.05;
-    }
-    .preview-photo-caption p {
-      color:var(--cyan);
-      font-size:0.74rem;
-      letter-spacing:0.1em;
+      letter-spacing:0.08em;
       text-transform:uppercase;
+    }
+    .jpx-bridge-strip .strip-bottom {
       margin-top:6px;
-      font-weight:700;
+      font-size:0.78rem;
+      font-weight:800;
+      letter-spacing:0.18em;
+      color:var(--cream);
+      text-transform:uppercase;
     }
 
     /* DIRECTORS WITH QUOTES */
@@ -312,15 +260,15 @@
     footer { text-align:center; padding:32px 20px; color:var(--muted); font-size:0.75rem; letter-spacing:0.14em; text-transform:uppercase; border-top:1px solid var(--border); }
 
     @media (max-width:760px) {
-      .origin-grid-top { grid-template-columns: 1fr; }
-      .featured-mini-photo { height: 220px; }
-      .roles-split-wrap { grid-template-columns: 1fr; }
-      .preview-photo-col { position: relative; top: 0; order: -1; }
-      .section-cards, .director-grid, .event-cards-grid { grid-template-columns: 1fr; }
-      .simulate-box { grid-template-columns: 1fr; }
-      .hero-top-cards, .hero-bottom-cards { grid-template-columns: 1fr 1fr; gap: 8px; }
-      .mini-card-text strong { font-size: 0.78rem; }
-      .mini-card-text span { font-size: 0.64rem; }
+      .origin-grid-top { grid-template-columns:1fr; }
+      .featured-mini-photo { height:220px; }
+      .roles-split-wrap { grid-template-columns:1fr; }
+      .preview-photo-col { position:relative; top:0; order:-1; }
+      .section-cards, .director-grid, .event-cards-grid { grid-template-columns:1fr; }
+      .simulate-box { grid-template-columns:1fr; }
+      .hero-top-cards, .hero-bottom-cards { grid-template-columns:1fr 1fr; gap:8px; }
+      .mini-card-text strong { font-size:0.78rem; }
+      .mini-card-text span { font-size:0.64rem; }
     }
   </style>
 </head>
@@ -444,12 +392,11 @@
     <div class="credit">— FOUNDED &amp; DIRECTED BY ONLY JOSHUA 77 • CREATOR</div>
   </section>
 
-  <!-- ================= NEW ORIGIN / PROFILE SECTION (ARRANGED LIKE SCREENSHOT) ================= -->
+  <!-- PROFILE SECTION -->
   <section class="block" id="profile-section">
     <div class="label reveal">THE ORIGIN • FOUNDER, CO-FOUNDER &amp; TEAM ROLES</div>
     <h2 class="section-title display reveal">ABOUT JOSHUA &amp; THE CREATORS</h2>
 
-    <!-- TOP BLOCK: LEFT #01 CARD + RIGHT COLLECTIVE INFO -->
     <div class="origin-grid-top reveal">
       <div class="featured-mini-card">
         <div class="featured-mini-photo">
@@ -486,9 +433,7 @@
       </div>
     </div>
 
-    <!-- SPLIT ROLES LIST + RIGHT PREVIEW PHOTO -->
     <div class="roles-split-wrap" id="roles-split">
-      <!-- LEFT: 9 ROLE CARDS -->
       <div class="role-list-col">
         <div class="role-item-card active-role" onclick="selectRolePhoto(this, 'nikhil.jpeg', 'Nikhil', 'FOUNDER • UI/UX & BRAND IDENTITY')">
           <div class="role-item-num">01</div>
@@ -508,13 +453,14 @@
           <span class="role-item-pill">Joshua</span>
         </div>
 
-        <div class="role-item-card" onclick="selectRolePhoto(this, 'logo.jpeg', 'Charan', 'STRATEGY & TEAM OPERATIONS')">
+        <!-- 03 YOGESWAR WITH PHOTO (NOT LOGO) -->
+        <div class="role-item-card" onclick="selectRolePhoto(this, 'yogeswar.jpeg', 'Yogeswar', 'STRATEGY & TEAM OPERATIONS')">
           <div class="role-item-num">03</div>
           <div>
             <h3>Strategy &amp; Team Operations</h3>
             <p>Team coordination, creative alignment, and vision execution.</p>
           </div>
-          <span class="role-item-pill">Charan</span>
+          <span class="role-item-pill">Yogeswar</span>
         </div>
 
         <div class="role-item-card" onclick="selectRolePhoto(this, 'madhu.jpeg', 'Madhu', 'MOTION & INTERACTION')">
@@ -572,7 +518,7 @@
         </div>
       </div>
 
-      <!-- RIGHT: PREVIEW PHOTO CARD -->
+      <!-- RIGHT PREVIEW PHOTO (NO SCHOOL LOGO) -->
       <div class="preview-photo-col">
         <div class="preview-photo-box">
           <img id="previewPhotoImg" src="nikhil.jpeg" alt="Nikhil" />
@@ -585,7 +531,13 @@
     </div>
   </section>
 
-  <!-- DIRECTORS WITH QUOTES -->
+  <!-- NEW STRIP BETWEEN TEAM & DIRECTORS -->
+  <div class="jpx-bridge-strip reveal">
+    <div class="strip-top">JPX STUDIO • SRI RAVICHANDRA EXCELLENCE</div>
+    <div class="strip-bottom">FOUNDER: ONLY JOSHUA 77 • CO-FOUNDER / UI: NIKHIL</div>
+  </div>
+
+  <!-- DIRECTORS & MANAGEMENT -->
   <section class="block" id="directors-section">
     <div class="label reveal">LEADERSHIP • ADVOCATES</div>
     <h2 class="section-title display reveal">DIRECTORS &amp; MANAGEMENT</h2>
@@ -615,7 +567,7 @@
     </div>
   </section>
 
-  <!-- ANNUAL DAY + CURTAIN + EVENTS -->
+  <!-- ANNUAL DAY + EVENTS -->
   <section class="block" id="events">
     <div class="label reveal">SCHOOL EVENTS • UPCOMING SIDE</div>
     <h2 class="section-title display reveal">ANNUAL DAY &amp; ARCHIVE</h2>
@@ -785,7 +737,6 @@
     }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-    // SWITCH RIGHT-SIDE PREVIEW PHOTO WHEN CLICKING ROLE CARD
     function selectRolePhoto(cardEl, imgSrc, name, roleText) {
       document.querySelectorAll('.role-item-card').forEach(c => c.classList.remove('active-role'));
       cardEl.classList.add('active-role');
@@ -794,7 +745,6 @@
       document.getElementById('previewPhotoRole').textContent = roleText;
     }
 
-    // COUNTDOWN TO 4:00 PM
     const targetDate = new Date("2026-12-30T16:00:00+05:30").getTime();
     const cdDays = document.getElementById("cdDays");
     const cdHours = document.getElementById("cdHours");
@@ -811,7 +761,6 @@
     updateCountdown();
     setInterval(updateCountdown, 1000);
 
-    // CONFETTI / SPRAYS
     const canvas = document.getElementById('confettiCanvas');
     const ctx = canvas.getContext('2d');
     let particles = [];
