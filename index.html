@@ -11,7 +11,7 @@
     :root {
       --bg:#0a0a0a; --card:#141414; --cream:#f3ead8; --gold:#e5b84b;
       --red:#d91e18; --text:#f5f5f5; --muted:#9b9b9b; --border:#2a2a2a;
-      --pink:#d63384; --navy:#0f1c3f; --teal:#0f766e; --amber:#b45309;
+      --pink:#d63384; --navy:#0f1c3f;
     }
     * { box-sizing:border-box; margin:0; padding:0; -webkit-tap-highlight-color:transparent; }
     html { scroll-behavior:smooth; }
@@ -110,133 +110,164 @@
     .stat strong { font-family:'Anton',sans-serif; font-size:2.1rem; color:var(--gold); display:block; }
     .stat span { font-size:0.7rem; letter-spacing:0.16em; color:var(--muted); text-transform:uppercase; }
 
-    /* DIRECTORS WITH QUOTES (DIFFERENT COLORS FROM SCREENSHOT) */
+    /* DIRECTORS WITH QUOTES */
     .director-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:22px 0 34px; }
-    .director-box {
-      background:#101c2c; border:1.5px solid var(--gold); border-radius:20px;
-      overflow:hidden; display:flex; flex-direction:column;
-    }
+    .director-box { background:#101c2c; border:1.5px solid var(--gold); border-radius:20px; overflow:hidden; display:flex; flex-direction:column; }
     .director-img { background:#f4f4f4; height:190px; overflow:hidden; display:flex; align-items:center; justify-content:center; }
     .director-img img { width:100%; height:100%; object-fit:cover; object-position:top center; }
     .director-body { padding:18px; background:#0e1624; display:flex; flex-direction:column; gap:10px; }
-    .dir-badge {
-      display:inline-block; background:linear-gradient(90deg,var(--gold),#b45309);
-      color:#111; font-size:0.64rem; font-weight:800; letter-spacing:0.1em;
-      padding:6px 12px; border-radius:999px; text-transform:uppercase;
-    }
+    .dir-badge { display:inline-block; background:linear-gradient(90deg,var(--gold),#b45309); color:#111; font-size:0.64rem; font-weight:800; letter-spacing:0.1em; padding:6px 12px; border-radius:999px; text-transform:uppercase; }
     .director-body h3 { font-family:'Anton',sans-serif; font-size:1.45rem; color:var(--cream); }
-    .dir-insta {
-      display:inline-block; background:#1e3c72; color:#fff; text-decoration:none;
-      font-size:0.72rem; font-weight:700; padding:6px 12px; border-radius:999px; width:fit-content;
-    }
-    .dir-quote {
-      background:#141e2e; border-left:3px solid var(--gold); border-radius:8px;
-      padding:10px 12px; font-family:'Playfair Display',serif; font-style:italic;
-      font-size:0.82rem; color:#d6d3d1;
-    }
+    .dir-insta { display:inline-block; background:#1e3c72; color:#fff; text-decoration:none; font-size:0.72rem; font-weight:700; padding:6px 12px; border-radius:999px; width:fit-content; }
+    .dir-quote { background:#141e2e; border-left:3px solid var(--gold); border-radius:8px; padding:10px 12px; font-family:'Playfair Display',serif; font-style:italic; font-size:0.82rem; color:#d6d3d1; }
 
-    /* ANNUAL DAY SIMULATE BOX (DIFFERENT COLORS: TEAL-NAVY-AMBER) */
-    .simulate-box {
-      background:linear-gradient(120deg,#0b3b36 0%,#13294b 55%,#5c2d08 100%);
-      border:2px solid var(--gold);
-      border-radius:22px;
-      padding:22px 20px;
-      display:grid; grid-template-columns:1.2fr 1fr;
-      gap:18px; align-items:center;
-      margin-bottom:26px;
-    }
-    .sim-badge {
-      display:inline-block; background:var(--gold); color:#111;
-      font-size:0.66rem; font-weight:800; padding:6px 12px; border-radius:999px;
-      letter-spacing:0.1em; text-transform:uppercase; margin-bottom:10px;
-    }
+    /* ANNUAL DAY SIMULATE BOX */
+    .simulate-box { background:linear-gradient(120deg,#0b3b36 0%,#13294b 55%,#5c2d08 100%); border:2px solid var(--gold); border-radius:22px; padding:22px 20px; display:grid; grid-template-columns:1.2fr 1fr; gap:18px; align-items:center; margin-bottom:26px; }
+    .sim-badge { display:inline-block; background:var(--gold); color:#111; font-size:0.66rem; font-weight:800; padding:6px 12px; border-radius:999px; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:10px; }
     .simulate-box h2 { font-family:'Anton',sans-serif; font-size:clamp(1.8rem,6vw,2.6rem); color:#fff; line-height:0.95; }
     .simulate-box p { color:#e2e8f0; font-size:0.82rem; margin:8px 0 14px; }
-    .sim-btn {
-      background:linear-gradient(90deg,var(--gold),#f59e0b);
-      color:#111; border:none; border-radius:999px;
-      padding:11px 18px; font-family:'Anton',sans-serif; font-size:0.85rem;
-      letter-spacing:0.06em; cursor:pointer;
-    }
-    .sim-clock {
-      display:grid; grid-template-columns:repeat(4,1fr); gap:8px;
-    }
-    .sim-cd {
-      background:var(--gold); color:#111; border-radius:12px; padding:12px 4px; text-align:center;
-    }
+    .sim-btn { background:linear-gradient(90deg,var(--gold),#f59e0b); color:#111; border:none; border-radius:999px; padding:11px 18px; font-family:'Anton',sans-serif; font-size:0.85rem; letter-spacing:0.06em; cursor:pointer; }
+    .sim-clock { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+    .sim-cd { background:var(--gold); color:#111; border-radius:12px; padding:12px 4px; text-align:center; }
     .sim-cd strong { font-family:'Anton',sans-serif; font-size:1.7rem; display:block; line-height:1; }
     .sim-cd span { font-size:0.6rem; font-weight:800; letter-spacing:0.12em; }
 
-    /* CURTAIN REVEAL BOX (DIFFERENT COLORS: GREEN-TEAL) */
-    .curtain-ready-box {
-      background:linear-gradient(120deg,#064e3b 0%,#0f766e 55%,#1e3c72 100%);
-      border:2px solid var(--gold); border-radius:22px;
-      padding:26px 20px; text-align:center; margin-bottom:26px;
-    }
+    /* CURTAIN READY BOX */
+    .curtain-ready-box { background:linear-gradient(120deg,#064e3b 0%,#0f766e 55%,#1e3c72 100%); border:2px solid var(--gold); border-radius:22px; padding:26px 20px; text-align:center; margin-bottom:26px; }
     .curtain-ready-box h2 { font-family:'Anton',sans-serif; font-size:clamp(1.8rem,6.5vw,3rem); color:#fff; line-height:0.95; }
     .curtain-ready-box p { color:#d1fae5; font-size:0.85rem; margin:10px 0 18px; }
-    .open-curtain-btn {
-      background:linear-gradient(90deg,#facc15,#f59e0b);
-      color:#111; border:2px solid #fff; border-radius:999px;
-      padding:14px 28px; font-family:'Anton',sans-serif; font-size:1rem;
-      letter-spacing:0.06em; cursor:pointer;
-      box-shadow:0 8px 22px rgba(0,0,0,0.35);
-    }
+    .open-curtain-btn { background:linear-gradient(90deg,#facc15,#f59e0b); color:#111; border:2px solid #fff; border-radius:999px; padding:14px 28px; font-family:'Anton',sans-serif; font-size:1rem; letter-spacing:0.06em; cursor:pointer; box-shadow:0 8px 22px rgba(0,0,0,0.35); }
 
-    /* EVENT CARDS GRID (DIFFERENT COLORS) */
+    /* EVENT CARDS GRID */
     .event-cards-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:18px; }
-    .event-card {
-      background:var(--card); border:1px solid var(--border); border-radius:18px;
-      overflow:hidden; display:flex; flex-direction:column;
-    }
+    .event-card { background:var(--card); border:1px solid var(--border); border-radius:18px; overflow:hidden; display:flex; flex-direction:column; }
     .event-card-img { height:145px; background:#111; display:grid; place-items:center; overflow:hidden; }
     .event-card-img img { width:100%; height:100%; object-fit:cover; display:block; }
     .event-card-img.placeholder { color:var(--gold); font-family:'Anton',sans-serif; font-size:0.95rem; text-align:center; padding:10px; }
     .event-card-body { padding:14px; background:#111; flex:1; display:flex; flex-direction:column; gap:6px; }
-    .event-tag {
-      display:inline-block; font-size:0.62rem; font-weight:800; letter-spacing:0.08em;
-      padding:5px 10px; border-radius:999px; width:fit-content; text-transform:uppercase;
-    }
+    .event-tag { display:inline-block; font-size:0.62rem; font-weight:800; letter-spacing:0.08em; padding:5px 10px; border-radius:999px; width:fit-content; text-transform:uppercase; }
     .event-tag.gold { background:var(--gold); color:#111; }
     .event-tag.green { background:#10b981; color:#052e16; }
     .event-card-body h3 { font-family:'Anton',sans-serif; font-size:1.15rem; color:var(--cream); line-height:1.1; }
     .event-card-body p { color:var(--muted); font-size:0.78rem; }
 
-    /* CURTAIN OVERLAY MODAL */
+    /* AURORA CURTAIN REVEAL OVERLAY (MATCHES SCREENSHOT) */
+    #confettiCanvas {
+      position:fixed; inset:0; width:100%; height:100%;
+      pointer-events:none; z-index:950;
+    }
     .curtain-overlay {
       position:fixed; inset:0; z-index:900;
-      background:rgba(0,0,0,0.85);
-      display:grid; place-items:center; padding:22px;
-      opacity:0; pointer-events:none; transition:opacity 0.35s ease;
+      background:rgba(6,4,14,0.86);
+      display:grid; place-items:center; padding:18px;
+      opacity:0; pointer-events:none; transition:opacity 0.3s ease;
     }
     .curtain-overlay.open { opacity:1; pointer-events:auto; }
-    .curtain-stage {
-      position:relative; width:min(360px, 88vw); height:min(420px, 72vh);
-      border-radius:20px; border:4px solid var(--gold);
-      overflow:hidden; display:grid; place-items:center;
-      background:radial-gradient(circle at 50% 40%, #2b1806, #0b0b0b);
-      box-shadow:0 0 40px rgba(229,184,75,0.4);
+
+    .aurora-modal-card {
+      position:relative; z-index:920;
+      width:min(400px, 94vw);
+      background:linear-gradient(180deg, #21133f 0%, #190d33 100%);
+      border:2px solid var(--gold);
+      border-radius:24px;
+      padding:24px 20px 22px;
+      text-align:center;
+      box-shadow:0 0 40px rgba(229,184,75,0.35), 0 20px 50px rgba(0,0,0,0.7);
+      transform:scale(0.88); transition:transform 0.3s ease;
     }
-    .curtain-left, .curtain-right {
-      position:absolute; top:0; bottom:0; width:50%;
-      background:repeating-linear-gradient(90deg, #7f1d1d 0px, #7f1d1d 22px, #b91c1c 22px, #b91c1c 44px);
-      transition:transform 1.4s cubic-bezier(.22,1,.36,1);
-      z-index:3;
+    .curtain-overlay.open .aurora-modal-card { transform:scale(1); }
+
+    .aurora-candles {
+      font-size:1.5rem;
+      letter-spacing:0.22em;
+      margin-bottom:8px;
     }
-    .curtain-left { left:0; border-right:2px solid var(--gold); }
-    .curtain-right { right:0; border-left:2px solid var(--gold); }
-    .curtain-overlay.revealed .curtain-left { transform:translateX(-102%); }
-    .curtain-overlay.revealed .curtain-right { transform:translateX(102%); }
-    .curtain-center-text {
-      position:relative; z-index:2; text-align:center; padding:16px; color:var(--cream);
+    .aurora-small-label {
+      font-size:0.64rem;
+      letter-spacing:0.2em;
+      color:var(--gold);
+      font-weight:800;
+      text-transform:uppercase;
+      margin-bottom:8px;
     }
-    .curtain-center-text h2 { font-family:'Anton',sans-serif; font-size:2rem; color:var(--gold); }
-    .curtain-center-text p { font-size:0.8rem; margin-top:6px; color:#fde68a; }
-    .curtain-close-btn {
-      position:absolute; bottom:14px; left:50%; transform:translateX(-50%);
-      z-index:5; background:var(--gold); color:#111; border:none;
-      border-radius:999px; padding:9px 20px; font-family:'Anton',sans-serif; cursor:pointer;
+    .aurora-modal-card h2 {
+      font-family:'Anton',sans-serif;
+      font-size:clamp(1.7rem,6.5vw,2.3rem);
+      color:#ffffff;
+      line-height:1.05;
+      letter-spacing:0.02em;
+      margin-bottom:16px;
+      text-transform:uppercase;
     }
+    .aurora-frame {
+      background:#120a24;
+      border:2px solid var(--gold);
+      border-radius:16px;
+      padding:6px;
+      margin:0 auto 14px;
+      max-width:290px;
+      box-shadow:0 0 24px rgba(229,184,75,0.3);
+      overflow:hidden;
+    }
+    .aurora-frame img {
+      width:100%;
+      height:auto;
+      border-radius:12px;
+      display:block;
+    }
+    .aurora-caption {
+      color:#e5d4ff;
+      font-size:0.78rem;
+      font-weight:700;
+      line-height:1.4;
+      margin-bottom:16px;
+      padding:0 6px;
+    }
+    .aurora-btn-row {
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+    .blast-btn {
+      background:linear-gradient(90deg,#facc15,#f59e0b);
+      color:#111;
+      border:2px solid #fff;
+      border-radius:999px;
+      padding:12px 18px;
+      font-family:'Anton',sans-serif;
+      font-size:0.82rem;
+      letter-spacing:0.05em;
+      cursor:pointer;
+      box-shadow:0 6px 18px rgba(0,0,0,0.35);
+      flex:1;
+      min-width:180px;
+    }
+    .blast-btn:active { transform:scale(0.96); }
+
+    .close-reveal-btn {
+      background:linear-gradient(90deg,#facc15,#eab308);
+      color:#111;
+      border:none;
+      border-radius:999px;
+      padding:12px 18px;
+      font-family:'Anton',sans-serif;
+      font-size:0.82rem;
+      letter-spacing:0.05em;
+      cursor:pointer;
+      flex:1;
+      min-width:120px;
+    }
+    .close-reveal-btn:active { transform:scale(0.96); }
+
+    /* SCREEN FLASH FOR BLAST */
+    .blast-flash {
+      position:fixed; inset:0; z-index:940;
+      background:radial-gradient(circle, rgba(255,215,0,0.55) 0%, rgba(255,120,0,0.15) 45%, transparent 70%);
+      opacity:0; pointer-events:none; transition:opacity 0.15s ease;
+    }
+    .blast-flash.active { opacity:1; }
 
     .red-panel { background:var(--red); border-radius:24px; padding:32px 22px; margin:30px 0; }
     .red-panel h2 { font-family:'Anton',sans-serif; font-size:clamp(1.9rem,7vw,3.2rem); color:#fff; line-height:0.95; margin:10px 0; }
@@ -425,7 +456,7 @@
     <div class="credit">— FOUNDED &amp; DIRECTED BY ONLY JOSHUA 77 • CREATOR</div>
   </section>
 
-  <!-- PROFILE: NAME-ONLY CARDS -->
+  <!-- PROFILE -->
   <section class="block" id="profile-section">
     <div class="label reveal">PART 1 • FOUNDER &amp; TEAM ROLES</div>
     <h2 class="section-title display reveal">ABOUT JOSHUA &amp; THE CREATORS</h2>
@@ -464,7 +495,7 @@
     </div>
   </section>
 
-  <!-- DIRECTORS WITH QUOTES (DIFFERENT COLORS) -->
+  <!-- DIRECTORS WITH QUOTES -->
   <section class="block" id="directors-section">
     <div class="label reveal">LEADERSHIP • ADVOCATES</div>
     <h2 class="section-title display reveal">DIRECTORS &amp; MANAGEMENT</h2>
@@ -494,18 +525,17 @@
     </div>
   </section>
 
-  <!-- ANNUAL DAY PROGRAM + SIMULATE + CURTAIN + EVENT CARDS -->
+  <!-- ANNUAL DAY + CURTAIN + EVENTS -->
   <section class="block" id="events">
     <div class="label reveal">SCHOOL EVENTS • UPCOMING SIDE</div>
     <h2 class="section-title display reveal">ANNUAL DAY &amp; ARCHIVE</h2>
 
-    <!-- SIMULATE BOX (TEAL-NAVY-AMBER) -->
     <div class="simulate-box reveal">
       <div>
         <span class="sim-badge">★ ANNUAL DAY COUNTDOWN • 30 DEC 2026 • 4:00 PM</span>
         <h2>ANNUAL DAY PROGRAM</h2>
         <p>Live countdown to December 30, 2026 at 4:00 PM (Evening). When completed, the celebration banner unlocks automatically—or test it now:</p>
-        <button class="sim-btn" onclick="simulateCurtain()">🎬 SIMULATE 4:00 PM COMPLETION &amp; CURTAIN</button>
+        <button class="sim-btn" onclick="openCurtainWithBlast()">🎬 SIMULATE 4:00 PM COMPLETION &amp; CURTAIN</button>
       </div>
       <div class="sim-clock">
         <div class="sim-cd"><strong id="cdDays">00</strong><span>DAYS</span></div>
@@ -515,21 +545,19 @@
       </div>
     </div>
 
-    <!-- CURTAIN READY BOX (GREEN-TEAL-NAVY) -->
     <div class="curtain-ready-box reveal">
       <h2>ANNUAL DAY TIME COMPLETED • AURORA 2026</h2>
-      <p>Press the golden Aurora button below to pull back the curtain and reveal the Aurora 2026 logo!</p>
-      <button class="open-curtain-btn" onclick="openCurtain()">AURORA 2026 — OPEN CURTAIN</button>
+      <p>Press the golden Aurora button below to reveal the Aurora 2026 celebration popup with party sprays &amp; golden flames!</p>
+      <button class="open-curtain-btn" onclick="openCurtainWithBlast()">AURORA 2026 — OPEN CURTAIN</button>
     </div>
 
-    <!-- EVENT CARDS GRID -->
     <div class="event-cards-grid">
       <div class="event-card reveal">
         <div class="event-card-img"><img src="aurora.jpeg" alt="Aurora 2026" /></div>
         <div class="event-card-body">
           <span class="event-tag gold">★ Annual Day • 30 Dec 2026 • 4:00 PM</span>
           <h3>Aurora 2026 – Annual Day Program</h3>
-          <p>“An eye of symphony and talent—celebrating stage artistry, music, and student excellence.”</p>
+          <p>“An eve of symphony and talent—celebrating stage artistry, music, and student excellence.”</p>
         </div>
       </div>
 
@@ -638,16 +666,29 @@
 
   <footer>© 2026 RAVICHANDRA EXCELLENCE • JPX STUDIO • GALIVEEDU</footer>
 
-  <!-- CURTAIN OVERLAY -->
+  <!-- CONFETTI / SPRAY CANVAS -->
+  <canvas id="confettiCanvas"></canvas>
+  <div class="blast-flash" id="blastFlash"></div>
+
+  <!-- AURORA 2026 CURTAIN REVEAL MODAL (MATCHES SCREENSHOT) -->
   <div class="curtain-overlay" id="curtainOverlay">
-    <div class="curtain-stage">
-      <div class="curtain-left"></div>
-      <div class="curtain-right"></div>
-      <div class="curtain-center-text">
-        <h2>AURORA 2026</h2>
-        <p>AN EVE OF SYMPHONY AND TALENT</p>
+    <div class="aurora-modal-card">
+      <div class="aurora-candles">🕯️ ✨ 🔥 ✨ 🕯️</div>
+      <div class="aurora-small-label">ANNUAL DAY COMPLETED • CURTAIN REVEAL</div>
+      <h2>AURORA 2026 ANNUAL DAY</h2>
+
+      <div class="aurora-frame">
+        <img src="aurora.jpeg" alt="Aurora 2026" />
       </div>
-      <button class="curtain-close-btn" onclick="closeCurtain()">CLOSE</button>
+
+      <div class="aurora-caption">
+        🎊 Party spray &amp; golden flame burst activated — celebrating Sri Ravichandra CBSE School!
+      </div>
+
+      <div class="aurora-btn-row">
+        <button class="blast-btn" onclick="blastGoldenSprays()">🎆 BLAST GOLDEN SPRAYS AGAIN</button>
+        <button class="close-reveal-btn" onclick="closeCurtain()">✕ CLOSE REVEAL</button>
+      </div>
     </div>
   </div>
 
@@ -665,14 +706,17 @@
   </div>
 
   <script>
+    // PRELOADER
     window.addEventListener('load', () => setTimeout(() => document.getElementById('preloader').classList.add('hide'), 2200));
     setTimeout(() => { const p = document.getElementById('preloader'); if (p && !p.classList.contains('hide')) p.classList.add('hide'); }, 2600);
 
+    // SCROLL REVEAL
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
     }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
+    // SINGLE PHOTO MODAL
     function openSinglePhoto(src, name, role) {
       const wrap = document.getElementById('modalPhotoWrap');
       wrap.innerHTML = '';
@@ -708,25 +752,123 @@
     updateCountdown();
     setInterval(updateCountdown, 1000);
 
-    // CURTAIN SIMULATE + OPEN
-    const curtainOverlay = document.getElementById('curtainOverlay');
-    function simulateCurtain() {
-      curtainOverlay.classList.add('open');
-      setTimeout(() => {
-        curtainOverlay.classList.add('revealed');
-      }, 500);
+    // ================= CONFETTI / PARTY SPRAY / GOLDEN FLAME CANVAS =================
+    const canvas = document.getElementById('confettiCanvas');
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+    let animId = null;
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
     }
-    function openCurtain() {
-      curtainOverlay.classList.add('open');
-      setTimeout(() => {
-        curtainOverlay.classList.add('revealed');
-      }, 400);
-    }
-    function closeCurtain() {
-      curtainOverlay.classList.remove('revealed');
-      setTimeout(() => curtainOverlay.classList.remove('open'), 300);
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    const COLORS = ['#FFD700', '#FFA500', '#FF4500', '#FF1493', '#00FFFF', '#7FFF00', '#FFFFFF', '#ADFF2F'];
+
+    function spawnBlast() {
+      const w = canvas.width;
+      const h = canvas.height;
+      const origins = [
+        { x: w * 0.08, y: h * 0.75, angle: -Math.PI / 3 },
+        { x: w * 0.92, y: h * 0.75, angle: -2 * Math.PI / 3 },
+        { x: w * 0.5, y: h * 0.5, angle: null }
+      ];
+
+      origins.forEach(org => {
+        for (let i = 0; i < 45; i++) {
+          const isFlame = Math.random() < 0.35;
+          const spread = org.angle === null ? Math.random() * Math.PI * 2 : org.angle + (Math.random() - 0.5) * 1.2;
+          const speed = 4 + Math.random() * 9;
+          particles.push({
+            x: org.x,
+            y: org.y,
+            vx: Math.cos(spread) * speed,
+            vy: Math.sin(spread) * speed - (org.angle === null ? 0 : 2),
+            size: isFlame ? 4 + Math.random() * 5 : 5 + Math.random() * 6,
+            color: isFlame ? (Math.random() < 0.5 ? '#FFD700' : '#FF7A00') : COLORS[Math.floor(Math.random() * COLORS.length)],
+            alpha: 1,
+            decay: 0.008 + Math.random() * 0.012,
+            gravity: isFlame ? -0.04 : 0.14,
+            rot: Math.random() * 360,
+            rotSpeed: (Math.random() - 0.5) * 12,
+            shape: isFlame ? 'flame' : (Math.random() < 0.5 ? 'rect' : 'circle')
+          });
+        }
+      });
+
+      if (!animId) animateParticles();
     }
 
+    function animateParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += p.gravity;
+        p.vx *= 0.985;
+        p.vy *= 0.985;
+        p.rot += p.rotSpeed;
+        p.alpha -= p.decay;
+
+        if (p.alpha <= 0) {
+          particles.splice(i, 1);
+          continue;
+        }
+
+        ctx.save();
+        ctx.globalAlpha = Math.max(p.alpha, 0);
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot * Math.PI / 180);
+        ctx.fillStyle = p.color;
+
+        if (p.shape === 'flame') {
+          ctx.shadowColor = p.color;
+          ctx.shadowBlur = 12;
+          ctx.beginPath();
+          ctx.arc(0, 0, p.size * 0.7, 0, Math.PI * 2);
+          ctx.fill();
+        } else if (p.shape === 'rect') {
+          ctx.fillRect(-p.size / 2, -p.size, p.size, p.size * 2);
+        } else {
+          ctx.beginPath();
+          ctx.arc(0, 0, p.size / 2, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.restore();
+      }
+
+      if (particles.length > 0) {
+        animId = requestAnimationFrame(animateParticles);
+      } else {
+        animId = null;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+    }
+
+    function blastGoldenSprays() {
+      // Flash effect
+      const flash = document.getElementById('blastFlash');
+      flash.classList.add('active');
+      setTimeout(() => flash.classList.remove('active'), 220);
+      spawnBlast();
+      setTimeout(spawnBlast, 250);
+    }
+
+    // CURTAIN MODAL OPEN / CLOSE
+    const curtainOverlay = document.getElementById('curtainOverlay');
+    function openCurtainWithBlast() {
+      curtainOverlay.classList.add('open');
+      blastGoldenSprays();
+    }
+    function closeCurtain() {
+      curtainOverlay.classList.remove('open');
+    }
+
+    // FEEDBACK FORM
     document.getElementById('feedbackForm').addEventListener('submit', function (e) {
       e.preventDefault();
       const name = document.getElementById('fbName').value.trim();
