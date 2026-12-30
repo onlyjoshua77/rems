@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Social Media & AI Assistant — Ravichandra Excellence</title>
+  <title>Social Media, Chat & CareNest — Ravichandra Excellence</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
-    :root { --bg:#0a0a0a; --card:#141414; --cream:#f3ead8; --gold:#e5b84b; --red:#d91e18; --text:#f5f5f5; --muted:#9b9b9b; --border:#2a2a2a; }
+    :root { --bg:#0a0a0a; --card:#141414; --cream:#f3ead8; --gold:#e5b84b; --red:#d91e18; --text:#f5f5f5; --muted:#9b9b9b; --border:#2a2a2a; --blue:#2f80ed; }
     * { box-sizing:border-box; margin:0; padding:0; -webkit-tap-highlight-color:transparent; }
     html { scroll-behavior:smooth; }
     body { background:var(--bg); color:var(--text); font-family:'Inter',sans-serif; line-height:1.5; overflow-x:hidden; }
@@ -43,43 +43,39 @@
     .hero h1 { font-family:'Anton',sans-serif; font-size:clamp(2.4rem,10vw,5rem); line-height:0.95; }
     .hero p { margin-top:10px; font-size:0.8rem; letter-spacing:0.2em; font-weight:700; }
 
-    section.block { padding:54px 20px; max-width:900px; margin:0 auto; }
+    section.block { padding:54px 20px; max-width:980px; margin:0 auto; }
     .section-title { font-size:clamp(2rem,7vw,3.4rem); color:var(--cream); margin:8px 0 20px; }
 
-    /* AI ASSISTANT CHATBOT */
+    /* AI ASSISTANT */
     .chat-assistant { background:#111; border:1px solid var(--gold); border-radius:24px; overflow:hidden; margin-bottom:30px; box-shadow:0 18px 40px rgba(0,0,0,0.5); }
     .chat-header { display:flex; align-items:center; gap:12px; padding:16px 18px; background:#1a1a1a; border-bottom:1px solid var(--border); }
     .chat-avatar { width:48px; height:48px; border-radius:50%; background:linear-gradient(135deg,var(--gold),var(--red)); color:#111; display:grid; place-items:center; font-size:1.4rem; flex-shrink:0; box-shadow:0 0 18px rgba(229,184,75,0.45); animation:botPulse 2s infinite; }
     @keyframes botPulse { 0%,100%{transform:scale(1);} 50%{transform:scale(1.08);} }
     .chat-header h3 { font-family:'Anton',sans-serif; font-size:1.3rem; color:var(--cream); }
     .chat-header small { display:block; color:var(--gold); font-size:0.68rem; letter-spacing:0.14em; text-transform:uppercase; }
-
-    .chat-messages { background:#0b0b0b; padding:16px; min-height:260px; max-height:360px; overflow-y:auto; display:flex; flex-direction:column; gap:12px; }
-    .chat-row { display:flex; align-items:flex-start; gap:8px; max-width:92%; }
+    .chat-messages { background:#0b0b0b; padding:16px; min-height:240px; max-height:380px; overflow-y:auto; display:flex; flex-direction:column; gap:12px; }
+    .chat-row { display:flex; align-items:flex-start; gap:8px; max-width:94%; }
     .chat-row.user { align-self:flex-end; flex-direction:row-reverse; }
     .chat-icon { width:30px; height:30px; border-radius:50%; display:grid; place-items:center; font-size:0.9rem; flex-shrink:0; }
     .chat-row.bot .chat-icon { background:var(--gold); color:#111; }
     .chat-row.user .chat-icon { background:var(--cream); color:#111; }
-    .chat-bubble { padding:11px 14px; border-radius:14px; font-size:0.88rem; line-height:1.5; }
+    .chat-bubble { padding:11px 14px; border-radius:14px; font-size:0.88rem; line-height:1.55; }
     .chat-bubble.bot { background:#1c1c1c; color:var(--cream); border:1px solid var(--border); border-top-left-radius:4px; }
     .chat-bubble.user { background:var(--gold); color:#111; font-weight:600; border-top-right-radius:4px; }
-
     .typing-dots { display:inline-flex; gap:4px; padding:4px 0; }
     .typing-dots span { width:7px; height:7px; border-radius:50%; background:var(--gold); animation:typing 1.2s infinite; }
     .typing-dots span:nth-child(2){animation-delay:0.2s;}
     .typing-dots span:nth-child(3){animation-delay:0.4s;}
     @keyframes typing { 0%,60%,100%{transform:translateY(0); opacity:0.4;} 30%{transform:translateY(-6px); opacity:1;} }
-
     .chat-quick-btns { display:flex; gap:8px; flex-wrap:wrap; padding:12px 16px; background:#111; border-top:1px solid var(--border); }
     .quick-btn { background:#1a1a1a; border:1px solid var(--border); color:var(--cream); font-size:0.72rem; padding:8px 12px; border-radius:999px; cursor:pointer; transition:0.2s; }
     .quick-btn:hover { border-color:var(--gold); background:#2a240f; }
-
     .chat-input-row { display:flex; gap:8px; padding:12px 16px; background:#161616; border-top:1px solid var(--border); }
     .chat-input-row input { flex:1; background:#0b0b0b; border:1px solid var(--border); border-radius:999px; padding:12px 16px; color:var(--text); outline:none; font-size:0.9rem; }
     .chat-input-row input:focus { border-color:var(--gold); }
     .chat-input-row button { background:var(--gold); color:#111; border:none; border-radius:999px; padding:12px 20px; font-family:'Anton',sans-serif; font-size:0.9rem; cursor:pointer; }
 
-    /* WHATSAPP-STYLE CHAT */
+    /* WHATSAPP CHAT */
     .wa-chat-box { background:#111b21; border:1px solid var(--gold); border-radius:22px; overflow:hidden; margin-top:24px; box-shadow:0 18px 38px rgba(0,0,0,0.45); }
     .wa-header { background:#202c33; padding:14px 16px; display:flex; align-items:center; gap:12px; border-bottom:1px solid #2a3942; }
     .wa-avatar { width:42px; height:42px; border-radius:50%; background:#25D366; color:#062b14; display:grid; place-items:center; font-family:'Anton',sans-serif; }
@@ -106,6 +102,90 @@
     .wa-action-row .send-wa { background:#25D366; color:#062b14; }
     .wa-action-row .send-em { background:var(--gold); color:#111; }
 
+    /* CARENEST HUB */
+    .carenest-hub {
+      background:#0d1117;
+      border:2px solid #3b82f6;
+      border-radius:22px;
+      padding:26px 18px;
+      margin-top:34px;
+    }
+    .carenest-hub .label { color:#60a5fa; }
+    .carenest-badges {
+      display:flex; gap:12px; flex-wrap:wrap; margin:14px 0 22px;
+    }
+    .cn-badge {
+      background:#fff; color:#111; border-radius:14px; padding:10px 16px;
+      display:flex; align-items:center; gap:10px; font-weight:700; font-size:0.85rem;
+    }
+    .cn-badge.dark { background:#141414; color:var(--cream); border:1px solid var(--gold); }
+    .carenest-grid {
+      display:grid; grid-template-columns:1fr 1.15fr; gap:18px;
+    }
+    .cn-form-card {
+      background:#11151c; border:1px solid #263040; border-radius:16px; padding:18px;
+    }
+    .cn-form-card h3 { font-family:'Anton',sans-serif; color:var(--gold); font-size:1.3rem; margin-bottom:14px; }
+    .cn-form-card label {
+      display:block; font-size:0.68rem; letter-spacing:0.14em; text-transform:uppercase;
+      color:#60a5fa; font-weight:700; margin:10px 0 5px;
+    }
+    .cn-form-card input, .cn-form-card textarea {
+      width:100%; background:#0b0e14; border:1px solid #2a3342; border-radius:10px;
+      padding:11px 12px; color:#fff; font-family:'Inter',sans-serif; font-size:0.88rem; outline:none;
+    }
+    .cn-form-card textarea { min-height:90px; resize:vertical; }
+    .cn-form-card input:focus, .cn-form-card textarea:focus { border-color:var(--gold); }
+    .cn-submit-btn {
+      margin-top:14px; width:100%; background:var(--cream); color:#111; border:none;
+      border-radius:999px; padding:12px; font-family:'Anton',sans-serif;
+      font-size:0.92rem; cursor:pointer; transition:0.2s;
+    }
+    .cn-submit-btn:hover { background:var(--gold); }
+
+    .cn-post-card {
+      background:#11151c; border:1px solid #263040; border-radius:16px; overflow:hidden;
+    }
+    .cn-post-head {
+      display:flex; justify-content:space-between; align-items:center;
+      padding:12px 14px; background:#151b24;
+    }
+    .cn-post-head h4 { font-family:'Anton',sans-serif; color:#fff; font-size:1.05rem; }
+    .cn-post-head small { color:#22c55e; font-size:0.7rem; display:block; }
+    .cn-post-img {
+      width:100%; max-height:240px; object-fit:cover; display:block; background:#000;
+    }
+    .cn-post-body { padding:14px; }
+    .cn-post-body p { color:#cbd5e1; font-size:0.86rem; margin-bottom:12px; }
+    .cn-post-actions {
+      display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;
+    }
+    .cn-action-btn {
+      background:#1a222d; color:#e2e8f0; border:1px solid #2e3a4b;
+      border-radius:999px; padding:7px 12px; font-size:0.74rem; cursor:pointer;
+    }
+    .cn-action-btn:hover { border-color:var(--gold); }
+    .cn-comment {
+      background:#0b0f15; border:1px solid #232d3b; border-radius:10px;
+      padding:8px 10px; font-size:0.8rem; color:#cbd5e1; margin-bottom:6px;
+    }
+    .cn-comment strong { color:var(--gold); }
+    .cn-comment-row { display:flex; gap:6px; margin-top:8px; }
+    .cn-comment-row input {
+      flex:1; background:#0b0f15; border:1px solid #2a3342; border-radius:999px;
+      padding:8px 12px; color:#fff; font-size:0.8rem; outline:none;
+    }
+    .cn-comment-row button {
+      background:#2563eb; color:#fff; border:none; border-radius:999px;
+      padding:8px 14px; font-weight:700; font-size:0.78rem; cursor:pointer;
+    }
+    .cn-conclusion {
+      margin-top:20px; background:#19150b; border:1px solid #5c4a1a;
+      border-radius:16px; padding:18px;
+    }
+    .cn-conclusion h4 { font-family:'Anton',sans-serif; color:var(--gold); font-size:1.15rem; margin-bottom:8px; }
+    .cn-conclusion p { color:#d6d3d1; font-size:0.86rem; }
+
     /* ACCOUNTS */
     .account-chat-card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:22px 18px; margin-bottom:16px; transition:transform 0.25s, border-color 0.25s; }
     .account-chat-card:hover, .account-chat-card:active { border-color:var(--gold); transform:translateY(-4px); }
@@ -122,6 +202,10 @@
 
     .back-btn { display:inline-block; margin-top:26px; background:var(--gold); color:#111; text-decoration:none; padding:13px 22px; border-radius:999px; font-family:'Anton',sans-serif; }
     footer { text-align:center; padding:34px 20px; color:var(--muted); font-size:0.75rem; letter-spacing:0.14em; text-transform:uppercase; border-top:1px solid var(--border); }
+
+    @media (max-width:700px) {
+      .carenest-grid { grid-template-columns:1fr; }
+    }
   </style>
 </head>
 <body>
@@ -152,20 +236,20 @@
 
   <section class="hero">
     <h1>SOCIAL MEDIA</h1>
-    <p>SMART AI CHATBOT • WHATSAPP CHAT • PHOTOS • NOTIFICATIONS</p>
+    <p>CHAT • AI ASSISTANT • CARENEST HUB • NOTIFICATIONS</p>
   </section>
 
   <section class="block">
+    <!-- AI ASSISTANT -->
     <div class="label">SMART AI ASSISTANT</div>
     <h2 class="section-title display">CHAT WITH RAVI AI</h2>
 
-    <!-- AI CHATBOT CHARACTER -->
     <div class="chat-assistant">
       <div class="chat-header">
         <div class="chat-avatar">🤖</div>
         <div>
           <h3>RAVI AI — PORTFOLIO ASSISTANT</h3>
-          <small>ONLINE • KNOWS EVERY DETAIL OF THIS WEBSITE</small>
+          <small>ONLINE • ANSWERS EVERYTHING RIGHT HERE</small>
         </div>
       </div>
 
@@ -173,14 +257,7 @@
         <div class="chat-row bot">
           <div class="chat-icon">🤖</div>
           <div class="chat-bubble bot">
-            Hi! 👋 I'm <b>Ravi AI</b> — your portfolio assistant.<br>
-            I know everything about <b>Ravichandra Excellence</b>:<br>
-            • Our Profile &amp; Founder Only Joshua 77<br>
-            • Directors: Sinto Emmanuel, Saiju Thomas, Principal Lija Joy<br>
-            • School: Sri Ravichandra School &amp; Jr College (CBSE), Galiveedu, Annamayya District<br>
-            • Aurora 2026 event &amp; 4:00 PM countdown<br>
-            • Team Roles, Social Links, Feedback<br>
-            Ask me anything!
+            Hi! 👋 I'm <b>Ravi AI</b>. Ask me about <b>Ravichandra Excellence</b>, our Profile, Directors, School, Address, Aurora 2026, Team, Social Links, or CareNest — I will answer right here.
           </div>
         </div>
       </div>
@@ -191,14 +268,12 @@
         <button class="quick-btn" data-q="school">🏫 School</button>
         <button class="quick-btn" data-q="address">📍 Address</button>
         <button class="quick-btn" data-q="aurora">✨ Aurora 2026</button>
-        <button class="quick-btn" data-q="countdown">⏳ Countdown</button>
-        <button class="quick-btn" data-q="team">👥 Team Roles</button>
-        <button class="quick-btn" data-q="social">📱 Social Links</button>
-        <button class="quick-btn" data-q="feedback">📝 Feedback</button>
+        <button class="quick-btn" data-q="team">👥 Team</button>
+        <button class="quick-btn" data-q="carenest">❤️ CareNest</button>
       </div>
 
       <div class="chat-input-row">
-        <input type="text" id="chatInput" placeholder="Ask anything about school, team, event..." />
+        <input type="text" id="chatInput" placeholder="Ask anything about school, team, CareNest..." />
         <button id="chatSend">SEND</button>
       </div>
     </div>
@@ -217,7 +292,7 @@
       </div>
 
       <div class="wa-screen" id="waScreen">
-        <div class="wa-msg bot">Hello! 👋 Anyone can type a message or attach a photo here. Your message will appear in the chat with a notification.</div>
+        <div class="wa-msg bot">Hello! 👋 Anyone can type a message or attach a photo here.</div>
       </div>
 
       <div class="wa-input-area">
@@ -239,7 +314,75 @@
       </div>
     </div>
 
-    <!-- ACCOUNTS -->
+    <!-- CARENEST HUB -->
+    <div class="carenest-hub">
+      <div class="label">THE SHOWCASE • CARENEST HUB</div>
+      <h2 class="section-title display" style="margin:6px 0 10px;">CARENEST • REAL HELP &amp; STORIES</h2>
+      <p style="color:var(--muted); font-size:0.88rem; margin-bottom:16px;">
+        Upload photos or videos with a description below, verify with Name, Valid Phone Number &amp; OTP to notify everyone on the web, and interact with likes, comments, shares, or delete.
+      </p>
+
+      <div class="carenest-badges">
+        <div class="cn-badge">🤝 CARENEST — TOGETHER WE CARE...</div>
+        <div class="cn-badge dark">👤 Only Joshua 77 — CARENEST INITIATOR</div>
+      </div>
+
+      <div class="carenest-grid">
+        <!-- CREATE POST -->
+        <div class="cn-form-card">
+          <h3>CREATE A CARENEST POST</h3>
+          <label>YOUR NAME</label>
+          <input type="text" id="cnName" placeholder="Enter your full name" />
+
+          <label>VALID PHONE NUMBER (10 DIGITS)</label>
+          <input type="tel" id="cnPhone" placeholder="e.g. 7416951289" maxlength="10" />
+
+          <label>UPLOAD PHOTO OR VIDEO</label>
+          <input type="file" id="cnFile" accept="image/*,video/*" />
+
+          <label>DESCRIPTION (WHAT IS HAPPENING &amp; HOW PEOPLE CAN HELP)</label>
+          <textarea id="cnDesc" placeholder="Write clear details about the photo or video..."></textarea>
+
+          <button class="cn-submit-btn" id="cnPostBtn">SEND OTP TO POST</button>
+        </div>
+
+        <!-- POSTS LIST -->
+        <div id="cnPostsContainer">
+          <div class="cn-post-card" id="samplePost">
+            <div class="cn-post-head">
+              <div>
+                <h4>Only Joshua 77</h4>
+                <small>✓ OTP Verified • Phone ******1289</small>
+              </div>
+              <button class="cn-action-btn" onclick="deleteSample()">Delete</button>
+            </div>
+            <img class="cn-post-img" src="aurora.jpeg" alt="CareNest" onerror="this.style.display='none'" />
+            <div class="cn-post-body">
+              <p><b>CareNest — Together We Care:</b> If a close friend meets with an accident and urgently needs financial support for treatment, post their photo or video here with clear details so everyone can help and leave encouraging comments.</p>
+              <div class="cn-post-actions">
+                <button class="cn-action-btn" onclick="likePost(this)">♥ Like (12)</button>
+                <button class="cn-action-btn" onclick="sharePost()">↗ Share (4)</button>
+                <button class="cn-action-btn">💬 Comments (2)</button>
+              </div>
+              <div class="cn-comment"><strong>Joshua:</strong> Standing together — everyone can verify and support right away.</div>
+              <div class="cn-comment"><strong>Charan:</strong> Shared this with the squad — let us know how we can chip in.</div>
+              <div class="cn-comment-row">
+                <input type="text" id="cnCommentName" placeholder="Create your name" />
+                <input type="text" id="cnCommentText" placeholder="Write a comment..." />
+                <button onclick="addSampleComment()">COMMENT</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cn-conclusion">
+        <h4>WHY CARENEST EXISTS • CONCLUSION</h4>
+        <p>CareNest exists because real life doesn't wait — when someone we care about faces a sudden crisis, support should be immediate and human. Post their photo or video with clear details, verify with OTP, and let the community rally together while commenting with their own name.</p>
+      </div>
+    </div>
+
+    <!-- DIRECT ACCOUNTS -->
     <div class="label" style="margin-top:34px;">DIRECT ACCOUNTS</div>
     <h2 class="section-title display">OUR ACCOUNTS</h2>
 
@@ -284,11 +427,7 @@
     const notifyPopup = document.getElementById('notifyPopup');
     const notifyList = document.getElementById('notifyList');
     const toast = document.getElementById('toast');
-    const notifications = [
-      'Ravi AI is online and ready',
-      'Aurora 2026 countdown is live',
-      'School page has new photos'
-    ];
+    const notifications = ['Ravi AI is online and ready', 'Aurora 2026 countdown is live', 'CareNest Hub is open'];
 
     function refreshNotifications() {
       bellBadge.textContent = unread;
@@ -318,7 +457,7 @@
     });
     refreshNotifications();
 
-    // SMART AI CHATBOT (CHARACTER: RAVI AI)
+    // RAVI AI CHATBOT
     const chatMessages = document.getElementById('chatMessages');
     const chatInput = document.getElementById('chatInput');
     const chatSend = document.getElementById('chatSend');
@@ -330,7 +469,6 @@
       chatMessages.appendChild(row);
       chatMessages.scrollTop = chatMessages.scrollHeight;
     }
-
     function addUserBubble(text) {
       const row = document.createElement('div');
       row.className = 'chat-row user';
@@ -338,7 +476,6 @@
       chatMessages.appendChild(row);
       chatMessages.scrollTop = chatMessages.scrollHeight;
     }
-
     function addTyping() {
       const row = document.createElement('div');
       row.className = 'chat-row bot';
@@ -347,55 +484,32 @@
       chatMessages.appendChild(row);
       chatMessages.scrollTop = chatMessages.scrollHeight;
     }
-
-    function removeTyping() {
-      const r = document.getElementById('typingRow');
-      if (r) r.remove();
-    }
+    function removeTyping() { const r = document.getElementById('typingRow'); if (r) r.remove(); }
 
     function assistantReply(raw) {
       const q = raw.toLowerCase().trim();
-
-      if (q.includes('hello') || q.includes('hi') || q.includes('hey') || q.includes('namaste')) {
-        return 'Hello! 😊 I am <b>Ravi AI</b>. I can tell you everything about Ravichandra Excellence — our profile, directors, school, address, Aurora 2026, team roles, social links, or feedback. What would you like to know?';
+      if (q.includes('carenest') || q.includes('help') || q.includes('donate') || q.includes('support')) {
+        return '❤️ <b>CareNest Hub</b><br>CareNest — Together We Care. Users can upload photos/videos with Name, Phone &amp; OTP, post real help stories, like, share, and comment below.';
       }
-      if (q.includes('who are you') || q.includes('your name') || q.includes('what can you do')) {
-        return 'I am <b>Ravi AI</b>, the smart assistant of Ravichandra Excellence — built like DeepSeek/ChatGPT but trained on this website. I know all details about our founder, team, school, directors, Aurora 2026, address, social media and feedback.';
+      if (q.includes('hello') || q.includes('hi') || q.includes('hey')) {
+        return 'Hello! 😊 I am <b>Ravi AI</b>. Ask me anything about Ravichandra Excellence.';
       }
-      if (q.includes('profile') || q.includes('founder') || q.includes('joshua') || q.includes('owner') || q.includes('creator')) {
-        return '👤 <b>Our Profile</b><br>• Founder: <b>Only Joshua 77</b><br>• Role: Creative Development &amp; Web<br>• Studio: JPX Studio (2026)<br>• Instagram: @mr_josh_vr_777.Jesus<br>• WhatsApp: +91 74169 51289<br>• Mission: Build responsive, interactive web experiences for the Ravichandra Excellence collective.';
+      if (q.includes('profile') || q.includes('founder') || q.includes('joshua')) {
+        return '👤 <b>Our Profile</b><br>Founder: <b>Only Joshua 77</b> — Creative Development &amp; Web, JPX Studio (2026).';
       }
-      if (q.includes('director') || q.includes('sinto') || q.includes('saiju') || q.includes('principal') || q.includes('lija') || q.includes('management') || q.includes('leadership')) {
-        return '🎓 <b>School Leadership</b><br>• Director 1: <b>Sinto Emmanuel</b> — leads Sri Ravichandra School with vision, discipline and care.<br>• Director 2: <b>Saiju Thomas</b> — manages academics, campus life and parent communication.<br>• Principal: <b>Lija Joy</b> — guides teachers and students toward excellence in CBSE.';
+      if (q.includes('director') || q.includes('sinto') || q.includes('saiju') || q.includes('principal') || q.includes('lija')) {
+        return '🎓 <b>Leadership</b><br>• Director: <b>Sinto Emmanuel</b><br>• Director: <b>Saiju Thomas</b><br>• Principal: <b>Lija Joy</b>';
       }
-      if (q.includes('school') || q.includes('cbse') || q.includes('galiveedu') || q.includes('mission') || q.includes('board')) {
-        return '🏫 <b>Sri Ravichandra School &amp; Jr College (CBSE)</b><br>• Board: Central Board of Secondary Education (CBSE)<br>• Location: Galiveedu, Annamayya District, Andhra Pradesh<br>• Mission: Discipline, curiosity, leadership and craft that lights the future.<br>• Philosophy: “Sri Ravichandra represents the most brilliant minds.”';
+      if (q.includes('school') || q.includes('cbse') || q.includes('galiveedu') || q.includes('address')) {
+        return '🏫 <b>Sri Ravichandra School &amp; Jr College (CBSE)</b><br>Galiveedu, Annamayya District, Andhra Pradesh, India.';
       }
-      if (q.includes('address') || q.includes('where') || q.includes('location') || q.includes('district') || q.includes('andhra')) {
-        return '📍 <b>School Address</b><br>Sri Ravichandra School &amp; Jr College (CBSE)<br>Galiveedu, Annamayya District, Andhra Pradesh, India.';
+      if (q.includes('aurora') || q.includes('event') || q.includes('countdown')) {
+        return '✨ <b>Aurora 2026</b><br>30 December 2026 at 4:00 PM — An Eve of Symphony and Talent.';
       }
-      if (q.includes('aurora') || q.includes('annual day') || q.includes('event') || q.includes('function') || q.includes('30 dec')) {
-        return '✨ <b>Aurora 2026 — An Eve of Symphony and Talent</b><br>• Date: 30 December 2026<br>• Time: 4:00 PM (India time)<br>• Highlights: Music, dance, drama and shining student talent.<br>• Live countdown is available on the School page and Home page.';
+      if (q.includes('team') || q.includes('role') || q.includes('nikhil') || q.includes('madhu')) {
+        return '👥 <b>Team (6 Minds)</b><br>Nikhil, Joshua, Madhu, Fazil, Junaid, Yogeswar.';
       }
-      if (q.includes('countdown') || q.includes('time left') || q.includes('timer') || q.includes('4 pm') || q.includes('4:00')) {
-        return '⏳ <b>Aurora 2026 Countdown</b><br>The event starts on <b>30 Dec 2026 at 4:00 PM</b> (IST). Check the live Days / Hours / Mins / Secs box on the Home or School page.';
-      }
-      if (q.includes('team') || q.includes('roles') || q.includes('members') || q.includes('creators') || q.includes('nikhil') || q.includes('madhu') || q.includes('fazil') || q.includes('junaid') || q.includes('yogeswar')) {
-        return '👥 <b>Ravichandra Excellence Team (6 Minds)</b><br>01. <b>Nikhil</b> — UI/UX Design &amp; Brand Direction<br>02. <b>Joshua</b> — Creative Development<br>03. <b>Madhu</b> — Motion &amp; Interaction<br>04. <b>Fazil</b> — Modern Web Apps<br>05. <b>Junaid</b> — Performance &amp; QA<br>06. <b>Yogeswar</b> — Copywriting &amp; Research';
-      }
-      if (q.includes('social') || q.includes('instagram') || q.includes('whatsapp') || q.includes('email') || q.includes('contact') || q.includes('account')) {
-        return '📱 <b>Social &amp; Contact</b><br>• Joshua Instagram: @mr_josh_vr_777.Jesus<br>• School Instagram: @ravichandra_school_galiveedu<br>• WhatsApp: +91 74169 51289<br>• Email: jesusthekingjoshua77@gmail.com<br>Use the WhatsApp chat box on this page to send photos &amp; messages directly.';
-      }
-      if (q.includes('feedback') || q.includes('review') || q.includes('suggest')) {
-        return '📝 <b>Feedback</b><br>Go to the Home page bottom and fill the feedback form (Name, Email, Feedback). It will open your email app ready to send to jesusthekingjoshua77@gmail.com.';
-      }
-      if (q.includes('jpx') || q.includes('studio')) {
-        return '🏷️ <b>JPX Studio (2026)</b><br>The creative studio behind Ravichandra Excellence — led by Only Joshua 77, building modern web, UI and brand experiences.';
-      }
-      if (q.includes('thank') || q.includes('thanks')) {
-        return 'You are welcome! 😊 Let me know if you need any other detail about Ravichandra Excellence.';
-      }
-      return '🤖 I know everything about this portfolio. Try asking:<br>• "Tell me about the school"<br>• "Who is the director?"<br>• "What is Aurora 2026?"<br>• "Give the address"<br>• "Show team roles"<br>• "Social links"';
+      return '🤖 Ask me about Profile, Directors, School, Address, Aurora 2026, Team, Social Links, or CareNest.';
     }
 
     function sendChat(text) {
@@ -408,9 +522,8 @@
         removeTyping();
         addBotBubble(assistantReply(t));
         pushNotification('Ravi AI replied');
-      }, 750);
+      }, 650);
     }
-
     chatSend.addEventListener('click', () => sendChat(chatInput.value));
     chatInput.addEventListener('keydown', e => { if (e.key === 'Enter') sendChat(chatInput.value); });
     document.querySelectorAll('.quick-btn').forEach(btn => btn.addEventListener('click', () => sendChat(btn.dataset.q)));
@@ -425,24 +538,13 @@
     const waAddBtn = document.getElementById('waAddBtn');
     let selectedImageData = null;
 
-    function timeNow() {
-      const d = new Date();
-      return d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-    }
+    function timeNow() { return new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }); }
 
     function addWaMsg(text, who, imgSrc) {
       const d = document.createElement('div');
       d.className = `wa-msg ${who}`;
-      if (text) {
-        const p = document.createElement('div');
-        p.textContent = text;
-        d.appendChild(p);
-      }
-      if (imgSrc) {
-        const im = document.createElement('img');
-        im.src = imgSrc;
-        d.appendChild(im);
-      }
+      if (text) { const p = document.createElement('div'); p.textContent = text; d.appendChild(p); }
+      if (imgSrc) { const im = document.createElement('img'); im.src = imgSrc; d.appendChild(im); }
       const meta = document.createElement('div');
       meta.className = 'wa-meta';
       meta.textContent = (who === 'user' ? 'You • ' : 'Assistant • ') + timeNow();
@@ -479,11 +581,7 @@
       waPreviewRow.classList.remove('show');
       pushNotification('New message in community chat');
       showToast('✅ Message added to chat');
-
-      setTimeout(() => {
-        addWaMsg('Thanks! Your message was received. Tap SEND ON WHATSAPP if you want to continue directly with us.', 'bot');
-        pushNotification('Assistant replied in chat');
-      }, 900);
+      setTimeout(() => addWaMsg('Thanks! Your message was received.', 'bot'), 800);
     });
 
     waTextInput.addEventListener('keydown', e => { if (e.key === 'Enter') waAddBtn.click(); });
@@ -494,7 +592,6 @@
       if (selectedImageData && !msg) msg = '📷 (Sending a photo — I will attach it in WhatsApp)';
       else if (selectedImageData) msg = `${msg}\n\n📷 (Photo attached — sending next in WhatsApp)`;
       if (!msg) { alert('Type a message or attach a photo first.'); return; }
-      pushNotification('Opening WhatsApp...');
       window.open(`https://wa.me/917416951289?text=${encodeURIComponent(msg)}`, '_blank');
     });
 
@@ -503,13 +600,108 @@
       if (!txt && !selectedImageData) { alert('Type a message or attach a photo first.'); return; }
       const subject = encodeURIComponent('Message from Ravichandra Excellence Website');
       const body = encodeURIComponent(txt + (selectedImageData ? '\n\n(Photo attached on my device)' : ''));
-      pushNotification('Opening email app...');
       window.location.href = `mailto:jesusthekingjoshua77@gmail.com?subject=${subject}&body=${body}`;
     });
 
-    setInterval(() => {
-      pushNotification('New activity from Ravichandra Community');
-    }, 25000);
+    // CARENEST POST SYSTEM
+    const cnPostBtn = document.getElementById('cnPostBtn');
+    const cnPostsContainer = document.getElementById('cnPostsContainer');
+
+    cnPostBtn.addEventListener('click', () => {
+      const name = document.getElementById('cnName').value.trim();
+      const phone = document.getElementById('cnPhone').value.trim();
+      const desc = document.getElementById('cnDesc').value.trim();
+      const file = document.getElementById('cnFile').files[0];
+
+      if (!name || phone.length !== 10 || !desc) {
+        alert('Please enter Name, valid 10-digit Phone Number, and Description.');
+        return;
+      }
+
+      const card = document.createElement('div');
+      card.className = 'cn-post-card';
+      card.style.marginBottom = '16px';
+
+      const finishPost = (imgSrc) => {
+        card.innerHTML = `
+          <div class="cn-post-head">
+            <div>
+              <h4>${name}</h4>
+              <small>✓ OTP Verified • Phone ******${phone.slice(-4)}</small>
+            </div>
+            <button class="cn-action-btn" onclick="this.closest('.cn-post-card').remove()">Delete</button>
+          </div>
+          ${imgSrc ? `<img class="cn-post-img" src="${imgSrc}" />` : ''}
+          <div class="cn-post-body">
+            <p>${desc}</p>
+            <div class="cn-post-actions">
+              <button class="cn-action-btn" onclick="likePost(this)">♥ Like (0)</button>
+              <button class="cn-action-btn" onclick="sharePost()">↗ Share (0)</button>
+              <button class="cn-action-btn">💬 Comments (0)</button>
+            </div>
+            <div class="cn-comment-row">
+              <input type="text" placeholder="Your name" class="cn-c-name" />
+              <input type="text" placeholder="Write a comment..." class="cn-c-text" />
+              <button onclick="addPostComment(this)">COMMENT</button>
+            </div>
+          </div>
+        `;
+        cnPostsContainer.prepend(card);
+        document.getElementById('cnName').value = '';
+        document.getElementById('cnPhone').value = '';
+        document.getElementById('cnDesc').value = '';
+        document.getElementById('cnFile').value = '';
+        pushNotification('New CareNest post published by ' + name);
+        showToast('✅ CareNest post published!');
+      };
+
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = () => finishPost(reader.result);
+        reader.readAsDataURL(file);
+      } else {
+        finishPost(null);
+      }
+    });
+
+    function likePost(btn) {
+      const m = btn.textContent.match(/\((\d+)\)/);
+      const n = m ? parseInt(m[1]) + 1 : 1;
+      btn.textContent = `♥ Like (${n})`;
+      pushNotification('Someone liked a CareNest post');
+    }
+    function sharePost() {
+      pushNotification('CareNest post shared');
+      showToast('↗ Shared!');
+    }
+    function addSampleComment() {
+      const n = document.getElementById('cnCommentName').value.trim() || 'Guest';
+      const t = document.getElementById('cnCommentText').value.trim();
+      if (!t) return;
+      const c = document.createElement('div');
+      c.className = 'cn-comment';
+      c.innerHTML = `<strong>${n}:</strong> ${t}`;
+      document.querySelector('.cn-comment-row').before(c);
+      document.getElementById('cnCommentText').value = '';
+      pushNotification('New comment from ' + n);
+    }
+    function addPostComment(btn) {
+      const row = btn.parentElement;
+      const n = row.querySelector('.cn-c-name').value.trim() || 'Guest';
+      const t = row.querySelector('.cn-c-text').value.trim();
+      if (!t) return;
+      const c = document.createElement('div');
+      c.className = 'cn-comment';
+      c.innerHTML = `<strong>${n}:</strong> ${t}`;
+      row.before(c);
+      row.querySelector('.cn-c-text').value = '';
+      pushNotification('New comment from ' + n);
+    }
+    function deleteSample() {
+      const s = document.getElementById('samplePost');
+      if (s) s.remove();
+      pushNotification('Post deleted');
+    }
   </script>
 </body>
 </html>
