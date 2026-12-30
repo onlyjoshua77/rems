@@ -9,9 +9,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700;800&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg:#0a0a0a; --card:#141414; --cream:#f3ead8; --gold:#e5b84b;
-      --red:#d91e18; --text:#f5f5f5; --muted:#9b9b9b; --border:#2a2a2a;
-      --pink:#d63384; --navy:#0f1c3f;
+      --bg:#081316; --card:#0e1f26; --cream:#f3ead8; --gold:#f5c542;
+      --red:#d91e18; --text:#f5f5f5; --muted:#9bb0b8; --border:#1f3842;
+      --pink:#d63384; --navy:#0f1c3f; --cyan:#38bdf8;
     }
     * { box-sizing:border-box; margin:0; padding:0; -webkit-tap-highlight-color:transparent; }
     html { scroll-behavior:smooth; }
@@ -23,8 +23,8 @@
     /* PRELOADER */
     .opening-screen { position:fixed; inset:0; z-index:9999; background:#000; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:40px 20px; transition:opacity 0.8s ease, visibility 0.8s ease; }
     .opening-screen.hide { opacity:0; visibility:hidden; pointer-events:none; }
-    .opening-hello { font-family:'Anton',sans-serif; font-size:clamp(4.5rem,20vw,10rem); color:var(--gold); letter-spacing:0.08em; text-transform:uppercase; text-shadow:0 0 30px rgba(229,184,75,0.45); animation:pulseGold 1.6s ease-in-out infinite; }
-    @keyframes pulseGold { 0%,100%{text-shadow:0 0 22px rgba(229,184,75,0.35); transform:scale(1);} 50%{text-shadow:0 0 55px rgba(229,184,75,0.85); transform:scale(1.03);} }
+    .opening-hello { font-family:'Anton',sans-serif; font-size:clamp(4.5rem,20vw,10rem); color:var(--gold); letter-spacing:0.08em; text-transform:uppercase; text-shadow:0 0 30px rgba(245,197,66,0.45); animation:pulseGold 1.6s ease-in-out infinite; }
+    @keyframes pulseGold { 0%,100%{text-shadow:0 0 22px rgba(245,197,66,0.35); transform:scale(1);} 50%{text-shadow:0 0 55px rgba(245,197,66,0.85); transform:scale(1.03);} }
     .opening-line { width:70px; height:2px; background:var(--red); margin:26px auto 18px; }
     .opening-sub { color:var(--cream); font-size:0.85rem; letter-spacing:0.28em; text-transform:uppercase; }
     .loader-bar { width:180px; height:3px; background:#222; border-radius:99px; margin-top:26px; overflow:hidden; }
@@ -32,7 +32,7 @@
     @keyframes loadFill { 0%{width:0%;} 100%{width:100%;} }
 
     /* HEADER */
-    header { position:sticky; top:0; z-index:100; background:rgba(10,10,10,0.96); backdrop-filter:blur(10px); border-bottom:1px solid var(--border); padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+    header { position:sticky; top:0; z-index:100; background:rgba(8,19,22,0.96); backdrop-filter:blur(10px); border-bottom:1px solid var(--border); padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; }
     .brand { display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--text); }
     .brand-badge { width:46px; height:46px; border-radius:50%; border:2px solid var(--gold); display:grid; place-items:center; background:#fff; overflow:hidden; animation:badgeSpin 8s linear infinite; flex-shrink:0; }
     .brand-badge img { width:100%; height:100%; object-fit:contain; display:block; }
@@ -44,7 +44,7 @@
     nav a:hover { color:var(--cream); }
 
     /* 3 TOP SECTION CARDS */
-    .top-sections { background:#0d0d0d; padding:20px; border-bottom:1px solid var(--border); }
+    .top-sections { background:#0b171b; padding:20px; border-bottom:1px solid var(--border); }
     .top-sections-inner { max-width:980px; margin:0 auto; }
     .top-sections .label { text-align:center; margin-bottom:14px; display:block; }
     .section-cards { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
@@ -55,7 +55,7 @@
     .section-card p { font-size:0.74rem; color:var(--muted); }
     .section-card .arrow { margin-top:8px; font-size:0.68rem; letter-spacing:0.14em; color:var(--gold); font-weight:700; }
 
-    /* HERO (TEXT ENLARGED) */
+    /* HERO */
     .hero { background:linear-gradient(155deg,#fbf3e4 0%,#f7e2c6 48%,#e8edf9 100%); color:var(--navy); min-height:88vh; padding:16px 16px 20px; position:relative; overflow:hidden; display:flex; flex-direction:column; justify-content:space-between; }
     .top-banner { max-width:860px; margin:0 auto 10px; width:100%; background:linear-gradient(90deg,#d97706 0%,#e5b84b 50%,#1e3c72 100%); color:#111; border-radius:14px; padding:12px 14px; display:flex; align-items:center; justify-content:space-between; gap:10px; box-shadow:0 8px 22px rgba(0,0,0,0.18); border:1px solid rgba(255,255,255,0.6); }
     .top-banner.hidden { display:none; }
@@ -87,39 +87,134 @@
     .stamp-yellow { width:78px; height:78px; border-radius:50%; background:var(--gold); border:2px solid #111; display:grid; place-items:center; text-align:center; font-size:0.56rem; font-weight:800; color:#111; animation:stampRotate 10s linear infinite; flex-shrink:0; }
     @keyframes stampRotate { 0%{transform:rotate(0deg);} 100%{transform:rotate(360deg);} }
 
-    .philosophy { padding:70px 24px; text-align:center; background:radial-gradient(circle at 50% 30%, #1c170c 0%, #0a0a0a 65%); border-bottom:1px solid var(--border); }
+    .philosophy { padding:70px 24px; text-align:center; background:radial-gradient(circle at 50% 30%, #10242a 0%, #081316 65%); border-bottom:1px solid var(--border); }
     .philosophy .quote { font-family:'Playfair Display',serif; font-style:italic; font-size:clamp(1.5rem,4.6vw,2.5rem); line-height:1.25; max-width:760px; margin:22px auto 18px; color:var(--cream); }
     .philosophy .credit { font-size:0.75rem; letter-spacing:0.2em; color:var(--muted); text-transform:uppercase; }
 
     section.block { padding:54px 18px; max-width:980px; margin:0 auto; }
     .section-title { font-size:clamp(2rem,7vw,3.8rem); color:var(--cream); margin:8px 0 20px; }
 
-    /* NAME-ONLY TEAM CARDS */
-    .team-name-list { display:flex; flex-direction:column; gap:16px; margin:24px 0 34px; }
-    .name-only-card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:20px 22px; display:flex; align-items:center; justify-content:space-between; gap:14px; cursor:pointer; transition:0.2s; }
-    .name-only-card.gold-border { border-color:var(--gold); }
-    .name-only-card:hover { border-color:var(--gold); transform:translateY(-3px); }
-    .name-left { display:flex; align-items:center; gap:16px; }
-    .name-num { font-family:'Anton',sans-serif; font-size:1.6rem; color:var(--gold); min-width:38px; }
-    .name-info h3 { font-family:'Anton',sans-serif; font-size:1.45rem; color:var(--cream); line-height:1.05; }
-    .name-info p { color:var(--muted); font-size:0.85rem; margin-top:4px; }
-    .name-view-tag { background:var(--cream); color:#111; font-weight:700; font-size:0.7rem; letter-spacing:0.1em; padding:8px 14px; border-radius:999px; text-transform:uppercase; white-space:nowrap; }
+    /* ================= NEW SPLIT PROFILE LAYOUT (MATCHING SCREENSHOT) ================= */
+    .origin-grid-top {
+      display: grid;
+      grid-template-columns: 210px 1fr;
+      gap: 18px;
+      align-items: start;
+      margin: 20px 0 26px;
+    }
+    .featured-mini-card {
+      background:#0c1a20; border:2px solid var(--gold); border-radius:18px; overflow:hidden;
+    }
+    .featured-mini-photo { background:#f4f4f4; height:210px; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+    .featured-mini-photo img { width:100%; height:100%; object-fit:cover; object-position:top center; }
+    .featured-mini-info { padding:10px 12px; background:#0c1a20; display:flex; justify-content:space-between; align-items:center; }
+    .featured-mini-info h4 { font-family:'Anton',sans-serif; font-size:1rem; color:#fff; line-height:1; }
+    .featured-mini-info small { display:block; color:var(--gold); font-size:0.58rem; letter-spacing:0.08em; margin-top:3px; }
+    .hash-pill { background:var(--gold); color:#111; font-weight:800; font-size:0.65rem; padding:4px 9px; border-radius:999px; }
 
-    .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:24px 0 32px; }
-    .stat { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:18px 12px; }
-    .stat strong { font-family:'Anton',sans-serif; font-size:2.1rem; color:var(--gold); display:block; }
-    .stat span { font-size:0.7rem; letter-spacing:0.16em; color:var(--muted); text-transform:uppercase; }
+    .origin-right-info h2 {
+      font-family:'Anton',sans-serif;
+      font-size: clamp(1.7rem, 5.2vw, 2.5rem);
+      color: var(--cyan);
+      line-height: 0.98;
+      margin-bottom: 8px;
+    }
+    .origin-right-info p { color: var(--muted); font-size: 0.84rem; margin-bottom: 12px; }
+    .know-more-btn {
+      display:inline-block; background: linear-gradient(90deg, #f59e0b, #f5c542);
+      color:#111; font-weight:800; font-size:0.76rem; padding:9px 16px;
+      border-radius:999px; text-decoration:none; margin-bottom:14px;
+    }
+    .origin-stats-row {
+      display:grid; grid-template-columns:repeat(3,1fr); gap:10px;
+    }
+    .origin-stat-box {
+      background:#0c1a22; border:1px solid var(--border); border-radius:12px; padding:12px 10px;
+    }
+    .origin-stat-box strong { font-family:'Anton',sans-serif; font-size:1.6rem; color:var(--gold); display:block; line-height:1; }
+    .origin-stat-box span { font-size:0.6rem; letter-spacing:0.12em; color:var(--muted); text-transform:uppercase; display:block; margin-top:4px; }
+
+    /* SPLIT: LEFT 9 ROLE CARDS + RIGHT PREVIEW PHOTO CARD */
+    .roles-split-wrap {
+      display:grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 18px;
+      align-items: start;
+    }
+    .role-list-col { display:flex; flex-direction:column; gap:10px; }
+
+    .role-item-card {
+      background:#0b1c26;
+      border:1px solid var(--border);
+      border-radius:14px;
+      padding:14px 16px;
+      display:grid;
+      grid-template-columns:34px 1fr auto;
+      gap:12px;
+      align-items:center;
+      cursor:pointer;
+      transition:0.2s;
+    }
+    .role-item-card:hover, .role-item-card.active-role {
+      border-color:var(--gold);
+      background:#0f2532;
+    }
+    .role-item-num { font-family:'Anton',sans-serif; font-size:1.35rem; color:var(--gold); }
+    .role-item-card h3 { font-family:'Anton',sans-serif; font-size:1.08rem; color:#fff; line-height:1.1; }
+    .role-item-card p { color:var(--muted); font-size:0.72rem; margin-top:3px; line-height:1.25; }
+    .role-item-pill {
+      background:var(--gold); color:#111; font-weight:800; font-size:0.64rem;
+      letter-spacing:0.06em; padding:5px 10px; border-radius:999px;
+      text-transform:uppercase; white-space:nowrap;
+    }
+
+    /* RIGHT FLOATING PREVIEW PHOTO CARD */
+    .preview-photo-col {
+      position: sticky;
+      top: 84px;
+      background:#0b1c26;
+      border:2px solid var(--gold);
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 12px 30px rgba(0,0,0,0.45);
+    }
+    .preview-photo-box {
+      height: 310px;
+      background:#f4f4f4;
+      display:flex; align-items:center; justify-content:center; overflow:hidden;
+    }
+    .preview-photo-box img {
+      width:100%; height:100%; object-fit:cover; object-position:top center; display:block;
+    }
+    .preview-photo-caption {
+      padding:16px;
+      background:#0a1820;
+    }
+    .preview-photo-caption h3 {
+      font-family:'Anton',sans-serif;
+      font-size:1.4rem;
+      color:var(--gold);
+      line-height:1.05;
+    }
+    .preview-photo-caption p {
+      color:var(--cyan);
+      font-size:0.74rem;
+      letter-spacing:0.1em;
+      text-transform:uppercase;
+      margin-top:6px;
+      font-weight:700;
+    }
 
     /* DIRECTORS WITH QUOTES */
     .director-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:22px 0 34px; }
-    .director-box { background:#101c2c; border:1.5px solid var(--gold); border-radius:20px; overflow:hidden; display:flex; flex-direction:column; }
+    .director-box { background:#0c1c24; border:1.5px solid var(--gold); border-radius:20px; overflow:hidden; display:flex; flex-direction:column; }
     .director-img { background:#f4f4f4; height:190px; overflow:hidden; display:flex; align-items:center; justify-content:center; }
     .director-img img { width:100%; height:100%; object-fit:cover; object-position:top center; }
-    .director-body { padding:18px; background:#0e1624; display:flex; flex-direction:column; gap:10px; }
-    .dir-badge { display:inline-block; background:linear-gradient(90deg,var(--gold),#b45309); color:#111; font-size:0.64rem; font-weight:800; letter-spacing:0.1em; padding:6px 12px; border-radius:999px; text-transform:uppercase; }
+    .director-body { padding:18px; background:#0a1820; display:flex; flex-direction:column; gap:10px; }
+    .dir-badge { display:inline-block; background:linear-gradient(90deg,var(--gold),#d97706); color:#111; font-size:0.64rem; font-weight:800; letter-spacing:0.1em; padding:6px 12px; border-radius:999px; text-transform:uppercase; }
     .director-body h3 { font-family:'Anton',sans-serif; font-size:1.45rem; color:var(--cream); }
     .dir-insta { display:inline-block; background:#1e3c72; color:#fff; text-decoration:none; font-size:0.72rem; font-weight:700; padding:6px 12px; border-radius:999px; width:fit-content; }
-    .dir-quote { background:#141e2e; border-left:3px solid var(--gold); border-radius:8px; padding:10px 12px; font-family:'Playfair Display',serif; font-style:italic; font-size:0.82rem; color:#d6d3d1; }
+    .dir-quote { background:#0e222c; border-left:3px solid var(--gold); border-radius:8px; padding:10px 12px; font-family:'Playfair Display',serif; font-style:italic; font-size:0.82rem; color:#d6d3d1; }
 
     /* ANNUAL DAY SIMULATE BOX */
     .simulate-box { background:linear-gradient(120deg,#0b3b36 0%,#13294b 55%,#5c2d08 100%); border:2px solid var(--gold); border-radius:22px; padding:22px 20px; display:grid; grid-template-columns:1.2fr 1fr; gap:18px; align-items:center; margin-bottom:26px; }
@@ -144,72 +239,40 @@
     .event-card-img { height:145px; background:#111; display:grid; place-items:center; overflow:hidden; }
     .event-card-img img { width:100%; height:100%; object-fit:cover; display:block; }
     .event-card-img.placeholder { color:var(--gold); font-family:'Anton',sans-serif; font-size:0.95rem; text-align:center; padding:10px; }
-    .event-card-body { padding:14px; background:#111; flex:1; display:flex; flex-direction:column; gap:6px; }
+    .event-card-body { padding:14px; background:#0b1a20; flex:1; display:flex; flex-direction:column; gap:6px; }
     .event-tag { display:inline-block; font-size:0.62rem; font-weight:800; letter-spacing:0.08em; padding:5px 10px; border-radius:999px; width:fit-content; text-transform:uppercase; }
     .event-tag.gold { background:var(--gold); color:#111; }
     .event-tag.green { background:#10b981; color:#052e16; }
     .event-card-body h3 { font-family:'Anton',sans-serif; font-size:1.15rem; color:var(--cream); line-height:1.1; }
     .event-card-body p { color:var(--muted); font-size:0.78rem; }
 
-    /* ================= CURTAIN REVEAL WITH OPENING CURTAINS ================= */
-    #confettiCanvas {
-      position:fixed; inset:0; width:100%; height:100%;
-      pointer-events:none; z-index:1150;
-    }
-    .blast-flash {
-      position:fixed; inset:0; z-index:1100;
-      background:radial-gradient(circle, rgba(255,215,0,0.55) 0%, rgba(255,120,0,0.15) 45%, transparent 70%);
-      opacity:0; pointer-events:none; transition:opacity 0.15s ease;
-    }
+    /* CURTAIN REVEAL */
+    #confettiCanvas { position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:1150; }
+    .blast-flash { position:fixed; inset:0; z-index:1100; background:radial-gradient(circle, rgba(255,215,0,0.55) 0%, rgba(255,120,0,0.15) 45%, transparent 70%); opacity:0; pointer-events:none; transition:opacity 0.15s ease; }
     .blast-flash.active { opacity:1; }
 
-    .curtain-overlay {
-      position:fixed; inset:0; z-index:1000;
-      background:rgba(6,4,14,0.88);
-      display:grid; place-items:center; padding:18px;
-      opacity:0; pointer-events:none; transition:opacity 0.3s ease;
-    }
+    .curtain-overlay { position:fixed; inset:0; z-index:1000; background:rgba(6,4,14,0.88); display:grid; place-items:center; padding:18px; opacity:0; pointer-events:none; transition:opacity 0.3s ease; }
     .curtain-overlay.open { opacity:1; pointer-events:auto; }
 
-    /* THE CURTAIN CURTAINS THAT OPEN */
-    .curtain-curtain-left, .curtain-curtain-right {
-      position:fixed; top:0; bottom:0; width:52%;
-      background:repeating-linear-gradient(90deg,#6b0f1a 0px,#6b0f1a 26px,#a61b29 26px,#a61b29 52px);
-      border:3px solid var(--gold);
-      transition:transform 1.3s cubic-bezier(.22,1,.36,1);
-      z-index:1050;
-      box-shadow:0 0 40px rgba(0,0,0,0.7);
-    }
+    .curtain-curtain-left, .curtain-curtain-right { position:fixed; top:0; bottom:0; width:52%; background:repeating-linear-gradient(90deg,#6b0f1a 0px,#6b0f1a 26px,#a61b29 26px,#a61b29 52px); border:3px solid var(--gold); transition:transform 1.3s cubic-bezier(.22,1,.36,1); z-index:1050; box-shadow:0 0 40px rgba(0,0,0,0.7); }
     .curtain-curtain-left { left:0; }
     .curtain-curtain-right { right:0; }
     .curtain-overlay.revealed .curtain-curtain-left { transform:translateX(-105%); }
     .curtain-overlay.revealed .curtain-curtain-right { transform:translateX(105%); }
 
-    .aurora-modal-card {
-      position:relative; z-index:1080;
-      width:min(400px, 94vw);
-      background:linear-gradient(180deg, #21133f 0%, #190d33 100%);
-      border:2px solid var(--gold);
-      border-radius:24px;
-      padding:24px 20px 22px;
-      text-align:center;
-      box-shadow:0 0 40px rgba(229,184,75,0.35), 0 20px 50px rgba(0,0,0,0.7);
-      transform:scale(0.86); transition:transform 0.4s ease 0.6s;
-      opacity:0;
-    }
+    .aurora-modal-card { position:relative; z-index:1080; width:min(400px,94vw); background:linear-gradient(180deg,#21133f 0%,#190d33 100%); border:2px solid var(--gold); border-radius:24px; padding:24px 20px 22px; text-align:center; box-shadow:0 0 40px rgba(229,184,75,0.35), 0 20px 50px rgba(0,0,0,0.7); transform:scale(0.86); transition:transform 0.4s ease 0.6s; opacity:0; }
     .curtain-overlay.revealed .aurora-modal-card { transform:scale(1); opacity:1; }
-
     .aurora-candles { font-size:1.5rem; letter-spacing:0.22em; margin-bottom:8px; }
     .aurora-small-label { font-size:0.64rem; letter-spacing:0.2em; color:var(--gold); font-weight:800; text-transform:uppercase; margin-bottom:8px; }
     .aurora-modal-card h2 { font-family:'Anton',sans-serif; font-size:clamp(1.7rem,6.5vw,2.3rem); color:#fff; line-height:1.05; margin-bottom:16px; }
-    .aurora-frame { background:#120a24; border:2px solid var(--gold); border-radius:16px; padding:6px; margin:0 auto 14px; max-width:290px; box-shadow:0 0 24px rgba(229,184,75,0.3); overflow:hidden; }
+    .aurora-frame { background:#120a24; border:2px solid var(--gold); border-radius:16px; padding:6px; margin:0 auto 14px; max-width:290px; overflow:hidden; }
     .aurora-frame img { width:100%; height:auto; border-radius:12px; display:block; }
     .aurora-caption { color:#e5d4ff; font-size:0.78rem; font-weight:700; line-height:1.4; margin-bottom:16px; padding:0 6px; }
     .aurora-btn-row { display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap; }
-    .blast-btn { background:linear-gradient(90deg,#facc15,#f59e0b); color:#111; border:2px solid #fff; border-radius:999px; padding:12px 18px; font-family:'Anton',sans-serif; font-size:0.82rem; cursor:pointer; box-shadow:0 6px 18px rgba(0,0,0,0.35); flex:1; min-width:180px; }
+    .blast-btn { background:linear-gradient(90deg,#facc15,#f59e0b); color:#111; border:2px solid #fff; border-radius:999px; padding:12px 18px; font-family:'Anton',sans-serif; font-size:0.82rem; cursor:pointer; flex:1; min-width:180px; }
     .close-reveal-btn { background:linear-gradient(90deg,#facc15,#eab308); color:#111; border:none; border-radius:999px; padding:12px 18px; font-family:'Anton',sans-serif; font-size:0.82rem; cursor:pointer; flex:1; min-width:120px; }
 
-    .red-panel { background:var(--red); border-radius:24px; padding:32px 22px; margin:30px 0; }
+    .red-panel { background:linear-gradient(90deg,#b91c1c,#d91e18,#db2777); border-radius:24px; padding:32px 22px; margin:30px 0; }
     .red-panel h2 { font-family:'Anton',sans-serif; font-size:clamp(1.9rem,7vw,3.2rem); color:#fff; line-height:0.95; margin:10px 0; }
     .red-panel p { color:#ffe3e0; margin-bottom:18px; }
     .tile-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
@@ -240,35 +303,24 @@
     .feedback-box h2 { font-family:'Anton',sans-serif; font-size:clamp(1.6rem,6vw,2.4rem); color:var(--cream); margin:6px 0 16px; }
     .feedback-form { display:flex; flex-direction:column; gap:12px; }
     .feedback-form label { font-size:0.7rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold); font-weight:700; }
-    .feedback-form input, .feedback-form textarea { width:100%; background:#0b0b0b; border:1px solid var(--border); border-radius:12px; padding:12px; color:var(--text); font-family:'Inter',sans-serif; font-size:0.92rem; outline:none; }
+    .feedback-form input, .feedback-form textarea { width:100%; background:#081316; border:1px solid var(--border); border-radius:12px; padding:12px; color:var(--text); font-family:'Inter',sans-serif; font-size:0.92rem; outline:none; }
     .feedback-form textarea { min-height:100px; resize:vertical; }
     .feedback-submit { margin-top:4px; background:var(--gold); color:#111; border:none; border-radius:999px; padding:13px 20px; font-family:'Anton',sans-serif; font-size:1rem; letter-spacing:0.08em; text-transform:uppercase; cursor:pointer; }
-
-    .modal-overlay { position:fixed; inset:0; z-index:400; background:rgba(0,0,0,0.9); display:grid; place-items:center; padding:20px; opacity:0; pointer-events:none; transition:opacity 0.25s ease; }
-    .modal-overlay.open { opacity:1; pointer-events:auto; }
-    .modal { background:var(--card); border:1px solid var(--gold); border-radius:22px; max-width:420px; width:100%; overflow:hidden; transform:scale(0.9); transition:transform 0.25s ease; }
-    .modal-overlay.open .modal { transform:scale(1); }
-    .modal-photo-wrap { background:#fff; width:100%; aspect-ratio:4/5; display:flex; align-items:center; justify-content:center; overflow:hidden; }
-    .modal-photo-wrap img { width:100%; height:100%; object-fit:contain; display:block; }
-    .modal-info { padding:16px 18px 20px; background:#111; text-align:center; }
-    .modal-info .label { margin-bottom:4px; }
-    .modal-info h3 { font-family:'Anton',sans-serif; font-size:1.5rem; color:var(--cream); margin:4px 0; }
-    .modal-info p { color:var(--muted); font-size:0.82rem; margin-bottom:12px; }
-    .modal-close-btn { background:var(--gold); color:#111; border:none; border-radius:999px; padding:10px 22px; font-family:'Anton',sans-serif; cursor:pointer; }
 
     .reveal { opacity:0; transform:translateY(20px); transition:opacity 0.6s ease, transform 0.6s ease; }
     .reveal.visible { opacity:1; transform:translateY(0); }
     footer { text-align:center; padding:32px 20px; color:var(--muted); font-size:0.75rem; letter-spacing:0.14em; text-transform:uppercase; border-top:1px solid var(--border); }
 
-    @media (max-width:640px) {
-      .section-cards, .director-grid, .event-cards-grid { grid-template-columns:1fr; }
-      .simulate-box { grid-template-columns:1fr; }
-      .hero-top-cards, .hero-bottom-cards { grid-template-columns:1fr 1fr; gap:8px; }
-      .mini-card-text strong { font-size:0.78rem; }
-      .mini-card-text span { font-size:0.64rem; }
-      .name-info h3 { font-size:1.2rem; }
-      .hero-center h1 { font-size:clamp(3rem,16vw,5.2rem); }
-      .hero-meta { font-size:0.8rem; }
+    @media (max-width:760px) {
+      .origin-grid-top { grid-template-columns: 1fr; }
+      .featured-mini-photo { height: 220px; }
+      .roles-split-wrap { grid-template-columns: 1fr; }
+      .preview-photo-col { position: relative; top: 0; order: -1; }
+      .section-cards, .director-grid, .event-cards-grid { grid-template-columns: 1fr; }
+      .simulate-box { grid-template-columns: 1fr; }
+      .hero-top-cards, .hero-bottom-cards { grid-template-columns: 1fr 1fr; gap: 8px; }
+      .mini-card-text strong { font-size: 0.78rem; }
+      .mini-card-text span { font-size: 0.64rem; }
     }
   </style>
 </head>
@@ -316,7 +368,7 @@
     </div>
   </section>
 
-  <!-- HERO (TEXT ENLARGED) -->
+  <!-- HERO -->
   <section class="hero" id="heroSection">
     <div class="top-banner" id="topBanner">
       <div class="banner-left">
@@ -392,46 +444,148 @@
     <div class="credit">— FOUNDED &amp; DIRECTED BY ONLY JOSHUA 77 • CREATOR</div>
   </section>
 
-  <!-- PROFILE -->
+  <!-- ================= NEW ORIGIN / PROFILE SECTION (ARRANGED LIKE SCREENSHOT) ================= -->
   <section class="block" id="profile-section">
-    <div class="label reveal">PART 1 • FOUNDER &amp; TEAM ROLES</div>
+    <div class="label reveal">THE ORIGIN • FOUNDER, CO-FOUNDER &amp; TEAM ROLES</div>
     <h2 class="section-title display reveal">ABOUT JOSHUA &amp; THE CREATORS</h2>
 
-    <div class="stats reveal">
-      <div class="stat"><strong>6</strong><span>Assigned Roles</span></div>
-      <div class="stat"><strong>3</strong><span>Combined Parts</span></div>
-      <div class="stat"><strong>3D</strong><span>Annual Day Dec 30</span></div>
+    <!-- TOP BLOCK: LEFT #01 CARD + RIGHT COLLECTIVE INFO -->
+    <div class="origin-grid-top reveal">
+      <div class="featured-mini-card">
+        <div class="featured-mini-photo">
+          <img src="joshua.jpeg" alt="Only Joshua 77" />
+        </div>
+        <div class="featured-mini-info">
+          <div>
+            <h4>JOSHUA</h4>
+            <small>FOUNDER • DEV &amp; WEB</small>
+          </div>
+          <span class="hash-pill">#01</span>
+        </div>
+      </div>
+
+      <div class="origin-right-info">
+        <h2>REPRESENTING US AS ONE COLLECTIVE.</h2>
+        <p>Founded by Joshua with our school leaders and team—every student owns one dedicated craft so the team ships as one unified studio.</p>
+        <a class="know-more-btn" href="#roles-split">KNOW MORE ABOUT US →</a>
+
+        <div class="origin-stats-row">
+          <div class="origin-stat-box">
+            <strong>9</strong>
+            <span>TEAM &amp; LEADERSHIP</span>
+          </div>
+          <div class="origin-stat-box">
+            <strong>3</strong>
+            <span>CHAPTERS</span>
+          </div>
+          <div class="origin-stat-box">
+            <strong>0D</strong>
+            <span>ANNUAL DAY DEC 30</span>
+          </div>
+        </div>
+      </div>
     </div>
 
-    <div class="team-name-list">
-      <div class="name-only-card gold-border reveal" onclick="openSinglePhoto('joshua.jpeg', 'ONLY JOSHUA 77', 'Founder • Creative Development & Web')">
-        <div class="name-left"><div class="name-num">01</div><div class="name-info"><h3>ONLY JOSHUA 77</h3><p>Founder • Creative Development &amp; Web</p></div></div>
-        <div class="name-view-tag">View Photo</div>
+    <!-- SPLIT ROLES LIST + RIGHT PREVIEW PHOTO -->
+    <div class="roles-split-wrap" id="roles-split">
+      <!-- LEFT: 9 ROLE CARDS -->
+      <div class="role-list-col">
+        <div class="role-item-card active-role" onclick="selectRolePhoto(this, 'nikhil.jpeg', 'Nikhil', 'FOUNDER • UI/UX & BRAND IDENTITY')">
+          <div class="role-item-num">01</div>
+          <div>
+            <h3>UI/UX Design &amp; Brand Direction</h3>
+            <p>Visual hierarchy, layout systems, and brand storytelling.</p>
+          </div>
+          <span class="role-item-pill">Nikhil</span>
+        </div>
+
+        <div class="role-item-card" onclick="selectRolePhoto(this, 'joshua.jpeg', 'Joshua', 'CO-FOUNDER • CREATIVE DEVELOPMENT')">
+          <div class="role-item-num">02</div>
+          <div>
+            <h3>Co-Founder &amp; Creative Development</h3>
+            <p>Responsive architecture, semantic code, and interactive builds.</p>
+          </div>
+          <span class="role-item-pill">Joshua</span>
+        </div>
+
+        <div class="role-item-card" onclick="selectRolePhoto(this, 'logo.jpeg', 'Charan', 'STRATEGY & TEAM OPERATIONS')">
+          <div class="role-item-num">03</div>
+          <div>
+            <h3>Strategy &amp; Team Operations</h3>
+            <p>Team coordination, creative alignment, and vision execution.</p>
+          </div>
+          <span class="role-item-pill">Charan</span>
+        </div>
+
+        <div class="role-item-card" onclick="selectRolePhoto(this, 'madhu.jpeg', 'Madhu', 'MOTION & INTERACTION')">
+          <div class="role-item-num">04</div>
+          <div>
+            <h3>Motion &amp; Interaction</h3>
+            <p>Preloader pacing, hover transitions, and kinetic rhythm.</p>
+          </div>
+          <span class="role-item-pill">Madhu</span>
+        </div>
+
+        <div class="role-item-card" onclick="selectRolePhoto(this, 'fazil.jpeg', 'Fazil', 'MODERN WEB APPS & ARCHITECTURE')">
+          <div class="role-item-num">05</div>
+          <div>
+            <h3>Modern Web Apps</h3>
+            <p>Modular components, state logic, and scalable builds.</p>
+          </div>
+          <span class="role-item-pill">Fazil</span>
+        </div>
+
+        <div class="role-item-card" onclick="selectRolePhoto(this, 'junaid.jpeg', 'Junaid', 'PERFORMANCE & QA')">
+          <div class="role-item-num">06</div>
+          <div>
+            <h3>Performance &amp; QA</h3>
+            <p>Mobile polish, asset checks, and release stability.</p>
+          </div>
+          <span class="role-item-pill">Junaid</span>
+        </div>
+
+        <div class="role-item-card" onclick="selectRolePhoto(this, 'director1.jpeg', 'Adv. Shinto Emmanuel', 'DIRECTOR • ADVOCATE')">
+          <div class="role-item-num">07</div>
+          <div>
+            <h3>Director • Advocate</h3>
+            <p>Institutional leadership, legal wisdom, and educational vision.</p>
+          </div>
+          <span class="role-item-pill">Shinto Sir</span>
+        </div>
+
+        <div class="role-item-card" onclick="selectRolePhoto(this, 'director2.jpeg', 'Adv. Saiju Thomas', 'DIRECTOR • ADVOCATE')">
+          <div class="role-item-num">08</div>
+          <div>
+            <h3>Director • Advocate</h3>
+            <p>Academic governance, student mentorship, and school excellence.</p>
+          </div>
+          <span class="role-item-pill">Saiju Sir</span>
+        </div>
+
+        <div class="role-item-card" onclick="selectRolePhoto(this, 'principal.jpeg', 'Lija Joy', 'PRINCIPAL • ACADEMIC LEADERSHIP')">
+          <div class="role-item-num">09</div>
+          <div>
+            <h3>Principal • Academic Leadership</h3>
+            <p>Campus administration, student guidance, and holistic school growth.</p>
+          </div>
+          <span class="role-item-pill">Principal</span>
+        </div>
       </div>
-      <div class="name-only-card gold-border reveal" onclick="openSinglePhoto('nikhil.jpeg', 'NIKHIL', 'UI/UX Design & Brand Direction')">
-        <div class="name-left"><div class="name-num">02</div><div class="name-info"><h3>NIKHIL</h3><p>UI/UX Design &amp; Brand Direction</p></div></div>
-        <div class="name-view-tag">View Photo</div>
-      </div>
-      <div class="name-only-card reveal" onclick="openSinglePhoto('madhu.jpeg', 'MADHU', 'Motion & Interaction')">
-        <div class="name-left"><div class="name-num">03</div><div class="name-info"><h3>MADHU</h3><p>Motion &amp; Interaction</p></div></div>
-        <div class="name-view-tag">View Photo</div>
-      </div>
-      <div class="name-only-card reveal" onclick="openSinglePhoto('fazil.jpeg', 'FAZIL', 'Modern Web Apps')">
-        <div class="name-left"><div class="name-num">04</div><div class="name-info"><h3>FAZIL</h3><p>Modern Web Apps</p></div></div>
-        <div class="name-view-tag">View Photo</div>
-      </div>
-      <div class="name-only-card reveal" onclick="openSinglePhoto('junaid.jpeg', 'JUNAID', 'Performance & QA')">
-        <div class="name-left"><div class="name-num">05</div><div class="name-info"><h3>JUNAID</h3><p>Performance &amp; QA</p></div></div>
-        <div class="name-view-tag">View Photo</div>
-      </div>
-      <div class="name-only-card reveal" onclick="openSinglePhoto('yogeswar.jpeg', 'YOGESWAR', 'Copywriting & Research')">
-        <div class="name-left"><div class="name-num">06</div><div class="name-info"><h3>YOGESWAR</h3><p>Copywriting &amp; Research</p></div></div>
-        <div class="name-view-tag">View Photo</div>
+
+      <!-- RIGHT: PREVIEW PHOTO CARD -->
+      <div class="preview-photo-col">
+        <div class="preview-photo-box">
+          <img id="previewPhotoImg" src="nikhil.jpeg" alt="Nikhil" />
+        </div>
+        <div class="preview-photo-caption">
+          <h3 id="previewPhotoName">Nikhil</h3>
+          <p id="previewPhotoRole">FOUNDER • UI/UX &amp; BRAND IDENTITY</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- DIRECTORS -->
+  <!-- DIRECTORS WITH QUOTES -->
   <section class="block" id="directors-section">
     <div class="label reveal">LEADERSHIP • ADVOCATES</div>
     <h2 class="section-title display reveal">DIRECTORS &amp; MANAGEMENT</h2>
@@ -601,7 +755,7 @@
   <canvas id="confettiCanvas"></canvas>
   <div class="blast-flash" id="blastFlash"></div>
 
-  <!-- CURTAIN REVEAL OVERLAY WITH REAL OPENING CURTAINS -->
+  <!-- CURTAIN REVEAL OVERLAY -->
   <div class="curtain-overlay" id="curtainOverlay">
     <div class="curtain-curtain-left"></div>
     <div class="curtain-curtain-right"></div>
@@ -622,19 +776,6 @@
     </div>
   </div>
 
-  <!-- SINGLE PHOTO MODAL -->
-  <div class="modal-overlay" id="photoModal">
-    <div class="modal">
-      <div class="modal-photo-wrap" id="modalPhotoWrap"></div>
-      <div class="modal-info">
-        <div class="label">TEAM MEMBER PHOTO</div>
-        <h3 id="modalName">Name</h3>
-        <p id="modalRoleDesc">Role description</p>
-        <button class="modal-close-btn" id="modalCloseBtn">CLOSE</button>
-      </div>
-    </div>
-  </div>
-
   <script>
     window.addEventListener('load', () => setTimeout(() => document.getElementById('preloader').classList.add('hide'), 2200));
     setTimeout(() => { const p = document.getElementById('preloader'); if (p && !p.classList.contains('hide')) p.classList.add('hide'); }, 2600);
@@ -644,24 +785,16 @@
     }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-    function openSinglePhoto(src, name, role) {
-      const wrap = document.getElementById('modalPhotoWrap');
-      wrap.innerHTML = '';
-      const img = document.createElement('img');
-      img.src = src;
-      img.alt = name;
-      wrap.appendChild(img);
-      document.getElementById('modalName').textContent = name;
-      document.getElementById('modalRoleDesc').textContent = role;
-      document.getElementById('photoModal').classList.add('open');
+    // SWITCH RIGHT-SIDE PREVIEW PHOTO WHEN CLICKING ROLE CARD
+    function selectRolePhoto(cardEl, imgSrc, name, roleText) {
+      document.querySelectorAll('.role-item-card').forEach(c => c.classList.remove('active-role'));
+      cardEl.classList.add('active-role');
+      document.getElementById('previewPhotoImg').src = imgSrc;
+      document.getElementById('previewPhotoName').textContent = name;
+      document.getElementById('previewPhotoRole').textContent = roleText;
     }
-    function closeSinglePhoto() {
-      document.getElementById('modalPhotoWrap').innerHTML = '';
-      document.getElementById('photoModal').classList.remove('open');
-    }
-    document.getElementById('modalCloseBtn').addEventListener('click', closeSinglePhoto);
-    document.getElementById('photoModal').addEventListener('click', e => { if (e.target.id === 'photoModal') closeSinglePhoto(); });
 
+    // COUNTDOWN TO 4:00 PM
     const targetDate = new Date("2026-12-30T16:00:00+05:30").getTime();
     const cdDays = document.getElementById("cdDays");
     const cdHours = document.getElementById("cdHours");
@@ -678,92 +811,68 @@
     updateCountdown();
     setInterval(updateCountdown, 1000);
 
-    // CONFETTI / SPRAYS / GOLDEN FLAMES
+    // CONFETTI / SPRAYS
     const canvas = document.getElementById('confettiCanvas');
     const ctx = canvas.getContext('2d');
     let particles = [];
     let animId = null;
 
-    function resizeCanvas() {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
-    }
+    function resizeCanvas() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
     window.addEventListener('resize', resizeCanvas);
     resizeCanvas();
 
     const COLORS = ['#FFD700', '#FFA500', '#FF4500', '#FF1493', '#00FFFF', '#7FFF00', '#FFFFFF', '#ADFF2F'];
 
     function spawnBlast() {
-      const w = canvas.width;
-      const h = canvas.height;
+      const w = canvas.width, h = canvas.height;
       const origins = [
         { x: w * 0.08, y: h * 0.75, angle: -Math.PI / 3 },
         { x: w * 0.92, y: h * 0.75, angle: -2 * Math.PI / 3 },
         { x: w * 0.5, y: h * 0.5, angle: null }
       ];
-
       origins.forEach(org => {
         for (let i = 0; i < 45; i++) {
           const isFlame = Math.random() < 0.35;
           const spread = org.angle === null ? Math.random() * Math.PI * 2 : org.angle + (Math.random() - 0.5) * 1.2;
           const speed = 4 + Math.random() * 9;
           particles.push({
-            x: org.x,
-            y: org.y,
+            x: org.x, y: org.y,
             vx: Math.cos(spread) * speed,
             vy: Math.sin(spread) * speed - (org.angle === null ? 0 : 2),
             size: isFlame ? 4 + Math.random() * 5 : 5 + Math.random() * 6,
             color: isFlame ? (Math.random() < 0.5 ? '#FFD700' : '#FF7A00') : COLORS[Math.floor(Math.random() * COLORS.length)],
-            alpha: 1,
-            decay: 0.008 + Math.random() * 0.012,
+            alpha: 1, decay: 0.008 + Math.random() * 0.012,
             gravity: isFlame ? -0.04 : 0.14,
-            rot: Math.random() * 360,
-            rotSpeed: (Math.random() - 0.5) * 12,
+            rot: Math.random() * 360, rotSpeed: (Math.random() - 0.5) * 12,
             shape: isFlame ? 'flame' : (Math.random() < 0.5 ? 'rect' : 'circle')
           });
         }
       });
-
       if (!animId) animateParticles();
     }
 
     function animateParticles() {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
-
       for (let i = particles.length - 1; i >= 0; i--) {
         const p = particles[i];
-        p.x += p.vx;
-        p.y += p.vy;
-        p.vy += p.gravity;
-        p.vx *= 0.985;
-        p.vy *= 0.985;
-        p.rot += p.rotSpeed;
-        p.alpha -= p.decay;
-
+        p.x += p.vx; p.y += p.vy; p.vy += p.gravity;
+        p.vx *= 0.985; p.vy *= 0.985; p.rot += p.rotSpeed; p.alpha -= p.decay;
         if (p.alpha <= 0) { particles.splice(i, 1); continue; }
-
         ctx.save();
         ctx.globalAlpha = Math.max(p.alpha, 0);
         ctx.translate(p.x, p.y);
         ctx.rotate(p.rot * Math.PI / 180);
         ctx.fillStyle = p.color;
-
         if (p.shape === 'flame') {
-          ctx.shadowColor = p.color;
-          ctx.shadowBlur = 12;
-          ctx.beginPath();
-          ctx.arc(0, 0, p.size * 0.7, 0, Math.PI * 2);
-          ctx.fill();
+          ctx.shadowColor = p.color; ctx.shadowBlur = 12;
+          ctx.beginPath(); ctx.arc(0, 0, p.size * 0.7, 0, Math.PI * 2); ctx.fill();
         } else if (p.shape === 'rect') {
           ctx.fillRect(-p.size / 2, -p.size, p.size, p.size * 2);
         } else {
-          ctx.beginPath();
-          ctx.arc(0, 0, p.size / 2, 0, Math.PI * 2);
-          ctx.fill();
+          ctx.beginPath(); ctx.arc(0, 0, p.size / 2, 0, Math.PI * 2); ctx.fill();
         }
         ctx.restore();
       }
-
       if (particles.length > 0) animId = requestAnimationFrame(animateParticles);
       else { animId = null; ctx.clearRect(0, 0, canvas.width, canvas.height); }
     }
@@ -776,16 +885,11 @@
       setTimeout(spawnBlast, 250);
     }
 
-    // CURTAIN OPEN WITH ANIMATION
     const curtainOverlay = document.getElementById('curtainOverlay');
     function openCurtainWithBlast() {
       curtainOverlay.classList.remove('revealed');
       curtainOverlay.classList.add('open');
-      // Open curtains after a short moment, then blast sprays
-      setTimeout(() => {
-        curtainOverlay.classList.add('revealed');
-        blastGoldenSprays();
-      }, 350);
+      setTimeout(() => { curtainOverlay.classList.add('revealed'); blastGoldenSprays(); }, 350);
     }
     function closeCurtain() {
       curtainOverlay.classList.remove('revealed');
@@ -799,7 +903,7 @@
       const message = document.getElementById('fbMessage').value.trim();
       const subject = encodeURIComponent(`Feedback from ${name} (Ravichandra Excellence Website)`);
       const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nFeedback:\n${message}`);
-      window.location.href = `mailto:jesusthekingjoshua77@gmail.com?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:jesusthekingjoshua77@gmail.com?subject=${subject}&body=${message}`;
     });
   </script>
 </body>
