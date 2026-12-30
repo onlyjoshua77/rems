@@ -11,7 +11,7 @@
     :root {
       --bg:#0a0a0a; --card:#141414; --cream:#f3ead8; --gold:#e5b84b;
       --red:#d91e18; --text:#f5f5f5; --muted:#9b9b9b; --border:#2a2a2a;
-      --pink:#d63384; --navy:#0f1c3f;
+      --pink:#d63384; --navy:#0f1c3f; --teal:#0f766e; --amber:#b45309;
     }
     * { box-sizing:border-box; margin:0; padding:0; -webkit-tap-highlight-color:transparent; }
     html { scroll-behavior:smooth; }
@@ -55,9 +55,9 @@
     .section-card p { font-size:0.74rem; color:var(--muted); }
     .section-card .arrow { margin-top:8px; font-size:0.68rem; letter-spacing:0.14em; color:var(--gold); font-weight:700; }
 
-    /* GRADIENT PEACH HERO */
+    /* HERO */
     .hero { background:linear-gradient(155deg,#fbf3e4 0%,#f7e2c6 48%,#e8edf9 100%); color:var(--navy); min-height:88vh; padding:16px 16px 20px; position:relative; overflow:hidden; display:flex; flex-direction:column; justify-content:space-between; }
-    .top-banner { max-width:860px; margin:0 auto 10px; width:100%; background:linear-gradient(90deg,#f2994a 0%,#f2c94c 45%,#2f80ed 100%); color:#111; border-radius:14px; padding:10px 14px; display:flex; align-items:center; justify-content:space-between; gap:10px; box-shadow:0 8px 22px rgba(0,0,0,0.18); border:1px solid rgba(255,255,255,0.6); }
+    .top-banner { max-width:860px; margin:0 auto 10px; width:100%; background:linear-gradient(90deg,#d97706 0%,#e5b84b 50%,#1e3c72 100%); color:#111; border-radius:14px; padding:10px 14px; display:flex; align-items:center; justify-content:space-between; gap:10px; box-shadow:0 8px 22px rgba(0,0,0,0.18); border:1px solid rgba(255,255,255,0.6); }
     .top-banner.hidden { display:none; }
     .banner-left { font-size:0.72rem; line-height:1.35; }
     .banner-left strong { display:block; font-size:0.78rem; font-weight:800; }
@@ -80,7 +80,7 @@
 
     .hero-bottom { display:flex; flex-direction:column; gap:10px; margin-bottom:12px; }
     .hero-bottom-cards { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-    .gradient-bar { background:linear-gradient(90deg,#1d4ed8 0%,#7c3aed 50%,#db2777 100%); color:#fff; border-radius:10px; padding:9px 14px; display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; font-size:0.68rem; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; }
+    .gradient-bar { background:linear-gradient(90deg,#0f766e 0%,#1e3c72 50%,#b45309 100%); color:#fff; border-radius:10px; padding:9px 14px; display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; font-size:0.68rem; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; }
     .gradient-bar a { color:#fff; text-decoration:none; }
 
     .hero-foot-row { border-top:1px solid rgba(0,0,0,0.14); padding-top:12px; display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; font-size:0.66rem; font-weight:800; letter-spacing:0.1em; color:#111; text-transform:uppercase; }
@@ -94,42 +94,149 @@
     section.block { padding:54px 18px; max-width:980px; margin:0 auto; }
     .section-title { font-size:clamp(2rem,7vw,3.8rem); color:var(--cream); margin:8px 0 20px; }
 
-    /* NAME-ONLY TEAM CARDS (PHOTO OPENS IN MODAL ON CLICK) */
+    /* NAME-ONLY TEAM CARDS */
     .team-name-list { display:flex; flex-direction:column; gap:16px; margin:24px 0 34px; }
-    .name-only-card {
-      background:var(--card);
-      border:1px solid var(--border);
-      border-radius:18px;
-      padding:20px 22px;
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:14px;
-      cursor:pointer;
-      transition:transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-    }
+    .name-only-card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:20px 22px; display:flex; align-items:center; justify-content:space-between; gap:14px; cursor:pointer; transition:0.2s; }
     .name-only-card.gold-border { border-color:var(--gold); }
-    .name-only-card:hover, .name-only-card:active {
-      border-color:var(--gold);
-      transform:translateY(-3px);
-      box-shadow:0 12px 28px rgba(229,184,75,0.16);
-    }
+    .name-only-card:hover { border-color:var(--gold); transform:translateY(-3px); }
     .name-left { display:flex; align-items:center; gap:16px; }
     .name-num { font-family:'Anton',sans-serif; font-size:1.6rem; color:var(--gold); min-width:38px; }
     .name-info h3 { font-family:'Anton',sans-serif; font-size:1.45rem; color:var(--cream); line-height:1.05; }
     .name-info p { color:var(--muted); font-size:0.85rem; margin-top:4px; }
-    .name-view-tag {
-      background:var(--cream); color:#111;
-      font-weight:700; font-size:0.7rem;
-      letter-spacing:0.1em; padding:8px 14px;
-      border-radius:999px; text-transform:uppercase;
-      white-space:nowrap;
-    }
+    .name-view-tag { background:var(--cream); color:#111; font-weight:700; font-size:0.7rem; letter-spacing:0.1em; padding:8px 14px; border-radius:999px; text-transform:uppercase; white-space:nowrap; }
 
     .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:24px 0 32px; }
     .stat { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:18px 12px; }
     .stat strong { font-family:'Anton',sans-serif; font-size:2.1rem; color:var(--gold); display:block; }
     .stat span { font-size:0.7rem; letter-spacing:0.16em; color:var(--muted); text-transform:uppercase; }
+
+    /* DIRECTORS WITH QUOTES (DIFFERENT COLORS FROM SCREENSHOT) */
+    .director-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:22px 0 34px; }
+    .director-box {
+      background:#101c2c; border:1.5px solid var(--gold); border-radius:20px;
+      overflow:hidden; display:flex; flex-direction:column;
+    }
+    .director-img { background:#f4f4f4; height:190px; overflow:hidden; display:flex; align-items:center; justify-content:center; }
+    .director-img img { width:100%; height:100%; object-fit:cover; object-position:top center; }
+    .director-body { padding:18px; background:#0e1624; display:flex; flex-direction:column; gap:10px; }
+    .dir-badge {
+      display:inline-block; background:linear-gradient(90deg,var(--gold),#b45309);
+      color:#111; font-size:0.64rem; font-weight:800; letter-spacing:0.1em;
+      padding:6px 12px; border-radius:999px; text-transform:uppercase;
+    }
+    .director-body h3 { font-family:'Anton',sans-serif; font-size:1.45rem; color:var(--cream); }
+    .dir-insta {
+      display:inline-block; background:#1e3c72; color:#fff; text-decoration:none;
+      font-size:0.72rem; font-weight:700; padding:6px 12px; border-radius:999px; width:fit-content;
+    }
+    .dir-quote {
+      background:#141e2e; border-left:3px solid var(--gold); border-radius:8px;
+      padding:10px 12px; font-family:'Playfair Display',serif; font-style:italic;
+      font-size:0.82rem; color:#d6d3d1;
+    }
+
+    /* ANNUAL DAY SIMULATE BOX (DIFFERENT COLORS: TEAL-NAVY-AMBER) */
+    .simulate-box {
+      background:linear-gradient(120deg,#0b3b36 0%,#13294b 55%,#5c2d08 100%);
+      border:2px solid var(--gold);
+      border-radius:22px;
+      padding:22px 20px;
+      display:grid; grid-template-columns:1.2fr 1fr;
+      gap:18px; align-items:center;
+      margin-bottom:26px;
+    }
+    .sim-badge {
+      display:inline-block; background:var(--gold); color:#111;
+      font-size:0.66rem; font-weight:800; padding:6px 12px; border-radius:999px;
+      letter-spacing:0.1em; text-transform:uppercase; margin-bottom:10px;
+    }
+    .simulate-box h2 { font-family:'Anton',sans-serif; font-size:clamp(1.8rem,6vw,2.6rem); color:#fff; line-height:0.95; }
+    .simulate-box p { color:#e2e8f0; font-size:0.82rem; margin:8px 0 14px; }
+    .sim-btn {
+      background:linear-gradient(90deg,var(--gold),#f59e0b);
+      color:#111; border:none; border-radius:999px;
+      padding:11px 18px; font-family:'Anton',sans-serif; font-size:0.85rem;
+      letter-spacing:0.06em; cursor:pointer;
+    }
+    .sim-clock {
+      display:grid; grid-template-columns:repeat(4,1fr); gap:8px;
+    }
+    .sim-cd {
+      background:var(--gold); color:#111; border-radius:12px; padding:12px 4px; text-align:center;
+    }
+    .sim-cd strong { font-family:'Anton',sans-serif; font-size:1.7rem; display:block; line-height:1; }
+    .sim-cd span { font-size:0.6rem; font-weight:800; letter-spacing:0.12em; }
+
+    /* CURTAIN REVEAL BOX (DIFFERENT COLORS: GREEN-TEAL) */
+    .curtain-ready-box {
+      background:linear-gradient(120deg,#064e3b 0%,#0f766e 55%,#1e3c72 100%);
+      border:2px solid var(--gold); border-radius:22px;
+      padding:26px 20px; text-align:center; margin-bottom:26px;
+    }
+    .curtain-ready-box h2 { font-family:'Anton',sans-serif; font-size:clamp(1.8rem,6.5vw,3rem); color:#fff; line-height:0.95; }
+    .curtain-ready-box p { color:#d1fae5; font-size:0.85rem; margin:10px 0 18px; }
+    .open-curtain-btn {
+      background:linear-gradient(90deg,#facc15,#f59e0b);
+      color:#111; border:2px solid #fff; border-radius:999px;
+      padding:14px 28px; font-family:'Anton',sans-serif; font-size:1rem;
+      letter-spacing:0.06em; cursor:pointer;
+      box-shadow:0 8px 22px rgba(0,0,0,0.35);
+    }
+
+    /* EVENT CARDS GRID (DIFFERENT COLORS) */
+    .event-cards-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:18px; }
+    .event-card {
+      background:var(--card); border:1px solid var(--border); border-radius:18px;
+      overflow:hidden; display:flex; flex-direction:column;
+    }
+    .event-card-img { height:145px; background:#111; display:grid; place-items:center; overflow:hidden; }
+    .event-card-img img { width:100%; height:100%; object-fit:cover; display:block; }
+    .event-card-img.placeholder { color:var(--gold); font-family:'Anton',sans-serif; font-size:0.95rem; text-align:center; padding:10px; }
+    .event-card-body { padding:14px; background:#111; flex:1; display:flex; flex-direction:column; gap:6px; }
+    .event-tag {
+      display:inline-block; font-size:0.62rem; font-weight:800; letter-spacing:0.08em;
+      padding:5px 10px; border-radius:999px; width:fit-content; text-transform:uppercase;
+    }
+    .event-tag.gold { background:var(--gold); color:#111; }
+    .event-tag.green { background:#10b981; color:#052e16; }
+    .event-card-body h3 { font-family:'Anton',sans-serif; font-size:1.15rem; color:var(--cream); line-height:1.1; }
+    .event-card-body p { color:var(--muted); font-size:0.78rem; }
+
+    /* CURTAIN OVERLAY MODAL */
+    .curtain-overlay {
+      position:fixed; inset:0; z-index:900;
+      background:rgba(0,0,0,0.85);
+      display:grid; place-items:center; padding:22px;
+      opacity:0; pointer-events:none; transition:opacity 0.35s ease;
+    }
+    .curtain-overlay.open { opacity:1; pointer-events:auto; }
+    .curtain-stage {
+      position:relative; width:min(360px, 88vw); height:min(420px, 72vh);
+      border-radius:20px; border:4px solid var(--gold);
+      overflow:hidden; display:grid; place-items:center;
+      background:radial-gradient(circle at 50% 40%, #2b1806, #0b0b0b);
+      box-shadow:0 0 40px rgba(229,184,75,0.4);
+    }
+    .curtain-left, .curtain-right {
+      position:absolute; top:0; bottom:0; width:50%;
+      background:repeating-linear-gradient(90deg, #7f1d1d 0px, #7f1d1d 22px, #b91c1c 22px, #b91c1c 44px);
+      transition:transform 1.4s cubic-bezier(.22,1,.36,1);
+      z-index:3;
+    }
+    .curtain-left { left:0; border-right:2px solid var(--gold); }
+    .curtain-right { right:0; border-left:2px solid var(--gold); }
+    .curtain-overlay.revealed .curtain-left { transform:translateX(-102%); }
+    .curtain-overlay.revealed .curtain-right { transform:translateX(102%); }
+    .curtain-center-text {
+      position:relative; z-index:2; text-align:center; padding:16px; color:var(--cream);
+    }
+    .curtain-center-text h2 { font-family:'Anton',sans-serif; font-size:2rem; color:var(--gold); }
+    .curtain-center-text p { font-size:0.8rem; margin-top:6px; color:#fde68a; }
+    .curtain-close-btn {
+      position:absolute; bottom:14px; left:50%; transform:translateX(-50%);
+      z-index:5; background:var(--gold); color:#111; border:none;
+      border-radius:999px; padding:9px 20px; font-family:'Anton',sans-serif; cursor:pointer;
+    }
 
     .red-panel { background:var(--red); border-radius:24px; padding:32px 22px; margin:30px 0; }
     .red-panel h2 { font-family:'Anton',sans-serif; font-size:clamp(1.9rem,7vw,3.2rem); color:#fff; line-height:0.95; margin:10px 0; }
@@ -159,8 +266,8 @@
     .contact-box { background:var(--card); border:1px solid var(--gold); border-radius:20px; padding:24px; text-align:center; margin-top:22px; }
     .contact-links { display:flex; flex-direction:column; gap:10px; margin-top:16px; }
     .contact-btn { display:flex; align-items:center; justify-content:center; gap:10px; text-decoration:none; font-family:'Anton',sans-serif; font-size:1rem; letter-spacing:0.06em; padding:13px 16px; border-radius:14px; }
-    .contact-btn.insta { background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); color:#fff; }
-    .contact-btn.school { background:linear-gradient(45deg,#1e3c72,#2a5298); color:#fff; border:1px solid var(--gold); }
+    .contact-btn.insta { background:linear-gradient(45deg,#b45309,#d91e18,#d63384); color:#fff; }
+    .contact-btn.school { background:linear-gradient(45deg,#0f766e,#1e3c72); color:#fff; border:1px solid var(--gold); }
     .contact-btn.whatsapp { background:#25D366; color:#062b14; }
     .contact-btn.email { background:var(--cream); color:#111; }
 
@@ -172,7 +279,6 @@
     .feedback-form textarea { min-height:100px; resize:vertical; }
     .feedback-submit { margin-top:4px; background:var(--gold); color:#111; border:none; border-radius:999px; padding:13px 20px; font-family:'Anton',sans-serif; font-size:1rem; letter-spacing:0.08em; text-transform:uppercase; cursor:pointer; }
 
-    /* SINGLE PHOTO MODAL */
     .modal-overlay { position:fixed; inset:0; z-index:400; background:rgba(0,0,0,0.9); display:grid; place-items:center; padding:20px; opacity:0; pointer-events:none; transition:opacity 0.25s ease; }
     .modal-overlay.open { opacity:1; pointer-events:auto; }
     .modal { background:var(--card); border:1px solid var(--gold); border-radius:22px; max-width:420px; width:100%; overflow:hidden; transform:scale(0.9); transition:transform 0.25s ease; }
@@ -190,7 +296,8 @@
     footer { text-align:center; padding:32px 20px; color:var(--muted); font-size:0.75rem; letter-spacing:0.14em; text-transform:uppercase; border-top:1px solid var(--border); }
 
     @media (max-width:640px) {
-      .section-cards { grid-template-columns:1fr; }
+      .section-cards, .director-grid, .event-cards-grid { grid-template-columns:1fr; }
+      .simulate-box { grid-template-columns:1fr; }
       .hero-top-cards, .hero-bottom-cards { grid-template-columns:1fr 1fr; gap:8px; }
       .mini-card-text strong { font-size:0.68rem; }
       .mini-card-text span { font-size:0.56rem; }
@@ -318,7 +425,7 @@
     <div class="credit">— FOUNDED &amp; DIRECTED BY ONLY JOSHUA 77 • CREATOR</div>
   </section>
 
-  <!-- PROFILE: NAMES ONLY — CLICK TO OPEN ONLY THAT SINGLE PHOTO -->
+  <!-- PROFILE: NAME-ONLY CARDS -->
   <section class="block" id="profile-section">
     <div class="label reveal">PART 1 • FOUNDER &amp; TEAM ROLES</div>
     <h2 class="section-title display reveal">ABOUT JOSHUA &amp; THE CREATORS</h2>
@@ -331,74 +438,150 @@
 
     <div class="team-name-list">
       <div class="name-only-card gold-border reveal" onclick="openSinglePhoto('joshua.jpeg', 'ONLY JOSHUA 77', 'Founder • Creative Development & Web')">
-        <div class="name-left">
-          <div class="name-num">01</div>
-          <div class="name-info">
-            <h3>ONLY JOSHUA 77</h3>
-            <p>Founder • Creative Development &amp; Web</p>
-          </div>
-        </div>
+        <div class="name-left"><div class="name-num">01</div><div class="name-info"><h3>ONLY JOSHUA 77</h3><p>Founder • Creative Development &amp; Web</p></div></div>
         <div class="name-view-tag">View Photo</div>
       </div>
-
       <div class="name-only-card gold-border reveal" onclick="openSinglePhoto('nikhil.jpeg', 'NIKHIL', 'UI/UX Design & Brand Direction')">
-        <div class="name-left">
-          <div class="name-num">02</div>
-          <div class="name-info">
-            <h3>NIKHIL</h3>
-            <p>UI/UX Design &amp; Brand Direction</p>
-          </div>
-        </div>
+        <div class="name-left"><div class="name-num">02</div><div class="name-info"><h3>NIKHIL</h3><p>UI/UX Design &amp; Brand Direction</p></div></div>
         <div class="name-view-tag">View Photo</div>
       </div>
-
       <div class="name-only-card reveal" onclick="openSinglePhoto('madhu.jpeg', 'MADHU', 'Motion & Interaction')">
-        <div class="name-left">
-          <div class="name-num">03</div>
-          <div class="name-info">
-            <h3>MADHU</h3>
-            <p>Motion &amp; Interaction — preloader pacing &amp; transitions</p>
-          </div>
-        </div>
+        <div class="name-left"><div class="name-num">03</div><div class="name-info"><h3>MADHU</h3><p>Motion &amp; Interaction</p></div></div>
         <div class="name-view-tag">View Photo</div>
       </div>
-
       <div class="name-only-card reveal" onclick="openSinglePhoto('fazil.jpeg', 'FAZIL', 'Modern Web Apps')">
-        <div class="name-left">
-          <div class="name-num">04</div>
-          <div class="name-info">
-            <h3>FAZIL</h3>
-            <p>Modern Web Apps — components &amp; scalable builds</p>
-          </div>
-        </div>
+        <div class="name-left"><div class="name-num">04</div><div class="name-info"><h3>FAZIL</h3><p>Modern Web Apps</p></div></div>
         <div class="name-view-tag">View Photo</div>
       </div>
-
       <div class="name-only-card reveal" onclick="openSinglePhoto('junaid.jpeg', 'JUNAID', 'Performance & QA')">
-        <div class="name-left">
-          <div class="name-num">05</div>
-          <div class="name-info">
-            <h3>JUNAID</h3>
-            <p>Performance &amp; QA — polish &amp; release stability</p>
-          </div>
-        </div>
+        <div class="name-left"><div class="name-num">05</div><div class="name-info"><h3>JUNAID</h3><p>Performance &amp; QA</p></div></div>
         <div class="name-view-tag">View Photo</div>
       </div>
-
       <div class="name-only-card reveal" onclick="openSinglePhoto('yogeswar.jpeg', 'YOGESWAR', 'Copywriting & Research')">
-        <div class="name-left">
-          <div class="name-num">06</div>
-          <div class="name-info">
-            <h3>YOGESWAR</h3>
-            <p>Copywriting &amp; Research — quotes &amp; narratives</p>
-          </div>
-        </div>
+        <div class="name-left"><div class="name-num">06</div><div class="name-info"><h3>YOGESWAR</h3><p>Copywriting &amp; Research</p></div></div>
         <div class="name-view-tag">View Photo</div>
       </div>
     </div>
   </section>
 
+  <!-- DIRECTORS WITH QUOTES (DIFFERENT COLORS) -->
+  <section class="block" id="directors-section">
+    <div class="label reveal">LEADERSHIP • ADVOCATES</div>
+    <h2 class="section-title display reveal">DIRECTORS &amp; MANAGEMENT</h2>
+
+    <div class="director-grid">
+      <div class="director-box reveal">
+        <div class="director-img"><img src="director1.jpeg" alt="Adv. Shinto Emmanuel" /></div>
+        <div class="director-body">
+          <span class="dir-badge">Director • Advocate • Sri Ravichandra CBSE School</span>
+          <h3>ADV. SHINTO EMMANUEL</h3>
+          <a class="dir-insta" href="https://instagram.com/adv_shinto_emmanuel" target="_blank">Instagram: @adv_shinto_emmanuel ↗</a>
+          <div class="dir-quote">“True education stands on justice, discipline, and character—when a school nurtures both sharp minds and principled hearts, every child rises with dignity.”</div>
+          <div class="dir-quote">“As an advocate and educator, I believe knowledge is the strongest voice a young person can ever carry into the world.”</div>
+        </div>
+      </div>
+
+      <div class="director-box reveal">
+        <div class="director-img"><img src="director2.jpeg" alt="Adv. Saiju Thomas" /></div>
+        <div class="director-body">
+          <span class="dir-badge">Director • Advocate • Sri Ravichandra CBSE School</span>
+          <h3>ADV. SAIJU THOMAS</h3>
+          <a class="dir-insta" href="https://instagram.com/saijuthomas9" target="_blank">Instagram: @saijuthomas9 ↗</a>
+          <div class="dir-quote">“Discipline and compassion walk hand in hand—when students respect truth and work with integrity, excellence becomes a lifelong habit.”</div>
+          <div class="dir-quote">“Guided by the spirit of advocacy and service, we shape learners who think clearly, speak courageously, and uplift their community.”</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANNUAL DAY PROGRAM + SIMULATE + CURTAIN + EVENT CARDS -->
   <section class="block" id="events">
+    <div class="label reveal">SCHOOL EVENTS • UPCOMING SIDE</div>
+    <h2 class="section-title display reveal">ANNUAL DAY &amp; ARCHIVE</h2>
+
+    <!-- SIMULATE BOX (TEAL-NAVY-AMBER) -->
+    <div class="simulate-box reveal">
+      <div>
+        <span class="sim-badge">★ ANNUAL DAY COUNTDOWN • 30 DEC 2026 • 4:00 PM</span>
+        <h2>ANNUAL DAY PROGRAM</h2>
+        <p>Live countdown to December 30, 2026 at 4:00 PM (Evening). When completed, the celebration banner unlocks automatically—or test it now:</p>
+        <button class="sim-btn" onclick="simulateCurtain()">🎬 SIMULATE 4:00 PM COMPLETION &amp; CURTAIN</button>
+      </div>
+      <div class="sim-clock">
+        <div class="sim-cd"><strong id="cdDays">00</strong><span>DAYS</span></div>
+        <div class="sim-cd"><strong id="cdHours">00</strong><span>HOURS</span></div>
+        <div class="sim-cd"><strong id="cdMins">00</strong><span>MINS</span></div>
+        <div class="sim-cd"><strong id="cdSecs">00</strong><span>SECS</span></div>
+      </div>
+    </div>
+
+    <!-- CURTAIN READY BOX (GREEN-TEAL-NAVY) -->
+    <div class="curtain-ready-box reveal">
+      <h2>ANNUAL DAY TIME COMPLETED • AURORA 2026</h2>
+      <p>Press the golden Aurora button below to pull back the curtain and reveal the Aurora 2026 logo!</p>
+      <button class="open-curtain-btn" onclick="openCurtain()">AURORA 2026 — OPEN CURTAIN</button>
+    </div>
+
+    <!-- EVENT CARDS GRID -->
+    <div class="event-cards-grid">
+      <div class="event-card reveal">
+        <div class="event-card-img"><img src="aurora.jpeg" alt="Aurora 2026" /></div>
+        <div class="event-card-body">
+          <span class="event-tag gold">★ Annual Day • 30 Dec 2026 • 4:00 PM</span>
+          <h3>Aurora 2026 – Annual Day Program</h3>
+          <p>“An eye of symphony and talent—celebrating stage artistry, music, and student excellence.”</p>
+        </div>
+      </div>
+
+      <div class="event-card reveal">
+        <div class="event-card-img placeholder">WORLD OZONE DAY<br>16 SEPTEMBER</div>
+        <div class="event-card-body">
+          <span class="event-tag green">✓ 16 SEPTEMBER</span>
+          <h3>World Ozone Day</h3>
+          <p>“Save Ozone Layer, Save Life — a healthier ozone layer means a safer planet.”</p>
+        </div>
+      </div>
+
+      <div class="event-card reveal">
+        <div class="event-card-img placeholder">PARENT-TEACHER<br>MEETING</div>
+        <div class="event-card-body">
+          <span class="event-tag green">✓ 28/11/2026</span>
+          <h3>Parent-Teacher Meeting</h3>
+          <p>“Together for a brighter future — discussing progress, sharing concerns, and planning learning.”</p>
+        </div>
+      </div>
+
+      <div class="event-card reveal">
+        <div class="event-card-img placeholder">FARMERS DAY<br>GALIVEEDU</div>
+        <div class="event-card-body">
+          <span class="event-tag green">✓ COMPLETED</span>
+          <h3>Farmers Day</h3>
+          <p>“If you ate today, thank a farmer.”</p>
+        </div>
+      </div>
+
+      <div class="event-card reveal">
+        <div class="event-card-img placeholder">WORLD AIDS DAY<br>DECEMBER 1</div>
+        <div class="event-card-body">
+          <span class="event-tag green">✓ COMPLETED</span>
+          <h3>World AIDS Day</h3>
+          <p>“Awareness saves lives; compassion builds a stronger tomorrow.”</p>
+        </div>
+      </div>
+
+      <div class="event-card reveal">
+        <div class="event-card-img placeholder">NATIONAL<br>MATHEMATICS DAY</div>
+        <div class="event-card-body">
+          <span class="event-tag green">✓ COMPLETED</span>
+          <h3>Mathematics Day</h3>
+          <p>“Pure mathematics is, in its way, the poetry of logical ideas.”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PART 2 SHOWCASE -->
+  <section class="block">
     <div class="label red-label reveal">PART 2 • UI/UX &amp; MOTION SHOWCASE</div>
     <div class="red-panel reveal">
       <div class="label" style="color:#fff;">FIGMA × AI DESIGN SYSTEM</div>
@@ -420,29 +603,6 @@
         <div class="step s3">03 SYSTEMIZE</div>
         <div class="step s4">04 LAUNCH</div>
         <div class="process-center">MY<br />PROCESS</div>
-      </div>
-    </div>
-
-    <div style="margin-top:48px;">
-      <div class="label reveal">SCHOOL EVENTS • UPCOMING SIDE</div>
-      <h2 class="section-title display reveal">ANNUAL DAY &amp; ARCHIVE</h2>
-
-      <div class="name-only-card gold-border reveal" style="cursor:default; background:#0e1733;">
-        <div class="name-left" style="display:block;">
-          <span style="display:inline-block; background:#2a334a; color:var(--gold); padding:6px 12px; border-radius:999px; font-size:0.68rem; font-weight:700;">★ UPCOMING SCHOOL FUNCTION • 30 DEC 2026 • 4:00 PM</span>
-          <h3 style="margin-top:8px; font-family:'Anton',sans-serif; font-size:1.45rem; color:var(--cream);">Annual Day Program — "Aurora 2026"</h3>
-          <p style="color:var(--muted); font-size:0.85rem; margin-top:4px;">“An eve of symphony and talent — a grand celebration of music, dance, drama, and shining achievements.”</p>
-        </div>
-      </div>
-
-      <div class="countdown-panel reveal">
-        <div class="label">LIVE COUNTDOWN • AURORA 2026 (4:00 PM)</div>
-        <div class="countdown-grid">
-          <div class="cd-box"><strong id="cdDays">00</strong><span>DAYS</span></div>
-          <div class="cd-box"><strong id="cdHours">00</strong><span>HOURS</span></div>
-          <div class="cd-box"><strong id="cdMins">00</strong><span>MINS</span></div>
-          <div class="cd-box"><strong id="cdSecs">00</strong><span>SECS</span></div>
-        </div>
       </div>
     </div>
   </section>
@@ -478,6 +638,19 @@
 
   <footer>© 2026 RAVICHANDRA EXCELLENCE • JPX STUDIO • GALIVEEDU</footer>
 
+  <!-- CURTAIN OVERLAY -->
+  <div class="curtain-overlay" id="curtainOverlay">
+    <div class="curtain-stage">
+      <div class="curtain-left"></div>
+      <div class="curtain-right"></div>
+      <div class="curtain-center-text">
+        <h2>AURORA 2026</h2>
+        <p>AN EVE OF SYMPHONY AND TALENT</p>
+      </div>
+      <button class="curtain-close-btn" onclick="closeCurtain()">CLOSE</button>
+    </div>
+  </div>
+
   <!-- SINGLE PHOTO MODAL -->
   <div class="modal-overlay" id="photoModal">
     <div class="modal">
@@ -500,10 +673,9 @@
     }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-    // OPEN ONLY ONE SINGLE PHOTO AT A TIME
     function openSinglePhoto(src, name, role) {
       const wrap = document.getElementById('modalPhotoWrap');
-      wrap.innerHTML = ''; // clear any previous photo
+      wrap.innerHTML = '';
       const img = document.createElement('img');
       img.src = src;
       img.alt = name;
@@ -512,17 +684,14 @@
       document.getElementById('modalRoleDesc').textContent = role;
       document.getElementById('photoModal').classList.add('open');
     }
-
     function closeSinglePhoto() {
       document.getElementById('modalPhotoWrap').innerHTML = '';
       document.getElementById('photoModal').classList.remove('open');
     }
-
     document.getElementById('modalCloseBtn').addEventListener('click', closeSinglePhoto);
-    document.getElementById('photoModal').addEventListener('click', e => {
-      if (e.target.id === 'photoModal') closeSinglePhoto();
-    });
+    document.getElementById('photoModal').addEventListener('click', e => { if (e.target.id === 'photoModal') closeSinglePhoto(); });
 
+    // COUNTDOWN TO 4:00 PM
     const targetDate = new Date("2026-12-30T16:00:00+05:30").getTime();
     const cdDays = document.getElementById("cdDays");
     const cdHours = document.getElementById("cdHours");
@@ -538,6 +707,25 @@
     }
     updateCountdown();
     setInterval(updateCountdown, 1000);
+
+    // CURTAIN SIMULATE + OPEN
+    const curtainOverlay = document.getElementById('curtainOverlay');
+    function simulateCurtain() {
+      curtainOverlay.classList.add('open');
+      setTimeout(() => {
+        curtainOverlay.classList.add('revealed');
+      }, 500);
+    }
+    function openCurtain() {
+      curtainOverlay.classList.add('open');
+      setTimeout(() => {
+        curtainOverlay.classList.add('revealed');
+      }, 400);
+    }
+    function closeCurtain() {
+      curtainOverlay.classList.remove('revealed');
+      setTimeout(() => curtainOverlay.classList.remove('open'), 300);
+    }
 
     document.getElementById('feedbackForm').addEventListener('submit', function (e) {
       e.preventDefault();
