@@ -76,13 +76,13 @@
     section.block { padding:64px 20px; max-width:980px; margin:0 auto; }
     .section-title { font-size:clamp(2.2rem,7vw,4.2rem); color:var(--cream); margin:10px 0 22px; }
 
-    /* LEFT TEXT / RIGHT PHOTO CARD (REDUCED PHOTO HEIGHT) */
+    /* LEFT TEXT / RIGHT PHOTO CARD — REDUCED PHOTO HEIGHT */
     .person-row {
       background:var(--card);
       border:1px solid var(--border);
       border-radius:22px;
       overflow:hidden;
-      margin-bottom:22px;
+      margin-bottom:20px;
       display:grid;
       grid-template-columns:1fr 1fr;
       align-items:stretch;
@@ -96,22 +96,22 @@
       box-shadow:0 18px 36px rgba(229,184,75,0.18);
     }
     .person-text {
-      padding:20px 18px;
+      padding:18px 16px;
       background:#111;
       display:flex;
       flex-direction:column;
       justify-content:center;
     }
-    .person-text .num { font-family:'Anton',sans-serif; font-size:1.4rem; color:var(--gold); margin-bottom:6px; }
-    .person-text h3 { font-family:'Anton',sans-serif; font-size:1.45rem; color:var(--cream); line-height:1.05; margin-bottom:6px; }
-    .person-text p { color:var(--muted); font-size:0.82rem; }
-    .person-pill-row { margin-top:12px; }
-    .pill { display:inline-block; background:var(--cream); color:#111; font-weight:700; font-size:0.7rem; letter-spacing:0.1em; padding:6px 13px; border-radius:999px; text-transform:uppercase; }
+    .person-text .num { font-family:'Anton',sans-serif; font-size:1.35rem; color:var(--gold); margin-bottom:4px; }
+    .person-text h3 { font-family:'Anton',sans-serif; font-size:1.35rem; color:var(--cream); line-height:1.05; margin-bottom:6px; }
+    .person-text p { color:var(--muted); font-size:0.8rem; }
+    .person-pill-row { margin-top:10px; }
+    .pill { display:inline-block; background:var(--cream); color:#111; font-weight:700; font-size:0.68rem; letter-spacing:0.1em; padding:6px 12px; border-radius:999px; text-transform:uppercase; }
 
     .person-photo {
       background:#fff;
-      height:190px;           /* REDUCED HEIGHT */
-      max-height:190px;
+      height:165px;           /* REDUCED HEIGHT */
+      max-height:165px;
       display:flex;
       align-items:center;
       justify-content:center;
@@ -126,14 +126,14 @@
       display:block;
     }
     .photo-placeholder {
-      width:100%; height:190px;
+      width:100%; height:165px;
       background:linear-gradient(180deg,#f5f5f5,#e2e2e2);
       display:grid; place-items:center; color:#666;
-      font-family:'Anton',sans-serif; font-size:1rem;
+      font-family:'Anton',sans-serif; font-size:0.95rem;
       letter-spacing:0.1em; text-align:center; padding:12px;
     }
 
-    .spaced-members { display:flex; flex-direction:column; gap:28px; margin-top:30px; }
+    .spaced-members { display:flex; flex-direction:column; gap:24px; margin-top:26px; }
 
     .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:28px 0 36px; }
     .stat { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px 14px; }
@@ -144,7 +144,7 @@
     .red-panel h2 { font-family:'Anton',sans-serif; font-size:clamp(2rem,7vw,3.4rem); color:#fff; line-height:0.95; margin:12px 0; }
     .red-panel p { color:#ffe3e0; margin-bottom:22px; }
     .tile-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-    .tile { background:#260707; color:#fff; border-radius:14px; padding:20px 16px; min-height:120px; display:flex; flex-direction:column; justify-content:center; }
+    .tile { background:#260707; color:#fff; border-radius:14px; padding:20px 16px; min-height:110px; display:flex; flex-direction:column; justify-content:center; }
     .tile h4 { font-family:'Anton',sans-serif; font-size:1.35rem; margin-bottom:4px; }
     .tile small { color:#e5b8b5; }
 
@@ -201,10 +201,10 @@
 
     @media (max-width:640px) {
       .section-cards { grid-template-columns:1fr; }
-      .person-text { padding:14px 12px; }
-      .person-text h3 { font-size:1.2rem; }
-      .person-photo { height:170px; max-height:170px; }
-      .photo-placeholder { height:170px; }
+      .person-text { padding:12px 10px; }
+      .person-text h3 { font-size:1.1rem; }
+      .person-photo { height:150px; max-height:150px; }
+      .photo-placeholder { height:150px; }
     }
   </style>
 </head>
@@ -327,7 +327,7 @@
       <div class="stat"><strong>3D</strong><span>Annual Day Dec 30</span></div>
     </div>
 
-    <!-- 03–06 WITH SPACE & REDUCED PHOTO HEIGHT -->
+    <!-- 03–06 -->
     <div class="spaced-members">
       <div class="person-row reveal" onclick="openPhoto('madhu.jpeg', '03. MADHU', 'Motion & Interaction')">
         <div class="person-text">
@@ -413,7 +413,7 @@
       <div class="person-row gold-border reveal" style="display:block; background:#0e1733;">
         <div class="person-text" style="background:#0e1733;">
           <span class="pill" style="background:#2a334a; color:var(--gold); margin-bottom:10px;">★ UPCOMING SCHOOL FUNCTION • 30 DEC 2026 • 4:00 PM</span>
-          <h3 style="margin-top:8px; font-size:1.6rem;">Annual Day Program — "Aurora 2026"</h3>
+          <h3 style="margin-top:8px; font-size:1.5rem;">Annual Day Program — "Aurora 2026"</h3>
           <p>“An eve of symphony and talent — a grand celebration of music, dance, drama, and shining achievements.”</p>
         </div>
       </div>
