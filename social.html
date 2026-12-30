@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Social Media & Chat — Ravichandra Excellence</title>
+  <title>Social Media & AI Assistant — Ravichandra Excellence</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -15,54 +15,19 @@
     .display { font-family:'Anton',sans-serif; text-transform:uppercase; line-height:0.95; }
     .label { font-size:0.78rem; letter-spacing:0.22em; text-transform:uppercase; color:var(--gold); }
 
-    /* NOTIFICATION BELL + TOAST */
-    .top-notify-bar {
-      position:fixed; top:74px; right:14px; z-index:150;
-      display:flex; flex-direction:column; align-items:flex-end; gap:8px;
-    }
-    .bell-btn {
-      width:46px; height:46px; border-radius:50%;
-      background:var(--gold); color:#111;
-      border:none; display:grid; place-items:center;
-      font-size:1.2rem; cursor:pointer;
-      box-shadow:0 8px 20px rgba(0,0,0,0.45);
-      position:relative;
-      animation:bellPulse 2.2s infinite;
-    }
+    /* NOTIFICATIONS */
+    .top-notify-bar { position:fixed; top:74px; right:14px; z-index:150; }
+    .bell-btn { width:46px; height:46px; border-radius:50%; background:var(--gold); color:#111; border:none; display:grid; place-items:center; font-size:1.2rem; cursor:pointer; box-shadow:0 8px 20px rgba(0,0,0,0.45); position:relative; animation:bellPulse 2.2s infinite; }
     @keyframes bellPulse { 0%,100%{transform:scale(1);} 50%{transform:scale(1.08);} }
-    .bell-badge {
-      position:absolute; top:-4px; right:-4px;
-      background:var(--red); color:#fff;
-      font-size:0.65rem; font-weight:700;
-      min-width:20px; height:20px; border-radius:999px;
-      display:grid; place-items:center; padding:0 5px;
-    }
-    .notify-popup {
-      position:fixed; top:76px; right:14px; z-index:160;
-      background:#141414; border:1px solid var(--gold);
-      border-radius:14px; padding:14px 16px;
-      max-width:300px; display:none;
-      box-shadow:0 14px 32px rgba(0,0,0,0.55);
-    }
+    .bell-badge { position:absolute; top:-4px; right:-4px; background:var(--red); color:#fff; font-size:0.65rem; font-weight:700; min-width:20px; height:20px; border-radius:999px; display:grid; place-items:center; padding:0 5px; }
+    .notify-popup { position:fixed; top:76px; right:14px; z-index:160; background:#141414; border:1px solid var(--gold); border-radius:14px; padding:14px 16px; max-width:300px; display:none; box-shadow:0 14px 32px rgba(0,0,0,0.55); }
     .notify-popup.show { display:block; }
     .notify-popup h4 { font-family:'Anton',sans-serif; color:var(--gold); font-size:0.95rem; margin-bottom:6px; }
-    .notify-popup p { color:var(--cream); font-size:0.82rem; }
-
-    .toast {
-      position:fixed; bottom:20px; left:50%; transform:translateX(-50%) translateY(80px);
-      background:var(--gold); color:#111;
-      padding:12px 18px; border-radius:999px;
-      font-weight:700; font-size:0.85rem;
-      z-index:200; opacity:0; transition:0.3s;
-      box-shadow:0 10px 26px rgba(0,0,0,0.45);
-    }
+    .notify-popup p { color:var(--cream); font-size:0.8rem; margin-bottom:4px; }
+    .toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%) translateY(80px); background:var(--gold); color:#111; padding:12px 18px; border-radius:999px; font-weight:700; font-size:0.85rem; z-index:200; opacity:0; transition:0.3s; }
     .toast.show { opacity:1; transform:translateX(-50%) translateY(0); }
 
-    header {
-      position:sticky; top:0; z-index:100; background:rgba(10,10,10,0.94);
-      backdrop-filter:blur(10px); border-bottom:1px solid var(--border);
-      padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap;
-    }
+    header { position:sticky; top:0; z-index:100; background:rgba(10,10,10,0.94); backdrop-filter:blur(10px); border-bottom:1px solid var(--border); padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; }
     .brand { display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--text); }
     .brand-badge { width:46px; height:46px; border-radius:50%; border:2px solid var(--gold); display:grid; place-items:center; background:#fff; overflow:hidden; animation:badgeSpin 8s linear infinite; }
     .brand-badge img { width:100%; height:100%; object-fit:contain; }
@@ -81,46 +46,51 @@
     section.block { padding:54px 20px; max-width:900px; margin:0 auto; }
     .section-title { font-size:clamp(2rem,7vw,3.4rem); color:var(--cream); margin:8px 0 20px; }
 
-    /* AI ASSISTANT */
-    .chat-assistant { background:var(--card); border:1px solid var(--gold); border-radius:22px; padding:24px 20px; margin-bottom:30px; box-shadow:0 16px 36px rgba(229,184,75,0.12); }
-    .chat-header { display:flex; align-items:center; gap:12px; margin-bottom:14px; }
-    .chat-avatar { width:44px; height:44px; border-radius:50%; background:var(--gold); color:#111; display:grid; place-items:center; font-family:'Anton',sans-serif; }
-    .chat-header h3 { font-family:'Anton',sans-serif; font-size:1.35rem; color:var(--cream); }
+    /* AI ASSISTANT CHATBOT */
+    .chat-assistant { background:#111; border:1px solid var(--gold); border-radius:24px; overflow:hidden; margin-bottom:30px; box-shadow:0 18px 40px rgba(0,0,0,0.5); }
+    .chat-header { display:flex; align-items:center; gap:12px; padding:16px 18px; background:#1a1a1a; border-bottom:1px solid var(--border); }
+    .chat-avatar { width:48px; height:48px; border-radius:50%; background:linear-gradient(135deg,var(--gold),var(--red)); color:#111; display:grid; place-items:center; font-size:1.4rem; flex-shrink:0; box-shadow:0 0 18px rgba(229,184,75,0.45); animation:botPulse 2s infinite; }
+    @keyframes botPulse { 0%,100%{transform:scale(1);} 50%{transform:scale(1.08);} }
+    .chat-header h3 { font-family:'Anton',sans-serif; font-size:1.3rem; color:var(--cream); }
     .chat-header small { display:block; color:var(--gold); font-size:0.68rem; letter-spacing:0.14em; text-transform:uppercase; }
-    .chat-messages { background:#0b0b0b; border:1px solid var(--border); border-radius:14px; padding:14px; max-height:220px; overflow-y:auto; display:flex; flex-direction:column; gap:10px; margin-bottom:12px; }
-    .chat-bubble { padding:10px 12px; border-radius:12px; font-size:0.86rem; max-width:90%; line-height:1.45; }
-    .chat-bubble.bot { background:#1c1c1c; color:var(--cream); align-self:flex-start; border:1px solid var(--border); }
-    .chat-bubble.user { background:var(--gold); color:#111; align-self:flex-end; font-weight:600; }
-    .chat-quick-btns { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px; }
-    .quick-btn { background:#1a1a1a; border:1px solid var(--border); color:var(--cream); font-size:0.72rem; padding:8px 12px; border-radius:999px; cursor:pointer; }
-    .quick-btn:hover { border-color:var(--gold); }
-    .chat-input-row { display:flex; gap:8px; }
+
+    .chat-messages { background:#0b0b0b; padding:16px; min-height:260px; max-height:360px; overflow-y:auto; display:flex; flex-direction:column; gap:12px; }
+    .chat-row { display:flex; align-items:flex-start; gap:8px; max-width:92%; }
+    .chat-row.user { align-self:flex-end; flex-direction:row-reverse; }
+    .chat-icon { width:30px; height:30px; border-radius:50%; display:grid; place-items:center; font-size:0.9rem; flex-shrink:0; }
+    .chat-row.bot .chat-icon { background:var(--gold); color:#111; }
+    .chat-row.user .chat-icon { background:var(--cream); color:#111; }
+    .chat-bubble { padding:11px 14px; border-radius:14px; font-size:0.88rem; line-height:1.5; }
+    .chat-bubble.bot { background:#1c1c1c; color:var(--cream); border:1px solid var(--border); border-top-left-radius:4px; }
+    .chat-bubble.user { background:var(--gold); color:#111; font-weight:600; border-top-right-radius:4px; }
+
+    .typing-dots { display:inline-flex; gap:4px; padding:4px 0; }
+    .typing-dots span { width:7px; height:7px; border-radius:50%; background:var(--gold); animation:typing 1.2s infinite; }
+    .typing-dots span:nth-child(2){animation-delay:0.2s;}
+    .typing-dots span:nth-child(3){animation-delay:0.4s;}
+    @keyframes typing { 0%,60%,100%{transform:translateY(0); opacity:0.4;} 30%{transform:translateY(-6px); opacity:1;} }
+
+    .chat-quick-btns { display:flex; gap:8px; flex-wrap:wrap; padding:12px 16px; background:#111; border-top:1px solid var(--border); }
+    .quick-btn { background:#1a1a1a; border:1px solid var(--border); color:var(--cream); font-size:0.72rem; padding:8px 12px; border-radius:999px; cursor:pointer; transition:0.2s; }
+    .quick-btn:hover { border-color:var(--gold); background:#2a240f; }
+
+    .chat-input-row { display:flex; gap:8px; padding:12px 16px; background:#161616; border-top:1px solid var(--border); }
     .chat-input-row input { flex:1; background:#0b0b0b; border:1px solid var(--border); border-radius:999px; padding:12px 16px; color:var(--text); outline:none; font-size:0.9rem; }
     .chat-input-row input:focus { border-color:var(--gold); }
-    .chat-input-row button { background:var(--gold); color:#111; border:none; border-radius:999px; padding:12px 18px; font-family:'Anton',sans-serif; font-size:0.9rem; cursor:pointer; }
+    .chat-input-row button { background:var(--gold); color:#111; border:none; border-radius:999px; padding:12px 20px; font-family:'Anton',sans-serif; font-size:0.9rem; cursor:pointer; }
 
-    /* WHATSAPP-STYLE LIVE CHAT BOX (ALL USERS) */
-    .wa-chat-box {
-      background:#111b21; border:1px solid var(--gold); border-radius:22px;
-      overflow:hidden; margin-top:24px; box-shadow:0 18px 38px rgba(0,0,0,0.45);
-    }
-    .wa-header {
-      background:#202c33; padding:14px 16px; display:flex; align-items:center;
-      gap:12px; border-bottom:1px solid #2a3942;
-    }
+    /* WHATSAPP-STYLE CHAT */
+    .wa-chat-box { background:#111b21; border:1px solid var(--gold); border-radius:22px; overflow:hidden; margin-top:24px; box-shadow:0 18px 38px rgba(0,0,0,0.45); }
+    .wa-header { background:#202c33; padding:14px 16px; display:flex; align-items:center; gap:12px; border-bottom:1px solid #2a3942; }
     .wa-avatar { width:42px; height:42px; border-radius:50%; background:#25D366; color:#062b14; display:grid; place-items:center; font-family:'Anton',sans-serif; }
     .wa-header h3 { font-family:'Anton',sans-serif; font-size:1.15rem; color:#e9edef; }
     .wa-header small { display:block; color:#8696a0; font-size:0.68rem; letter-spacing:0.08em; }
-    .wa-screen {
-      background:#0b141a; padding:16px; min-height:220px; max-height:320px;
-      overflow-y:auto; display:flex; flex-direction:column; gap:10px;
-    }
+    .wa-screen { background:#0b141a; padding:16px; min-height:200px; max-height:300px; overflow-y:auto; display:flex; flex-direction:column; gap:10px; }
     .wa-msg { max-width:85%; padding:10px 12px; border-radius:12px; font-size:0.88rem; line-height:1.4; word-wrap:break-word; }
     .wa-msg.bot { background:#202c33; color:#e9edef; align-self:flex-start; }
     .wa-msg.user { background:#005c4b; color:#e9edef; align-self:flex-end; }
     .wa-msg img { max-width:220px; border-radius:10px; display:block; margin-top:6px; }
     .wa-msg .wa-meta { font-size:0.64rem; color:#8696a0; margin-top:4px; text-align:right; }
-
     .wa-input-area { background:#202c33; padding:12px; display:flex; flex-direction:column; gap:10px; }
     .wa-preview-row { display:none; align-items:center; gap:10px; background:#111b21; padding:8px; border-radius:10px; }
     .wa-preview-row.show { display:flex; }
@@ -136,7 +106,7 @@
     .wa-action-row .send-wa { background:#25D366; color:#062b14; }
     .wa-action-row .send-em { background:var(--gold); color:#111; }
 
-    /* ACCOUNT CARDS */
+    /* ACCOUNTS */
     .account-chat-card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:22px 18px; margin-bottom:16px; transition:transform 0.25s, border-color 0.25s; }
     .account-chat-card:hover, .account-chat-card:active { border-color:var(--gold); transform:translateY(-4px); }
     .account-top { display:flex; align-items:center; gap:12px; margin-bottom:12px; }
@@ -156,22 +126,13 @@
 </head>
 <body>
 
-  <!-- NOTIFICATION BELL -->
   <div class="top-notify-bar">
-    <button class="bell-btn" id="bellBtn">
-      🔔
-      <span class="bell-badge" id="bellBadge">3</span>
-    </button>
+    <button class="bell-btn" id="bellBtn">🔔<span class="bell-badge" id="bellBadge">3</span></button>
   </div>
-
-  <!-- NOTIFICATION POPUP -->
   <div class="notify-popup" id="notifyPopup">
     <h4>🔔 NOTIFICATIONS</h4>
-    <p id="notifyText">New message received from Ravichandra Assistant.</p>
-    <p style="margin-top:8px; color:#9b9b9b; font-size:0.74rem;" id="notifyList"></p>
+    <div id="notifyList"></div>
   </div>
-
-  <!-- TOAST -->
   <div class="toast" id="toast">✅ Message sent</div>
 
   <header>
@@ -191,37 +152,58 @@
 
   <section class="hero">
     <h1>SOCIAL MEDIA</h1>
-    <p>AI ASSISTANT • WHATSAPP CHAT • PHOTOS • NOTIFICATIONS</p>
+    <p>SMART AI CHATBOT • WHATSAPP CHAT • PHOTOS • NOTIFICATIONS</p>
   </section>
 
   <section class="block">
-    <div class="label">AI NAVIGATION ASSISTANT</div>
-    <h2 class="section-title display">ASK &amp; NAVIGATE</h2>
+    <div class="label">SMART AI ASSISTANT</div>
+    <h2 class="section-title display">CHAT WITH RAVI AI</h2>
 
+    <!-- AI CHATBOT CHARACTER -->
     <div class="chat-assistant">
       <div class="chat-header">
-        <div class="chat-avatar">AI</div>
+        <div class="chat-avatar">🤖</div>
         <div>
-          <h3>RAVICHANDRA ASSISTANT</h3>
-          <small>ONLINE • NAVIGATES EVERY PAGE</small>
+          <h3>RAVI AI — PORTFOLIO ASSISTANT</h3>
+          <small>ONLINE • KNOWS EVERY DETAIL OF THIS WEBSITE</small>
         </div>
       </div>
+
       <div class="chat-messages" id="chatMessages">
-        <div class="chat-bubble bot">Hello! 👋 Ask me about Our Profile, Directors, School Details, Aurora 2026, or Social Accounts.</div>
+        <div class="chat-row bot">
+          <div class="chat-icon">🤖</div>
+          <div class="chat-bubble bot">
+            Hi! 👋 I'm <b>Ravi AI</b> — your portfolio assistant.<br>
+            I know everything about <b>Ravichandra Excellence</b>:<br>
+            • Our Profile &amp; Founder Only Joshua 77<br>
+            • Directors: Sinto Emmanuel, Saiju Thomas, Principal Lija Joy<br>
+            • School: Sri Ravichandra School &amp; Jr College (CBSE), Galiveedu, Annamayya District<br>
+            • Aurora 2026 event &amp; 4:00 PM countdown<br>
+            • Team Roles, Social Links, Feedback<br>
+            Ask me anything!
+          </div>
+        </div>
       </div>
+
       <div class="chat-quick-btns">
-        <button class="quick-btn" data-q="profile">👤 Our Profile</button>
+        <button class="quick-btn" data-q="profile">👤 Profile</button>
         <button class="quick-btn" data-q="directors">🎓 Directors</button>
         <button class="quick-btn" data-q="school">🏫 School</button>
+        <button class="quick-btn" data-q="address">📍 Address</button>
         <button class="quick-btn" data-q="aurora">✨ Aurora 2026</button>
+        <button class="quick-btn" data-q="countdown">⏳ Countdown</button>
+        <button class="quick-btn" data-q="team">👥 Team Roles</button>
+        <button class="quick-btn" data-q="social">📱 Social Links</button>
+        <button class="quick-btn" data-q="feedback">📝 Feedback</button>
       </div>
+
       <div class="chat-input-row">
-        <input type="text" id="chatInput" placeholder="Ask me where to go..." />
+        <input type="text" id="chatInput" placeholder="Ask anything about school, team, event..." />
         <button id="chatSend">SEND</button>
       </div>
     </div>
 
-    <!-- WHATSAPP-STYLE CHAT BOX FOR ALL USERS -->
+    <!-- WHATSAPP CHAT -->
     <div class="label">USER CHAT • ALL USERS CAN SEND PHOTOS &amp; TEXT</div>
     <h2 class="section-title display">WHATSAPP CHAT</h2>
 
@@ -235,7 +217,7 @@
       </div>
 
       <div class="wa-screen" id="waScreen">
-        <div class="wa-msg bot">Hello! 👋 Anyone can type a message or attach a photo here. Your message will appear in the chat with a notification. Tap SEND ON WHATSAPP to continue with us directly.</div>
+        <div class="wa-msg bot">Hello! 👋 Anyone can type a message or attach a photo here. Your message will appear in the chat with a notification.</div>
       </div>
 
       <div class="wa-input-area">
@@ -244,14 +226,12 @@
           <span>Photo ready to attach</span>
           <button id="waRemoveImg">REMOVE</button>
         </div>
-
         <div class="wa-row">
           <label class="wa-attach-btn" for="waFileInput">📎</label>
           <input type="file" id="waFileInput" accept="image/*" style="display:none;" />
           <input type="text" id="waTextInput" placeholder="Type your message..." />
           <button class="wa-send-btn" id="waAddBtn">➤</button>
         </div>
-
         <div class="wa-action-row">
           <button class="send-wa" id="waSendWhatsApp">💬 SEND ON WHATSAPP</button>
           <button class="send-em" id="waSendEmail">✉️ SEND BY EMAIL</button>
@@ -259,7 +239,7 @@
       </div>
     </div>
 
-    <!-- ACCOUNT CARDS -->
+    <!-- ACCOUNTS -->
     <div class="label" style="margin-top:34px;">DIRECT ACCOUNTS</div>
     <h2 class="section-title display">OUR ACCOUNTS</h2>
 
@@ -297,16 +277,15 @@
   <footer>© 2026 RAVICHANDRA EXCELLENCE • JPX STUDIO • GALIVEEDU</footer>
 
   <script>
-    // ---------- NOTIFICATION SYSTEM ----------
+    // NOTIFICATIONS
     let unread = 3;
     const bellBadge = document.getElementById('bellBadge');
     const bellBtn = document.getElementById('bellBtn');
     const notifyPopup = document.getElementById('notifyPopup');
-    const notifyText = document.getElementById('notifyText');
     const notifyList = document.getElementById('notifyList');
     const toast = document.getElementById('toast');
     const notifications = [
-      'New message from Ravichandra Assistant',
+      'Ravi AI is online and ready',
       'Aurora 2026 countdown is live',
       'School page has new photos'
     ];
@@ -314,93 +293,129 @@
     function refreshNotifications() {
       bellBadge.textContent = unread;
       bellBadge.style.display = unread > 0 ? 'grid' : 'none';
-      notifyList.innerHTML = notifications.map(n => `• ${n}`).join('<br>');
+      notifyList.innerHTML = notifications.map(n => `<p>• ${n}</p>`).join('');
     }
-
     function pushNotification(text) {
       notifications.unshift(text);
       if (notifications.length > 5) notifications.pop();
       unread++;
       refreshNotifications();
-      notifyText.textContent = text;
       notifyPopup.classList.add('show');
-      showToast('🔔 New notification: ' + text);
+      showToast('🔔 ' + text);
     }
-
     function showToast(msg) {
       toast.textContent = msg;
       toast.classList.add('show');
       setTimeout(() => toast.classList.remove('show'), 2600);
     }
-
     bellBtn.addEventListener('click', () => {
       notifyPopup.classList.toggle('show');
       unread = 0;
       refreshNotifications();
     });
-
     document.addEventListener('click', e => {
-      if (!notifyPopup.contains(e.target) && !bellBtn.contains(e.target)) {
-        notifyPopup.classList.remove('show');
-      }
+      if (!notifyPopup.contains(e.target) && !bellBtn.contains(e.target)) notifyPopup.classList.remove('show');
     });
-
     refreshNotifications();
 
-    // ---------- AI ASSISTANT ----------
+    // SMART AI CHATBOT (CHARACTER: RAVI AI)
     const chatMessages = document.getElementById('chatMessages');
     const chatInput = document.getElementById('chatInput');
     const chatSend = document.getElementById('chatSend');
 
-    function addBubble(text, who) {
-      const b = document.createElement('div');
-      b.className = `chat-bubble ${who}`;
-      b.textContent = text;
-      chatMessages.appendChild(b);
+    function addBotBubble(html) {
+      const row = document.createElement('div');
+      row.className = 'chat-row bot';
+      row.innerHTML = `<div class="chat-icon">🤖</div><div class="chat-bubble bot">${html}</div>`;
+      chatMessages.appendChild(row);
       chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function addUserBubble(text) {
+      const row = document.createElement('div');
+      row.className = 'chat-row user';
+      row.innerHTML = `<div class="chat-icon">👤</div><div class="chat-bubble user">${text}</div>`;
+      chatMessages.appendChild(row);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function addTyping() {
+      const row = document.createElement('div');
+      row.className = 'chat-row bot';
+      row.id = 'typingRow';
+      row.innerHTML = `<div class="chat-icon">🤖</div><div class="chat-bubble bot"><div class="typing-dots"><span></span><span></span><span></span></div></div>`;
+      chatMessages.appendChild(row);
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+
+    function removeTyping() {
+      const r = document.getElementById('typingRow');
+      if (r) r.remove();
     }
 
     function assistantReply(raw) {
       const q = raw.toLowerCase().trim();
-      if (q.includes('profile') || q.includes('team') || q.includes('joshua')) {
-        setTimeout(() => { window.location.href = 'index.html#profile-section'; }, 800);
-        return 'Taking you to OUR PROFILE — Founder Only Joshua 77 and team roles.';
+
+      if (q.includes('hello') || q.includes('hi') || q.includes('hey') || q.includes('namaste')) {
+        return 'Hello! 😊 I am <b>Ravi AI</b>. I can tell you everything about Ravichandra Excellence — our profile, directors, school, address, Aurora 2026, team roles, social links, or feedback. What would you like to know?';
       }
-      if (q.includes('director') || q.includes('sinto') || q.includes('saiju') || q.includes('principal') || q.includes('lija')) {
-        setTimeout(() => { window.location.href = 'school.html'; }, 800);
-        return 'Opening SCHOOL page — Directors Sinto Emmanuel, Saiju Thomas, Principal Lija Joy.';
+      if (q.includes('who are you') || q.includes('your name') || q.includes('what can you do')) {
+        return 'I am <b>Ravi AI</b>, the smart assistant of Ravichandra Excellence — built like DeepSeek/ChatGPT but trained on this website. I know all details about our founder, team, school, directors, Aurora 2026, address, social media and feedback.';
       }
-      if (q.includes('school') || q.includes('address') || q.includes('galiveedu')) {
-        setTimeout(() => { window.location.href = 'school.html'; }, 800);
-        return 'Opening SCHOOL page — Sri Ravichandra School & Jr College, Galiveedu, Annamayya District.';
+      if (q.includes('profile') || q.includes('founder') || q.includes('joshua') || q.includes('owner') || q.includes('creator')) {
+        return '👤 <b>Our Profile</b><br>• Founder: <b>Only Joshua 77</b><br>• Role: Creative Development &amp; Web<br>• Studio: JPX Studio (2026)<br>• Instagram: @mr_josh_vr_777.Jesus<br>• WhatsApp: +91 74169 51289<br>• Mission: Build responsive, interactive web experiences for the Ravichandra Excellence collective.';
       }
-      if (q.includes('aurora') || q.includes('event') || q.includes('annual')) {
-        setTimeout(() => { window.location.href = 'index.html#events'; }, 800);
-        return 'Taking you to AURORA 2026 event and countdown.';
+      if (q.includes('director') || q.includes('sinto') || q.includes('saiju') || q.includes('principal') || q.includes('lija') || q.includes('management') || q.includes('leadership')) {
+        return '🎓 <b>School Leadership</b><br>• Director 1: <b>Sinto Emmanuel</b> — leads Sri Ravichandra School with vision, discipline and care.<br>• Director 2: <b>Saiju Thomas</b> — manages academics, campus life and parent communication.<br>• Principal: <b>Lija Joy</b> — guides teachers and students toward excellence in CBSE.';
       }
-      if (q.includes('hello') || q.includes('hi') || q.includes('hey')) {
-        return 'Hello! Ask me about Profile, Directors, School, or Aurora 2026.';
+      if (q.includes('school') || q.includes('cbse') || q.includes('galiveedu') || q.includes('mission') || q.includes('board')) {
+        return '🏫 <b>Sri Ravichandra School &amp; Jr College (CBSE)</b><br>• Board: Central Board of Secondary Education (CBSE)<br>• Location: Galiveedu, Annamayya District, Andhra Pradesh<br>• Mission: Discipline, curiosity, leadership and craft that lights the future.<br>• Philosophy: “Sri Ravichandra represents the most brilliant minds.”';
       }
-      return 'I can guide you to: Our Profile, Directors, School, or Aurora 2026.';
+      if (q.includes('address') || q.includes('where') || q.includes('location') || q.includes('district') || q.includes('andhra')) {
+        return '📍 <b>School Address</b><br>Sri Ravichandra School &amp; Jr College (CBSE)<br>Galiveedu, Annamayya District, Andhra Pradesh, India.';
+      }
+      if (q.includes('aurora') || q.includes('annual day') || q.includes('event') || q.includes('function') || q.includes('30 dec')) {
+        return '✨ <b>Aurora 2026 — An Eve of Symphony and Talent</b><br>• Date: 30 December 2026<br>• Time: 4:00 PM (India time)<br>• Highlights: Music, dance, drama and shining student talent.<br>• Live countdown is available on the School page and Home page.';
+      }
+      if (q.includes('countdown') || q.includes('time left') || q.includes('timer') || q.includes('4 pm') || q.includes('4:00')) {
+        return '⏳ <b>Aurora 2026 Countdown</b><br>The event starts on <b>30 Dec 2026 at 4:00 PM</b> (IST). Check the live Days / Hours / Mins / Secs box on the Home or School page.';
+      }
+      if (q.includes('team') || q.includes('roles') || q.includes('members') || q.includes('creators') || q.includes('nikhil') || q.includes('madhu') || q.includes('fazil') || q.includes('junaid') || q.includes('yogeswar')) {
+        return '👥 <b>Ravichandra Excellence Team (6 Minds)</b><br>01. <b>Nikhil</b> — UI/UX Design &amp; Brand Direction<br>02. <b>Joshua</b> — Creative Development<br>03. <b>Madhu</b> — Motion &amp; Interaction<br>04. <b>Fazil</b> — Modern Web Apps<br>05. <b>Junaid</b> — Performance &amp; QA<br>06. <b>Yogeswar</b> — Copywriting &amp; Research';
+      }
+      if (q.includes('social') || q.includes('instagram') || q.includes('whatsapp') || q.includes('email') || q.includes('contact') || q.includes('account')) {
+        return '📱 <b>Social &amp; Contact</b><br>• Joshua Instagram: @mr_josh_vr_777.Jesus<br>• School Instagram: @ravichandra_school_galiveedu<br>• WhatsApp: +91 74169 51289<br>• Email: jesusthekingjoshua77@gmail.com<br>Use the WhatsApp chat box on this page to send photos &amp; messages directly.';
+      }
+      if (q.includes('feedback') || q.includes('review') || q.includes('suggest')) {
+        return '📝 <b>Feedback</b><br>Go to the Home page bottom and fill the feedback form (Name, Email, Feedback). It will open your email app ready to send to jesusthekingjoshua77@gmail.com.';
+      }
+      if (q.includes('jpx') || q.includes('studio')) {
+        return '🏷️ <b>JPX Studio (2026)</b><br>The creative studio behind Ravichandra Excellence — led by Only Joshua 77, building modern web, UI and brand experiences.';
+      }
+      if (q.includes('thank') || q.includes('thanks')) {
+        return 'You are welcome! 😊 Let me know if you need any other detail about Ravichandra Excellence.';
+      }
+      return '🤖 I know everything about this portfolio. Try asking:<br>• "Tell me about the school"<br>• "Who is the director?"<br>• "What is Aurora 2026?"<br>• "Give the address"<br>• "Show team roles"<br>• "Social links"';
     }
 
     function sendChat(text) {
       const t = text.trim();
       if (!t) return;
-      addBubble(t, 'user');
+      addUserBubble(t);
       chatInput.value = '';
+      addTyping();
       setTimeout(() => {
-        const reply = assistantReply(t);
-        addBubble(reply, 'bot');
-        pushNotification('AI Assistant replied');
-      }, 400);
+        removeTyping();
+        addBotBubble(assistantReply(t));
+        pushNotification('Ravi AI replied');
+      }, 750);
     }
 
     chatSend.addEventListener('click', () => sendChat(chatInput.value));
     chatInput.addEventListener('keydown', e => { if (e.key === 'Enter') sendChat(chatInput.value); });
     document.querySelectorAll('.quick-btn').forEach(btn => btn.addEventListener('click', () => sendChat(btn.dataset.q)));
 
-    // ---------- WHATSAPP-STYLE COMMUNITY CHAT ----------
+    // WHATSAPP CHAT
     const waScreen = document.getElementById('waScreen');
     const waTextInput = document.getElementById('waTextInput');
     const waFileInput = document.getElementById('waFileInput');
@@ -408,7 +423,6 @@
     const waPreviewImg = document.getElementById('waPreviewImg');
     const waRemoveImg = document.getElementById('waRemoveImg');
     const waAddBtn = document.getElementById('waAddBtn');
-
     let selectedImageData = null;
 
     function timeNow() {
@@ -466,16 +480,13 @@
       pushNotification('New message in community chat');
       showToast('✅ Message added to chat');
 
-      // Auto assistant reply so users feel communication
       setTimeout(() => {
         addWaMsg('Thanks! Your message was received. Tap SEND ON WHATSAPP if you want to continue directly with us.', 'bot');
         pushNotification('Assistant replied in chat');
       }, 900);
     });
 
-    waTextInput.addEventListener('keydown', e => {
-      if (e.key === 'Enter') waAddBtn.click();
-    });
+    waTextInput.addEventListener('keydown', e => { if (e.key === 'Enter') waAddBtn.click(); });
 
     document.getElementById('waSendWhatsApp').addEventListener('click', () => {
       const txt = waTextInput.value.trim();
@@ -496,7 +507,6 @@
       window.location.href = `mailto:jesusthekingjoshua77@gmail.com?subject=${subject}&body=${body}`;
     });
 
-    // Simulated incoming notification every 25 seconds so users see notifications working
     setInterval(() => {
       pushNotification('New activity from Ravichandra Community');
     }, 25000);
