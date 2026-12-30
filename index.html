@@ -373,16 +373,16 @@
       <div class="label reveal">SCHOOL EVENTS • UPCOMING SIDE</div>
       <h2 class="section-title display reveal">ANNUAL DAY &amp; ARCHIVE</h2>
 
-      <div class="role-card reveal" style="display:block; border-color:var(--gold); background:#0e1733;" data-title="Annual Day — Aurora 2026" data-desc="Upcoming school function on 30 Dec 2026. Aurora — An Eve of Symphony and Talent.">
+      <div class="role-card reveal" style="display:block; border-color:var(--gold); background:#0e1733;" data-title="Annual Day — Aurora 2026" data-desc="Upcoming school function on 30 Dec 2026 at 4:00 PM. Aurora — An Eve of Symphony and Talent.">
         <div class="pill" style="display:inline-block; background:#2a334a; color:var(--gold); margin-bottom:14px;">
-          ★ UPCOMING SCHOOL FUNCTION • 30 DEC 2026
+          ★ UPCOMING SCHOOL FUNCTION • 30 DEC 2026 • 4:00 PM
         </div>
         <h3 style="font-size:1.8rem; margin-bottom:8px;">Annual Day Program — "Aurora 2026"</h3>
         <p>“An eve of symphony and talent — a grand celebration of music, dance, drama, and shining achievements.”</p>
       </div>
 
       <div class="countdown-panel reveal">
-        <div class="label">LIVE COUNTDOWN • AURORA 2026</div>
+        <div class="label">LIVE COUNTDOWN • AURORA 2026 (4:00 PM)</div>
         <div class="countdown-grid">
           <div class="cd-box"><strong id="cdDays">00</strong><span>DAYS</span></div>
           <div class="cd-box"><strong id="cdHours">00</strong><span>HOURS</span></div>
@@ -512,7 +512,8 @@
     heroSection.addEventListener('touchend', resetHero);
     heroSection.addEventListener('touchcancel', resetHero);
 
-    const targetDate = new Date("2026-12-30T09:00:00+05:30").getTime();
+    // UPDATED TO 4:00 PM (16:00:00)
+    const targetDate = new Date("2026-12-30T16:00:00+05:30").getTime();
     const cdDays = document.getElementById("cdDays");
     const cdHours = document.getElementById("cdHours");
     const cdMins = document.getElementById("cdMins");
